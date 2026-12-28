@@ -6,6 +6,6 @@ export default {
   outputFileTracingRoot: import.meta.dirname,
   // Lint chạy riêng bằng npm run lint.
   eslint: { ignoreDuringBuilds: true },
-  // Web tĩnh không có máy chủ, nên bỏ route.ts (AI) bằng cách chỉ nhận tệp .tsx làm trang.
-  ...(goc && { output: "export", basePath: goc, trailingSlash: true, pageExtensions: ["tsx"] }),
+  // Web tĩnh không có máy chủ, nên dang-web.yml bỏ src/app/api (AI) trước khi build.
+  ...(goc && { output: "export", basePath: goc, trailingSlash: true }),
 };
