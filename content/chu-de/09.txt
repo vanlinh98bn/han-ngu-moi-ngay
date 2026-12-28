@@ -1,0 +1,123 @@
+@muctieu
+- Hỏi thăm người ốm, người mới khỏi bệnh đúng mức
+- Tả triệu chứng thường gặp cho bạn bè, đồng nghiệp hoặc bác sĩ
+- Khuyên nhủ về sức khỏe mà không ra lệnh
+@tinhhuong
+Đồng nghiệp ngồi cạnh ho suốt buổi sáng, mặt tái nhợt nhưng vẫn cố làm việc. Bạn muốn hỏi thăm, khuyên bạn ấy đi khám và nhận giúp phần việc còn lại.
+@ketqua
+- Tả được cảm lạnh, đau đầu, đau bụng, mệt mỏi
+- Nói lời thăm hỏi tự nhiên thay cho 祝你健康
+- Xin nghỉ ốm rõ ràng, lịch sự
+@tuvung
+不舒服 | tính từ | khó chịu, không khỏe | 身体不舒服 = người không khỏe ; 胃不舒服 = khó chịu ở dạ dày | 你哪儿不舒服？要不要去医院？ | Bạn khó chịu ở đâu? Có cần đi bệnh viện không? | Cách nói chung khi chưa rõ bệnh gì. | thuong
+感冒 | động từ / danh từ | cảm | 感冒药 = thuốc cảm ; 得了重感冒 = bị cảm nặng | 我感冒三天了，还没好利索。 | Tôi bị cảm ba ngày rồi, vẫn chưa khỏi hẳn. | Nói 我感冒了, không cần 被. | thuong
+嗓子 | danh từ | cổ họng; giọng | 嗓子疼 = đau họng ; 嗓子哑了 = khản giọng | 昨天唱歌唱多了，嗓子都哑了。 | Hôm qua hát nhiều quá, khản cả giọng. | Từ y học là 喉咙, 咽喉. | thuong
+发烧 | động từ | sốt | 发高烧 = sốt cao ; 退烧 = hạ sốt | 他发烧烧到三十九度。 | Anh ấy sốt tới ba mươi chín độ. | Ly hợp: 发了两天烧. | thuong
+咳嗽 | động từ | ho | 咳嗽得厉害 = ho dữ ; 一直咳嗽 = ho suốt | 你咳嗽得这么厉害，去看看吧。 | Bạn ho dữ thế, đi khám đi. | 咳嗽 đọc ké sou. | thuong
+没胃口 | cụm từ | không muốn ăn | 一点儿胃口都没有 = chẳng muốn ăn chút nào | 这两天没胃口，看见油的就恶心。 | Hai hôm nay không muốn ăn, thấy đồ dầu mỡ là buồn nôn. | Cũng dùng khi tâm trạng xấu. | thuong
+浑身没劲儿 | cụm từ | người rã rời, không có sức | 浑身没劲儿 = khắp người rã rời | 发了一夜烧，浑身没劲儿。 | Sốt cả đêm, người rã rời. | 浑身 = khắp người; 劲儿 = sức. | than
+着凉 | động từ | nhiễm lạnh | 小心着凉 = coi chừng nhiễm lạnh ; 夜里着凉了 = đêm bị lạnh | 晚上盖好被子，别着凉。 | Tối đắp chăn cẩn thận, đừng để nhiễm lạnh. | 着 ở đây đọc zháo. | thuong
+挂号 | động từ | lấy số khám | 网上挂号 = đặt số khám trên mạng ; 挂内科 = khám nội khoa | 现在看病都在手机上挂号。 | Giờ khám bệnh đều lấy số trên điện thoại. | Ở Trung Quốc phải 挂号 trước khi gặp bác sĩ. | thuong
+保重 | động từ | giữ gìn sức khỏe | 多保重 = giữ gìn nhé ; 保重身体 = giữ gìn sức khỏe | 天气冷了，您多保重身体。 | Trời lạnh rồi, bác giữ gìn sức khỏe ạ. | Dùng khi chia tay, viết thư. Người đang ốm thì nói 好好休息. | trong
+硬撑 | động từ | cố gượng | 别硬撑 = đừng cố gượng ; 硬撑着上班 = cố đi làm | 病了就休息，别硬撑着。 | Ốm thì nghỉ, đừng cố gượng. | 撑 = chống đỡ. Lời khuyên thân tình. | thuong
+过敏 | động từ | dị ứng | 对花生过敏 = dị ứng với lạc ; 皮肤过敏 = dị ứng da | 我对海鲜过敏，一吃就起疹子。 | Tôi dị ứng hải sản, cứ ăn là nổi mẩn. | 对 + thứ gây dị ứng + 过敏. | thuong
+请病假 | cụm động từ | xin nghỉ ốm | 请一天病假 = xin nghỉ ốm một ngày ; 病假条 = giấy nghỉ ốm | 他今天请病假，没来上班。 | Hôm nay anh ấy xin nghỉ ốm, không đi làm. | Nghỉ việc riêng là 请事假. | thuong
+体检 | động từ / danh từ | khám sức khỏe | 每年体检 = khám hằng năm ; 体检报告 = kết quả khám | 公司每年安排一次体检。 | Công ty mỗi năm tổ chức khám sức khỏe một lần. | Khám định kỳ, khác 看病 (khám khi ốm). | thuong
+缓过来 | cụm động từ | hồi lại | 还没缓过来 = chưa hồi lại ; 慢慢缓过来 = dần hồi lại | 睡了一天，总算缓过来了。 | Ngủ một ngày, cuối cùng cũng hồi lại. | Dùng cho cả thể lực lẫn tinh thần. | thuong
+@maucau
+你脸色不太好，是不是没休息好？ | Sắc mặt bạn không được tốt, có phải nghỉ chưa đủ không? | Mở lời quan tâm. | 没休息好 | 你声音怎么哑了？ = Sao giọng bạn khản thế? ; 看你没精神，昨晚没睡？ = Trông bạn mệt mỏi, tối qua không ngủ à? | 你生病了吗 hơi thẳng. Nêu điều mình thấy trước thì nhẹ hơn.
+好点儿了吗？还烧不烧？ | Đỡ hơn chưa? Còn sốt không? | Hỏi thăm người đang ốm. | 烧 đổi thành 疼, 咳嗽 | 今天感觉怎么样？ = Hôm nay thấy thế nào? ; 伤口还疼吗？ = Vết thương còn đau không? | 你健康吗 là câu dịch từ tiếng Việt, người bản xứ không hỏi vậy.
+我头有点儿晕，浑身没劲儿。 | Mình hơi chóng mặt, người rã rời. | Tả triệu chứng. | 头; 晕 | 我肚子疼得直不起腰。 = Mình đau bụng đến không thẳng lưng được. ; 我嗓子疼，咽东西都费劲。 = Mình đau họng, nuốt cũng khó. | Bộ phận + triệu chứng: 我头疼. Không nói 我有头疼.
+去医院看看吧，别拖着。 | Đi bệnh viện khám đi, đừng để lâu. | Khuyên đi khám. | 别拖着 | 实在不行就去看急诊。 = Không ổn quá thì đi cấp cứu. ; 吃点儿药，早点儿睡。 = Uống chút thuốc, ngủ sớm đi. | 你应该去医院 đúng nhưng giống ra lệnh. V + 看看吧 mềm hơn.
+多喝点儿热水，好好睡一觉。 | Uống nhiều nước nóng vào, ngủ một giấc thật ngon. | Lời dặn quen thuộc. | 热水 | 多穿点儿，别着凉。 = Mặc thêm vào, đừng để lạnh. ; 这两天吃清淡点儿。 = Hai hôm nay ăn thanh đạm thôi. | 多喝热水 bị đem ra đùa vì quá chung chung. Kèm một việc cụ thể sẽ ấm hơn.
+医生说没什么大事儿，休息两天就好。 | Bác sĩ bảo không có gì lớn, nghỉ hai hôm là khỏi. | Báo tình hình cho người khác yên tâm. | 两天 | 就是普通感冒，别担心。 = Chỉ là cảm thường, đừng lo. ; 还得等检查结果。 = Còn phải đợi kết quả kiểm tra. | 没什么大事儿 trấn an, tự nhiên hơn 不严重.
+经理，我有点儿发烧，今天想请一天病假。 | Quản lý ơi, em hơi sốt, hôm nay muốn xin nghỉ ốm một ngày. | Xin nghỉ. | 发烧; 一天 | 工作我已经跟小刘交接了。 = Công việc em đã bàn giao cho Tiểu Lưu. ; 有急事您随时打我电话。 = Có việc gấp anh cứ gọi em. | Nêu lý do ngắn, thời gian nghỉ và cách xử lý công việc.
+你先回去吧，剩下的我来弄。 | Bạn về trước đi, phần còn lại để mình làm. | Giúp đồng nghiệp ốm. | 剩下的 | 你躺着，饭我来做。 = Bạn nằm đi, cơm để mình nấu. ; 会我替你开。 = Họp để mình dự thay. | 我来 + V = để mình lo, chủ động và ấm. 我帮你做 cũng được.
+年纪大了，一熬夜就缓不过来。 | Có tuổi rồi, cứ thức khuya là không hồi lại được. | Than vui về sức khỏe. | 熬夜 | 一换季就过敏。 = Cứ giao mùa là dị ứng. ; 坐久了腰就疼。 = Ngồi lâu là đau lưng. | Người hai mươi mấy tuổi cũng hay nói đùa câu này.
+您身体还硬朗吧？ | Bác vẫn khỏe mạnh chứ ạ? | Hỏi thăm người cao tuổi. | 您 | 您老气色真好！ = Bác khí sắc tốt quá! ; 您可得注意身体。 = Bác phải giữ gìn sức khỏe đấy ạ. | 硬朗 chỉ dùng cho người già. Với người trẻ nói 身体挺好的吧.
+@hoithoai 别硬撑了 | Đừng cố nữa | Mười giờ sáng ở văn phòng. Tiểu Lưu vừa ho vừa gõ máy. | 阿玲, đồng nghiệp ngồi cạnh | 小刘, đang ốm
+A: 小刘，你脸色不太好，是不是不舒服？ | Tiểu Lưu, sắc mặt bạn không tốt, có phải khó chịu không?
+B: 没事儿，就是有点儿咳嗽。 | Không sao, chỉ hơi ho thôi.
+A: 你都咳了一上午了。发烧吗？ | Bạn ho cả buổi sáng rồi. Có sốt không?
+B: 好像有点儿，昨天晚上空调开太低，着凉了。 | Hình như hơi sốt, tối qua để điều hòa thấp quá, bị lạnh.
+A: 那你还来上班？赶紧请个假，去医院看看吧。 | Thế mà còn đi làm? Xin nghỉ ngay đi, đi khám đi.
+B: 不行啊，下午要交报告，我再撑一撑。 | Không được, chiều phải nộp báo cáo, mình cố thêm chút.
+A: 别硬撑了！报告写到哪儿了？剩下的我来弄。 | Đừng cố nữa! Báo cáo viết đến đâu rồi? Phần còn lại để mình làm.
+B: 就差最后一部分了，数据都在表里……这怎么好意思呢？ | Chỉ còn phần cuối, số liệu đều trong bảng rồi... Thế này ngại quá.
+A: 客气什么，上次我发烧，不也是你替我开的会吗？ | Khách sáo gì, lần trước mình sốt, chẳng phải bạn họp thay mình sao?
+B: 那我先走了，回头请你吃饭。你也离我远点儿，别传染给你。 | Vậy mình về trước, hôm nào mời bạn ăn cơm. Bạn cũng tránh xa mình ra, kẻo lây.
+* 你都咳了一上午了 | 都…了 nhấn mạnh thời gian đã dài. 咳了一上午: 咳 dùng một mình thay cho 咳嗽.
+* 这怎么好意思呢 | "Thế này sao tiện": nhận sự giúp đỡ một cách khiêm tốn, không phải từ chối thật.
+* 不也是你替我开的会吗 | 不也是…吗: nhắc lại chuyện cũ để người kia thoải mái nhận giúp.
+@hoithoai 从体检报告说起 | Bắt đầu từ tờ kết quả khám | Giờ trưa, hai đồng nghiệp xem kết quả khám sức khỏe. Câu chuyện chuyển từ đùa sang nghiêm túc. | 大伟, ba mươi lăm tuổi, hay ăn nhậu | 阿玲, đồng nghiệp thân
+A: 体检报告出来了，你敢看吗？我不敢点开。 | Kết quả khám ra rồi, bạn dám xem không? Mình không dám mở.
+B: 我看了，就是颈椎不太好，天天对着电脑闹的。你点开吧，早晚得面对。 | Mình xem rồi, chỉ có đốt cổ không tốt lắm, tại ngày nào cũng ngồi máy tính. Mở đi, sớm muộn cũng phải đối mặt.
+A: 血脂高，尿酸高，脂肪肝……这报告比我的工资条还让人难受。 | Mỡ máu cao, axit uric cao, gan nhiễm mỡ... Tờ này còn buồn hơn bảng lương của mình.
+B: 你天天烧烤、啤酒，能不高吗？你才三十五啊。 | Ngày nào bạn cũng đồ nướng với bia, không cao sao được? Bạn mới ba mươi lăm thôi đấy.
+A: 应酬嘛，没办法。再说我也没什么感觉，能吃能睡的。 | Tiếp khách mà, biết làm sao. Với lại mình có thấy gì đâu, ăn được ngủ được.
+B: 就怕没感觉。我舅舅以前也这么说，后来半夜送急诊，把全家吓坏了。 | Sợ nhất là không thấy gì. Cậu mình trước cũng nói thế, rồi nửa đêm phải đưa đi cấp cứu, cả nhà sợ chết khiếp.
+A: 真的？那他现在怎么样？ | Thật à? Thế giờ cậu ấy sao rồi?
+B: 缓过来了，烟也戒了，酒也不喝了，天天去公园打太极，气色比我还好。 | Hồi lại rồi, bỏ thuốc, bỏ rượu, ngày nào cũng ra công viên tập thái cực quyền, khí sắc còn tốt hơn mình.
+A: 那我……从下周开始？ | Thế thì mình... từ tuần sau nhé?
+B: 你的下周我听了三年了。这样吧，今天中午先不吃炸鸡，我陪你吃沙拉。 | "Tuần sau" của bạn mình nghe ba năm rồi. Thế này đi, trưa nay thôi không ăn gà rán, mình ăn salad cùng bạn.
+A: 一上来就这么狠？行，听你的。那明天的号你帮我挂？我连挂哪个科都不知道。 | Vào cái là mạnh tay thế? Được, nghe bạn. Thế số khám ngày mai bạn lấy giúp mình nhé? Mình còn chẳng biết khám khoa nào.
+B: 早给你挂好了，明天上午九点，内科，不许放鸽子。 | Lấy cho bạn từ lâu rồi, chín giờ sáng mai, khoa nội, cấm cho leo cây.
+* 天天对着电脑闹的 | …闹的 = "tại… mà ra": nêu nguyên nhân gây ra chuyện không hay, khẩu ngữ.
+* 就怕没感觉 | 就怕 = điều đáng sợ chính là. Dùng để phản bác nhẹ nhàng mà có sức nặng.
+* 你的下周我听了三年了 | Đưa tân ngữ lên đầu, thời lượng theo sau động từ: vừa đùa vừa nhắc.
+@khaungu
+? Hỏi thăm người ốm
+- sach | 祝你早日康复。 | Chúc bạn sớm bình phục. | Thiệp, tin nhắn trang trọng, người không thân.
+- thuong | 好好休息，早点儿好起来。 | Nghỉ ngơi cho tốt, mau khỏe nhé. | Dùng cho hầu hết mọi người.
+- thanmat | 赶紧好起来，火锅还等着你呢！ | Mau khỏe đi, nồi lẩu còn đang đợi bạn đấy! | Bạn thân, làm người ốm bật cười.
+? Tả cơn đau với bác sĩ và với bạn bè
+- sach | 我感到腹部疼痛。 | Tôi cảm thấy đau vùng bụng. | Văn viết, hồ sơ bệnh.
+- thuong | 我肚子疼，从昨天晚上开始的。 | Tôi đau bụng, từ tối qua. | Nói với bác sĩ: chỗ đau và từ khi nào.
+- khau | 疼死我了，跟针扎似的。 | Đau chết mất, như kim châm ấy. | Bạn bè, người nhà. …似的 = như là.
+? Khuyên người khác giữ sức
+- lichsu | 您也要多注意身体。 | Anh cũng phải chú ý sức khỏe ạ. | Người trên, khách hàng.
+- congso | 身体要紧，工作的事儿先放一放。 | Sức khỏe quan trọng, việc cứ để đó đã. | Đồng nghiệp, cấp dưới.
+- khau | 你不要命啦？快去睡！ | Không cần mạng nữa à? Đi ngủ mau! | Rất thân, trách yêu.
+@nguphap
+= 身体部位 + 形容词 / 动词 (主谓谓语句) | Tả triệu chứng: tôi thì đầu đau | Người + bộ phận + triệu chứng: 我头疼, 他腿麻. Không dùng 有. Mức độ thêm vào giữa: 头有点儿疼.
++ 我胃有点儿不舒服。 | Dạ dày tôi hơi khó chịu.
++ 奶奶腿脚不太方便。 | Chân bà đi lại không tiện lắm.
+x 我有头疼。 | 我头疼。 | Người Việt nói "tôi bị đau đầu" nên hay thêm 有 hoặc 被. Tiếng Trung không cần.
+= ……得 + 程度 | Đến mức… | Tính từ/động từ + 得 + kết quả hoặc hình ảnh: 疼得睡不着, 累得不想说话. Động từ có tân ngữ thì lặp lại động từ.
++ 他咳嗽得说不出话来。 | Anh ấy ho đến không nói nên lời.
++ 我困得眼睛都睁不开了。 | Tôi buồn ngủ đến mở mắt không ra.
+x 我疼得很睡不着。 | 我疼得睡不着。 | Sau 得 là kết quả trọn vẹn, không thêm 很 ở giữa.
+= 能不……吗？ | Sao mà không… được? (chắc chắn là có) | Câu hỏi tu từ nêu hậu quả hiển nhiên. Vế trước là nguyên nhân.
++ 天天吃外卖，能不胖吗？ | Ngày nào cũng ăn đồ gọi về, không béo sao được?
++ 一夜没睡，能不困吗？ | Cả đêm không ngủ, sao không buồn ngủ được?
+x 你不能高吗？ | 你天天喝酒，血脂能不高吗？ | 能不…吗 giữ nguyên trật tự; 不能…吗 hỏi về sự cho phép hoặc khả năng.
+@baitap
+chon | 病了就在家休息，别___着来上班。 | 硬撑 / 过敏 / 挂号 / 体检 | 硬撑着 = cố gượng.
+chon | 我对海鲜___，一吃就起疹子。 | 过敏 / 感冒 / 着凉 / 发烧 | 对…过敏 = dị ứng với.
+dien | 睡了一整天，总算___过来了。 | 缓 | hồi lại | 缓过来 = hồi phục sau khi mệt hoặc sốc.
+xep | 他 / 疼 / 得 / 一晚上 / 没睡着 | Anh ấy đau đến cả đêm không ngủ được. | Tính từ + 得 + kết quả.
+sua | 我今天有头疼，想请病假。 | 我今天头疼，想请病假。 / 我今天头疼，想请一天病假。 | Triệu chứng nói trực tiếp 头疼, không thêm 有.
+vt | Đỡ hơn chưa? Còn sốt không? | 好点儿了吗？还烧不烧？ / 好点了吗？还发烧吗？ / 好点儿了吗？还发烧不发烧？ | 好点儿了吗 là câu hỏi thăm tự nhiên nhất với người ốm.
+tv | 你天天熬夜，能不头疼吗？ | Ngày nào bạn cũng thức khuya, không đau đầu sao được? | 能不…吗 là câu hỏi tu từ: chắc chắn là có.
+tunhien | Đồng nghiệp nhắn trong nhóm rằng bị cảm, xin nghỉ. Bạn trả lời. | 好好休息，活儿我们帮你盯着。 / 你健康吗？ / 祝您万寿无疆！ | Câu đầu ấm và giúp thật. 你健康吗 là lối dịch, còn câu cuối là lời chúc thọ vua chúa.
+ht | A: 你哪儿不舒服？ ## B: ___ ## A: 量体温了吗？ | 嗓子疼，还有点儿发冷。 / 我在三楼。 / 我很舒服。 | Bác sĩ hỏi nhiệt độ tiếp nên B phải nêu triệu chứng gợi ý sốt.
+tl | Sáng nay bạn sốt 38,5 độ. Nhắn tin xin nghỉ cho quản lý. | 陈经理早上好！我昨晚开始发烧，今天早上三十八度五，想请一天病假去医院看看。今天的面试我已经请小刘帮忙接待，资料也发给他了。有急事您随时打我电话。给您添麻烦了，谢谢！ | Nêu triệu chứng và thời gian nghỉ ; Nói cách xử lý công việc ; Lời lẽ lịch sự, ngắn gọn
+viet | Viết 5–7 câu kể một lần bạn bị ốm khi ở xa nhà. | 去年冬天，我刚到北京就得了重感冒。那天我烧到三十九度，浑身没劲儿，连水都懒得倒。室友下班回来，看我脸色不好，二话没说就帮我挂了号，陪我去医院。医生说没什么大事儿，好好休息就行。那天晚上她给我煮了一碗白粥，我喝着喝着就哭了。原来生病的时候，最好的药是有人问你一句"好点儿了吗"。 | Kể đúng trình tự ; Tả được triệu chứng ; Có câu dùng 得 + mức độ hoặc 一…就 ; Có cảm xúc
+@thucchien 倔强的同事 | Tiểu Lưu ôm bụng, mồ hôi đầy trán, nhưng nhất định ở lại hoàn thành buổi thuyết trình lúc hai giờ. | Bạn, đồng nghiệp thân | 小刘, bướng bỉnh, sợ làm phiền người khác | Thuyết phục được Tiểu Lưu đi khám
+= n1 | （捂着肚子）没事儿没事儿，中午吃坏了东西，一会儿就好。 | (Ôm bụng) Không sao không sao, trưa ăn phải đồ gì thôi, lát là khỏi.
+> + | 你出这么多汗，可不像吃坏东西。哪儿疼？疼了多久了？ | Bạn ra nhiều mồ hôi thế này, không giống ăn phải đồ hỏng đâu. Đau chỗ nào? Đau bao lâu rồi? | Dựa vào điều mình thấy và hỏi cụ thể, nghiêm túc mà không dọa. | n2
+> = | 多喝点儿热水吧。 | Uống nhiều nước nóng vào nhé. | Có quan tâm nhưng quá chung, chưa giúp được gì. | n3
+> - | 谁让你中午吃那么多？ | Ai bảo trưa ăn cho lắm vào? | Trách lúc người ta đang đau là vô tâm. | n3
+= n2 | 右边下面……从早上开始就有点儿疼。可是两点的会，客户都来了，我不能走啊。 | Bên phải, phía dưới... hơi đau từ sáng. Nhưng cuộc họp hai giờ, khách đến rồi, mình không đi được.
+> + | 右下腹疼不能拖，说不定是阑尾炎。会我替你讲，PPT 我看过两遍了，你放心。 | Đau bụng dưới bên phải không để lâu được, có khi viêm ruột thừa. Buổi họp mình trình bày thay, slide mình xem hai lần rồi, bạn yên tâm. | Nêu nguy cơ thật và gỡ đúng nỗi lo lớn nhất của bạn ấy. | n4
+> = | 那你开完会马上去医院，行不行？ | Thế họp xong bạn đi bệnh viện ngay nhé, được không? | Có thỏa hiệp, nhưng với cơn đau này thì chờ là mạo hiểm. | k2
+> - | 随便你，反正疼的不是我。 | Tùy bạn, dù sao người đau không phải mình. | Nói lẫy có thể vì lo, nhưng nghe rất lạnh. | k3
+= n3 | （勉强笑笑）真没事儿，你忙你的。 | (Gượng cười) Không sao thật mà, bạn làm việc của bạn đi.
+> + | 你别骗我了，手都在抖。告诉我，到底哪儿疼？ | Đừng giấu mình nữa, tay run cả rồi. Nói mình nghe, rốt cuộc đau ở đâu? | Quay lại đúng trọng tâm, cho thấy bạn thật lòng để ý. | n2
+> - | 那好吧，有事儿叫我。 | Thế thôi, có gì gọi mình. | Bạn ấy vốn sợ làm phiền, sẽ không gọi đâu. | k3
+= n4 | 可是……这也太麻烦你了。万一没讲好怎么办？ | Nhưng... thế này phiền bạn quá. Lỡ nói không tốt thì sao?
+> + | 会可以再开，身体可没有第二个。车我叫好了，大伟陪你去，到了医院给我发个消息。 | Họp thì họp lại được, sức khỏe thì không có cái thứ hai. Xe mình gọi rồi, Đại Vĩ đi cùng bạn, đến bệnh viện nhắn mình nhé. | Câu nói có sức nặng, lại sắp xếp xong hết để bạn ấy không còn cớ từ chối. | k1
+> = | 你先去吧，我尽量。 | Bạn cứ đi đi, mình cố hết sức. | Được việc, nhưng để bạn ấy đi một mình khi đang đau. | k2
+! k1 | tot | Kịp thời | Bác sĩ nói đến muộn vài tiếng nữa là phải mổ gấp. Bạn hỏi cụ thể, nhận việc thay và lo luôn đường đi, đó là sự quan tâm thật.
+! k2 | vua | Cũng ổn, nhưng hú vía | Tiểu Lưu cuối cùng cũng đi khám, chỉ là muộn hơn nên làm. Khi thấy dấu hiệu nặng, hãy sắp xếp luôn thay vì chỉ khuyên.
+! k3 | xau | Xe cấp cứu lúc ba giờ | Bạn ấy gục giữa buổi họp. Người bướng thường chỉ chịu đi khi ai đó gánh giúp nỗi lo công việc, lời nói suông không đủ.

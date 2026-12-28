@@ -1,0 +1,121 @@
+@muctieu
+- Hỏi chuyến, giờ, giá, chỗ ngồi và đặt vé
+- Đổi vé, trả vé, nhờ người giữ vé
+- So sánh tàu cao tốc và máy bay cho một chuyến đi
+@tinhhuong
+Còn ba tuần nữa là Tết. Vé tàu về quê của bạn thân đã hết sau hai phút mở bán. Hai bạn ngồi trước máy tính, vừa săn vé trả lại vừa tính phương án khác.
+@ketqua
+- Mua được vé ở quầy bằng tiếng Trung
+- Đổi giờ hoặc trả vé, hiểu phí phải chịu
+- Bàn phương án đi lại khi hết vé
+@tuvung
+订票 | động từ | đặt vé | 提前订票 = đặt vé trước ; 网上订票 = đặt vé trên mạng | 国庆节的票要提前半个月订。 | Vé dịp Quốc khánh phải đặt trước nửa tháng. | 订 là đặt trước; 买 là mua. | thuong
+抢票 | động từ | săn vé, giành vé | 春节抢票 = săn vé Tết ; 没抢到 = không giành được | 一放票我就开始抢，还是没抢到。 | Vừa mở bán tôi đã săn mà vẫn không được. | 抢 cho thấy vé hết trong vài giây. | thuong
+高铁 | danh từ | tàu cao tốc | 坐高铁 = đi tàu cao tốc ; 高铁站 = ga cao tốc | 高铁四个半小时就到上海。 | Tàu cao tốc bốn tiếng rưỡi là đến Thượng Hải. | Số hiệu bắt đầu bằng G, D. Tàu thường: K, T, Z. | thuong
+二等座 | danh từ | ghế hạng hai | 一等座 = ghế hạng nhất ; 商务座 = ghế hạng thương gia | 二等座还有票吗？ | Ghế hạng hai còn vé không? | 二等座 là loại phổ thông nhất trên tàu cao tốc. | thuong
+卧铺 | danh từ | giường nằm | 软卧 = giường mềm ; 硬卧 = giường cứng ; 上铺 = giường trên | 坐一晚上太累，买张卧铺吧。 | Ngồi cả đêm mệt lắm, mua giường nằm đi. | 上铺, 中铺, 下铺 = giường tầng trên, giữa, dưới. | thuong
+靠窗 | tính từ | cạnh cửa sổ | 靠窗的座位 = ghế cạnh cửa sổ ; 靠过道 = cạnh lối đi | 我想要一个靠窗的位子，可以看风景。 | Tôi muốn ghế cạnh cửa sổ, ngắm được cảnh. | Ghế A, F cạnh cửa sổ; C, D cạnh lối đi (tàu cao tốc). | thuong
+往返 | động từ | khứ hồi | 往返机票 = vé máy bay khứ hồi ; 单程 = một chiều | 买往返的比两张单程便宜。 | Mua khứ hồi rẻ hơn hai vé một chiều. | 往 = đi, 返 = về. | thuong
+候补 | động từ | đăng ký chờ vé | 候补购票 = xếp hàng chờ vé trả lại ; 候补成功 = chờ được vé | 没票了，先候补吧，有人退就是你的。 | Hết vé rồi, đăng ký chờ đi, có người trả là của bạn. | Tính năng có thật trên app 12306. | thuong
+改签 | động từ | đổi vé | 改签到下午 = đổi sang chiều ; 免费改签 = đổi miễn phí | 我想把上午的票改签到晚上。 | Tôi muốn đổi vé buổi sáng sang buổi tối. | Dùng cho cả tàu và máy bay. | thuong
+退票 | động từ | trả vé | 退票费 = phí trả vé ; 退了票 = trả vé rồi | 提前八天以上退票不收手续费。 | Trả vé trước tám ngày trở lên không mất phí. | Quy định có thể thay đổi, nên xem lại trên app trước khi trả. | thuong
+手续费 | danh từ | phí thủ tục | 收手续费 = thu phí ; 不要手续费 = không mất phí | 退票要收百分之十的手续费。 | Trả vé phải thu 10% phí. | Ngân hàng cũng hay dùng từ này. | thuong
+转机 | động từ | nối chuyến | 在广州转机 = nối chuyến ở Quảng Châu ; 直飞 = bay thẳng | 转机便宜一半，可是要多等五个小时。 | Nối chuyến rẻ một nửa nhưng phải đợi thêm năm tiếng. | Tàu hỏa thì nói 中转, 换车. | thuong
+淡季 | danh từ | mùa thấp điểm | 淡季机票便宜 = mùa thấp điểm vé rẻ ; 旺季 = mùa cao điểm | 淡季去，机票只要旺季的三分之一。 | Đi mùa thấp điểm, vé chỉ bằng một phần ba mùa cao điểm. | 淡 / 旺 cũng dùng cho việc buôn bán. | thuong
+车次 | danh từ | số hiệu chuyến tàu | 查车次 = tra chuyến ; 哪个车次 = chuyến nào | 您要哪个车次？早上有三趟。 | Quý khách lấy chuyến nào? Buổi sáng có ba chuyến. | Máy bay gọi là 航班. | thuong
+赶得上 | cụm động từ | kịp | 赶得上飞机 = kịp máy bay ; 赶不上 = không kịp | 现在出发还赶得上三点那趟。 | Giờ xuất phát còn kịp chuyến ba giờ. | 赶上 = kịp, gặp đúng. | thuong
+@maucau
+我想买两张明天去上海的高铁票。 | Tôi muốn mua hai vé tàu cao tốc đi Thượng Hải ngày mai. | Mua vé ở quầy. | hai, ngày, nơi đến | 有没有下午的？ = Có chuyến chiều không? ; 最早一班几点？ = Chuyến sớm nhất mấy giờ? | Trật tự: số vé, ngày, nơi đi – nơi đến, loại vé.
+还有靠窗的座位吗？ | Còn ghế cạnh cửa sổ không? | Chọn ghế. | 靠窗 | 我们想坐一起。 = Chúng tôi muốn ngồi cùng nhau. ; 有下铺吗？我妈年纪大了。 = Có giường dưới không? Mẹ tôi lớn tuổi. | Nêu lý do khi xin giường dưới, nhân viên hay ưu tiên giúp.
+这趟没票了，下一趟行吗？ | Chuyến này hết vé, chuyến sau được không? | Người bán báo hết vé. | 下一趟 | 站票要不要？ = Vé đứng có lấy không? ; 可以先候补。 = Có thể đăng ký chờ trước. | 站票 = vé không ghế, rẻ và hay dùng dịp Tết.
+我想改签到晚上七点以后。 | Tôi muốn đổi sang sau bảy giờ tối. | Đổi giờ. | 晚上七点以后 | 能改到后天吗？ = Đổi sang ngày kia được không? ; 差价怎么算？ = Chênh lệch tính thế nào? | 改签到 + thời gian. 差价 = tiền chênh.
+退票要扣多少钱？ | Trả vé bị trừ bao nhiêu? | Hỏi phí. | Câu cố định | 什么时候退最合适？ = Trả lúc nào hợp nhất? ; 钱几天能退回来？ = Mấy ngày tiền về? | 扣 = trừ. Nghe được nhiều hơn 减.
+坐飞机快，可是去机场就要一个多小时。 | Đi máy bay nhanh, nhưng ra sân bay đã mất hơn một tiếng. | So phương án. | 飞机 | 算上安检和等车，其实差不多。 = Tính cả an ninh với chờ xe thì cũng như nhau. ; 高铁不用提前那么早。 = Tàu cao tốc không phải đến sớm thế. | 算上 = tính cả. 光…就… = chỉ riêng… đã….
+机票有直飞的吗？还是要转机？ | Vé có bay thẳng không? Hay phải nối chuyến? | Hỏi chuyến bay. | 直飞, 转机 | 转机时间够不够？ = Thời gian nối chuyến có đủ không? ; 行李直挂吗？ = Hành lý có gửi thẳng không? | 行李直挂 = hành lý đi thẳng đến nơi cuối, không phải lấy ra gửi lại.
+身份证号发我一下，我帮你一起订。 | Gửi mình số giấy tờ, mình đặt giúp luôn. | Đặt hộ bạn. | 身份证号 đổi thành 护照号 | 名字要跟护照上一模一样。 = Tên phải y hệt trên hộ chiếu. ; 订好了，截图发你了。 = Đặt xong rồi, gửi ảnh chụp màn hình cho bạn rồi. | 截图 = ảnh chụp màn hình.
+春节的票太难抢了，要不错开两天？ | Vé Tết khó săn quá, hay đi lệch hai ngày? | Đổi kế hoạch. | 两天 | 先坐到武汉，再倒车。 = Đi đến Vũ Hán trước rồi đổi tàu. ; 实在不行就拼车回去。 = Cùng lắm thì đi xe ghép về. | 错开 = tránh trùng giờ, trùng ngày.
+票买好了，G101，三号车厢十二A。 | Mua vé xong rồi, G101, toa ba ghế 12A. | Báo thông tin vé. | số tàu, toa, ghế | 几点开车？ = Mấy giờ tàu chạy? ; 别忘了带证件。 = Đừng quên mang giấy tờ. | 车厢 = toa. Tàu cao tốc không cần vé giấy, dùng giấy tờ vào ga.
+@hoithoai 两分钟就没了 | Hai phút là hết | A Linh ngồi cạnh Tiểu Lưu, xem bạn săn vé Tết trên điện thoại. | 阿玲, xem cho vui | 小刘, muốn về quê vợ ở Thành Đô
+A: 你干吗呢？手指头都快点出火了。 | Bạn làm gì thế? Ngón tay bấm sắp bốc lửa rồi.
+B: 抢票！十点放票，现在十点零二，二等座没了！ | Săn vé! Mười giờ mở bán, giờ mười giờ hai phút, ghế hạng hai hết rồi!
+A: 两分钟就没了？一等座呢？ | Hai phút là hết? Ghế hạng nhất thì sao?
+B: 也没了，就剩商务座，一张三千多，够我过三个春节。 | Cũng hết, chỉ còn hạng thương gia, một vé hơn ba nghìn, đủ mình ăn ba cái Tết.
+A: 那怎么办？坐飞机？ | Thế làm sao? Đi máy bay?
+B: 旺季机票更贵。我先候补，有人退票就是我的。 | Mùa cao điểm vé máy bay còn đắt hơn. Mình đăng ký chờ đã, có người trả vé là của mình.
+A: 能不能先坐到西安，再换车去成都？ | Đi đến Tây An trước rồi đổi tàu sang Thành Đô được không?
+B: 哎，这个主意好！西安的还有……靠过道，没关系，抢到了！ | Ơ, ý hay! Tây An còn... cạnh lối đi, không sao, giành được rồi!
+A: 恭喜恭喜！从西安到成都的呢？ | Chúc mừng chúc mừng! Thế chặng Tây An đi Thành Đô?
+B: 哎呀，光顾着高兴了，也没了…… | Ôi, mải mừng quá, cũng hết mất rồi...
+* 手指头都快点出火了 | Nói quá: bấm nhanh đến sắp tóe lửa. 点 = chạm màn hình.
+* 够我过三个春节 | Than giá đắt bằng cách so với thứ khác, vừa vui vừa rõ.
+* 光顾着高兴了 | 光顾着 + động từ = mải… mà quên việc khác.
+@hoithoai 我想改签 | Tôi muốn đổi vé | Quầy vé ga cao tốc. A Linh cần về Bắc Kinh sớm hơn vì có việc gấp. | 阿玲, hành khách | 售票员, nhân viên bán vé
+A: 您好，我有一张明天晚上去北京的票，想改签到今天。 | Chào chị, em có vé tối mai đi Bắc Kinh, muốn đổi sang hôm nay.
+B: 证件给我看一下。您想改到几点？ | Cho tôi xem giấy tờ. Bạn muốn đổi sang mấy giờ?
+A: 越早越好。最近的一趟是几点？ | Càng sớm càng tốt ạ. Chuyến gần nhất mấy giờ?
+B: 十五分钟以后有一趟，不过您可能赶不上，还要过安检。 | Mười lăm phút nữa có một chuyến, nhưng chắc bạn không kịp, còn phải qua an ninh.
+A: 那下一趟呢？ | Thế chuyến sau ạ?
+B: 三点二十，G126，二等座没有了，一等座还有两张，要补差价一百八。 | Ba giờ hai mươi, G126, ghế hạng hai hết rồi, hạng nhất còn hai vé, phải bù chênh lệch một trăm tám.
+A: 一百八……有没有慢一点儿、便宜一点儿的？ | Một trăm tám... có chuyến nào chậm hơn, rẻ hơn không ạ?
+B: 四点零五有一趟D字头的，要多坐一个半小时，不用补钱，还能退您四十。 | Bốn giờ năm có chuyến đầu D, phải đi thêm tiếng rưỡi, không phải bù tiền, còn trả lại bạn bốn mươi.
+A: 几点到北京？ | Mấy giờ đến Bắc Kinh ạ?
+B: 晚上十点四十。到了还赶得上地铁。 | Mười giờ bốn mươi tối. Đến nơi vẫn kịp tàu điện.
+A: 那就这趟吧，麻烦给我靠窗的。改签要手续费吗？ | Vậy lấy chuyến này, phiền chị cho em ghế cạnh cửa sổ. Đổi vé có mất phí không ạ?
+B: 不收。好了，八号车厢六F，靠窗。四十块原路退给您。二楼进站，别走错了。 | Không thu. Xong rồi, toa tám ghế 6F, cạnh cửa sổ. Bốn mươi tệ hoàn về nguồn cũ. Vào ga ở tầng hai, đừng đi nhầm.
+* 越早越好 | 越…越好 = càng… càng tốt: 越快越好, 越简单越好.
+* D字头的 | Tàu có số hiệu bắt đầu bằng D. 字头 = chữ đầu.
+* 那就这趟吧 | Chốt lựa chọn: 那就…吧. Ngắn gọn, dứt khoát.
+@khaungu
+? Hỏi còn vé không
+- congso | 请问三号去广州的航班还有余票吗？ | Xin hỏi chuyến bay ngày mùng ba đi Quảng Châu còn vé không? | Gọi tổng đài. 余票 = vé còn.
+- thuong | 明天去上海的还有吗？ | Vé mai đi Thượng Hải còn không? | Ở quầy.
+- khau | 还有没有？站票也行！ | Còn không? Vé đứng cũng được! | Gấp, dịp Tết.
+? Báo không mua được vé
+- thuong | 票卖完了，我再想想办法。 | Vé bán hết rồi, để mình nghĩ cách. | Hằng ngày.
+- khau | 没抢着，又白等了。 | Không giành được, lại đợi công toi. | Bạn bè.
+- lichsu | 很遗憾，这趟车的票已经售完了。 | Rất tiếc, vé chuyến này đã bán hết. | Nhân viên nói với khách.
+? Nói vé đắt
+- sach | 旺季票价大幅上涨。 | Mùa cao điểm giá vé tăng mạnh. | Tin tức.
+- thuong | 这个时候机票比平时贵一倍。 | Dịp này vé máy bay đắt gấp đôi ngày thường. | Hằng ngày.
+- khau | 这是要我飞头等舱的命吗？ | Định bắt mình bay hạng nhất đấy à? | Đùa khi thấy giá vé.
+@nguphap
+= 光 + V / 光 + N + 就 | Chỉ riêng… đã… | 光 giới hạn phạm vi để cho thấy phần đó thôi đã nhiều. 光顾着 = chỉ mải.
++ 光安检就排了半个小时。 | Riêng an ninh đã xếp hàng nửa tiếng.
++ 别光看价格，也看看时间。 | Đừng chỉ nhìn giá, xem cả giờ nữa.
+x 光我一个人去。 | 就我一个人去。 | Nói "chỉ một mình tôi" thường dùng 就 hoặc 只有.
+= 越 A 越 B | Càng… càng… | B là tính từ hoặc động từ tâm lý, không thêm 很. 越来越 + tính từ = ngày càng.
++ 票订得越早越便宜。 | Vé đặt càng sớm càng rẻ.
++ 他越想越后悔。 | Anh ấy càng nghĩ càng hối hận.
+x 春节越近票越很难买。 | 春节越近票越难买。 | Sau 越 không dùng 很, 非常.
+= V + 到 + thời điểm / nơi | Đến (mốc) | 改签到晚上, 推迟到明天, 坐到武汉: 到 dẫn điểm cuối.
++ 会议推迟到周五了。 | Cuộc họp lùi đến thứ Sáu rồi.
++ 我只坐到南京。 | Tôi chỉ đi đến Nam Kinh.
+x 我想改签在明天。 | 我想改签到明天。 | Đổi sang một mốc mới thì dùng 到, không dùng 在.
+@baitap
+chon | 没票了，先___吧，有人退就是你的。 | 候补 / 改签 / 往返 / 转机 | 候补 = đăng ký chờ vé trả lại.
+dien | 我想把上午的票改___到晚上。 | 签 | đổi vé | 改签 = đổi giờ, đổi chuyến.
+xep | 票 / 订得 / 越早 / 越 / 便宜 | Vé đặt càng sớm càng rẻ. | V + 得 + 越…越….
+sua | 春节越近，票越很难买。 | 春节越近，票越难买。 | Bỏ 很 sau 越.
+vt | Tôi muốn mua hai vé tàu cao tốc đi Thượng Hải ngày mai. | 我想买两张明天去上海的高铁票。 / 我要买两张明天去上海的高铁票。 / 买两张明天去上海的高铁票。 | Tất cả định ngữ đứng trước 高铁票, nối bằng 的.
+tv | 转机便宜一半，可是要多等五个小时。 | Nối chuyến rẻ một nửa nhưng phải đợi thêm năm tiếng. | 多 + động từ + số lượng = làm thêm bao nhiêu.
+tunhien | Bạn xin giường dưới cho mẹ ở quầy vé. | 我妈年纪大了，有下铺吗？ / 给我下面的床。 / 我的妈妈不能是上面的。 | Nêu lý do ngắn rồi hỏi.
+ht | A: 三点那趟没票了，四点的行吗？ ## B: ___ | 行，那就四点的吧。 / 三点是下午。 / 我没有四点。 | 那就…吧 để chốt lựa chọn thay thế.
+tl | Bạn mua vé máy bay cho 5 giờ chiều nhưng cuộc họp kéo dài. Gọi hãng bay đổi chuyến. | 您好，我订了今天下午五点从北京飞广州的航班，订单尾号六二八。我这边临时有事走不开，想改签到晚上八点以后的航班。请问还有座位吗？差价和手续费一共是多少？ | Nêu chuyến và mã đặt ; Nói rõ muốn đổi sang khi nào ; Hỏi tổng chi phí
+viet | Viết 6–8 câu so sánh đi tàu và đi máy bay cho một chuyến bạn biết rõ. | 从北京去上海，我一般坐高铁。飞机只飞两个小时，可是光去机场就要一个多小时，再加上安检、等行李，其实差不多。高铁站在市里，坐地铁就能到，而且很少晚点。坐在靠窗的位子，看着外面的田野，喝杯茶，五个小时很快就过去了。当然，要是去更远的地方，比如广州，我还是会选飞机。票价方面，淡季的机票有时候比高铁还便宜，所以最好两个都查一查。 | Có tính tổng thời gian ; Dùng 光…就… ; Nêu khi nào chọn cách kia
+@thucchien 最后一张票 | Tối 28 Tết, chỉ còn một vé tàu về Thành Đô. Bạn và một người lạ cùng đến quầy một lúc. Người đó bảo mẹ đang nằm viện. | Bạn, cũng đang muốn về nhà | 陌生人, người đàn ông mắt đỏ hoe | Tìm được cách mà bạn không phải hối hận
+= n1 | 求求你了，我妈昨天住院，我一定得今天晚上回去…… | Xin bạn, mẹ tôi hôm qua nhập viện, tối nay tôi nhất định phải về...
+> + | 您先别急。售票员，麻烦您帮我们查一下，有没有中转的票？两个人的。 | Anh đừng cuống. Chị ơi, phiền chị tra giúp có vé nối chuyến nào không? Cho hai người. | Mở rộng lựa chọn trước khi phải nhường hay giành. | n2
+> = | 我也是急着回家啊…… | Tôi cũng đang vội về nhà mà... | Thật lòng, nhưng cả hai đang kẹt ở một tấm vé. | n3
+> - | 谁知道你说的是真的假的？ | Ai biết anh nói thật hay giả? | Nghi ngờ người đang hoảng, câu này khó rút lại. | k3
+= n2 | 有是有，先到重庆，明天早上再换高铁，比直达晚五个小时。 | Có thì có, đến Trùng Khánh trước, sáng mai đổi cao tốc, muộn hơn đi thẳng năm tiếng.
+> + | 晚五个小时对我没什么。大哥，直达那张您拿着，我走重庆。 | Muộn năm tiếng với tôi không sao. Anh ơi, vé đi thẳng anh lấy, tôi đi đường Trùng Khánh. | Bạn vẫn về được nhà và anh ấy kịp gặp mẹ. | n4
+> = | 那您坐中转的，行吗？ | Vậy anh đi vé nối chuyến nhé? | Công bằng thôi, nhưng năm tiếng với anh ấy có thể rất dài. | k2
+= n3 | （低头）我知道，大过年的，谁都不容易。要不……你先买吧。 | (Cúi đầu) Tôi biết, Tết nhất ai cũng chẳng dễ. Hay... bạn mua trước đi.
+> + | 等一下，也许有别的办法。咱们问问中转和候补，说不定都能走。 | Khoan, có lẽ còn cách khác. Mình hỏi vé nối chuyến với vé chờ, biết đâu cả hai đều đi được. | Đáp lại sự nhường nhịn bằng nỗ lực tìm cách. | n2
+> - | 那我就不客气了。 | Thế tôi không khách sáo nhé. | Không sai luật, nhưng bạn sẽ nhớ mãi ánh mắt ấy. | k3
+= n4 | 兄弟，我都不知道怎么谢你。这是我电话，到了成都，一定让我请你吃顿饭！ | Người anh em, tôi không biết cảm ơn thế nào. Đây là số tôi, đến Thành Đô nhất định để tôi mời một bữa!
+> + | 好，等阿姨出院了，咱们一起吃火锅。快去吧，别误了车，祝阿姨早日康复。 | Được, đợi bác gái ra viện mình cùng ăn lẩu. Anh đi mau kẻo lỡ tàu, chúc bác chóng khỏe. | Ấm áp, hướng về người mẹ, lại giục anh kịp giờ. | k1
+> = | 不用谢，不用谢。 | Không cần cảm ơn đâu. | Khiêm tốn, chỉ hơi vội khép lại một mối duyên. | k2
+! k1 | tot | Một tin nhắn sáng mùng Một | "Mẹ tôi đỡ nhiều rồi, chúc mừng năm mới!" Khi chỉ còn một vé, hỏi thêm một câu "còn cách nào khác không" có thể cứu cả hai.
+! k2 | vua | Ai cũng về được nhà | Mọi người đều có vé. Một việc tốt nho nhỏ, chỉ là chưa thành câu chuyện dài.
+! k3 | xau | Chuyến tàu im lặng | Bạn có vé, nhưng cả chặng đường cứ nghĩ về người kia. Trước lúc tranh nhau, hãy hỏi nhân viên xem còn lựa chọn nào.

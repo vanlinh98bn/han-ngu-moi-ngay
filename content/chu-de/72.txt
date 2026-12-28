@@ -1,0 +1,117 @@
+@muctieu
+- Nói công nghệ đã đổi đời sống thế nào, cụ thể ở đâu
+- Bàn lợi, hại và ranh giới của trí tuệ nhân tạo
+- Giúp người chưa quen công nghệ không bị bỏ lại
+@tinhhuong
+Tối thứ sáu, A Minh cho chạy thử ứng dụng học tiếng Trung của mình. Mẹ cậu gọi: "Mẹ bấm vào hình con mèo rồi, giờ nó bảo mẹ là người mới, có đúng không con?"
+@ketqua
+- Kể trước và sau khi có một công nghệ
+- Nêu lo ngại về dữ liệu, việc làm mà không cực đoan
+- Dùng được 甚至, 使, 从而
+@tuvung
+科技 | danh từ | khoa học công nghệ | 科技发展 = phát triển công nghệ | 科技改变了我们等人的方式。 | Công nghệ đã đổi cách chúng ta chờ một người. | 科学 + 技术. | thuong
+人工智能 | cụm danh từ | trí tuệ nhân tạo | 使用人工智能 = dùng trí tuệ nhân tạo | 人工智能能写文章，可是不知道我奶奶的味道。 | Trí tuệ nhân tạo viết được bài, nhưng không biết mùi vị của bà mình. | Khẩu ngữ nói luôn AI. | thuong
+智能手机 | cụm danh từ | điện thoại thông minh | 用智能手机 = dùng điện thoại thông minh | 我爷爷八十岁学会了用智能手机。 | Ông mình tám mươi tuổi học được cách dùng điện thoại thông minh. | Nói gọn: 手机. | thuong
+算法 | danh từ | thuật toán | 被算法推荐 = được thuật toán gợi ý | 算法比我妈还了解我爱看什么。 | Thuật toán còn hiểu mình thích xem gì hơn cả mẹ. | Từ rất thời sự. | thuong
+取代 | động từ | thay thế | 被机器取代 = bị máy thay thế | 有些工作会被取代，有些工作会出现。 | Có việc sẽ bị thay, có việc sẽ xuất hiện. | 代替 nhẹ hơn, có thể tạm thời. | thuong
+数据 | danh từ | dữ liệu, số liệu | 个人数据 = dữ liệu cá nhân | 这个软件要的数据太多了，我没装。 | Phần mềm này đòi nhiều dữ liệu quá, mình không cài. | 数 đọc shù. | thuong
+泄露 | động từ | rò rỉ, làm lộ | 泄露信息 = lộ thông tin | 我的电话号码不知道在哪儿泄露了。 | Số điện thoại của mình không biết bị lộ ở đâu. | Đọc xièlòu. | thuong
+依赖症 | danh từ | chứng lệ thuộc | 手机依赖症 = chứng nghiện điện thoại | 出门忘带手机就心慌，这是手机依赖症吧？ | Ra khỏi nhà quên điện thoại là hoảng, đây là chứng nghiện điện thoại nhỉ? | Nói đùa là chính, không phải chẩn đoán. | thuong
+自动化 | động từ / danh từ | tự động hóa | 工厂自动化 = tự động hóa nhà máy | 工厂自动化以后，他改学修机器人了。 | Nhà máy tự động hóa xong, anh ấy chuyển sang học sửa rô bốt. | 化 = hóa. | thuong
+研发 | động từ | nghiên cứu phát triển | 研发软件 = phát triển phần mềm | 他研发这个软件用了半年。 | Anh ấy phát triển phần mềm này mất nửa năm. | Trang trọng hơn 做. | thuong
+漏洞 | danh từ | lỗ hổng | 发现漏洞 = phát hiện lỗ hổng | 第一个发现漏洞的，是阿明的妈妈。 | Người đầu tiên phát hiện lỗ hổng là mẹ A Minh. | Cũng nói lỗ hổng lập luận. | thuong
+普及 | động từ / tính từ | phổ cập | 越来越普及 = ngày càng phổ biến | 手机支付普及以后，我很久没见过硬币了。 | Từ khi thanh toán điện thoại phổ biến, lâu lắm mình không thấy tiền xu. | 普遍 là tính từ chỉ sự rộng khắp. | thuong
+更新 | động từ | cập nhật | 更新软件 = cập nhật phần mềm | 手机一更新，我爸就找不到相机了。 | Điện thoại cứ cập nhật là bố mình không tìm thấy máy ảnh. | 更 ở đây đọc gēng. | thuong
+卸载 | động từ | gỡ cài đặt | 卸载软件 = gỡ phần mềm | 考试以前，我把游戏卸载了三次。 | Trước kỳ thi mình gỡ trò chơi ba lần. | 载 đọc zài. Trái nghĩa: 安装. | thuong
+双刃剑 | danh từ | con dao hai lưỡi | 是一把双刃剑 = là con dao hai lưỡi | 技术是双刃剑，要看握在谁手里。 | Công nghệ là con dao hai lưỡi, phải xem ai cầm. | Hơi mòn trong bài văn, nên kèm ví dụ. | thuong
+@maucau
+没有手机的时候，我们是怎么约人的？ | Hồi chưa có điện thoại, mình hẹn nhau kiểu gì nhỉ? | Mở đề tài. | 约人 | 说好七点，就等到七点半。 = Hẹn bảy giờ thì đợi tới bảy rưỡi. ; 现在晚一分钟都要发消息。 = Giờ muộn một phút cũng phải nhắn. | So sánh trước–sau dễ gợi chuyện nhất.
+我现在连去过的路都要开导航，甚至去我妈家。 | Giờ đường từng đi mình cũng mở bản đồ, thậm chí về nhà mẹ. | Tự thú. | 去我妈家 | 甚至忘了自己的号码。 = Thậm chí quên cả số của mình. ; 没电就像没了眼睛。 = Hết pin như mất đôi mắt. | 甚至 đẩy ví dụ lên mức cao nhất.
+技术使生活更方便，也使人更着急。 | Công nghệ khiến cuộc sống tiện hơn, cũng khiến người ta nóng vội hơn. | Nêu hai tác động. | 生活更方便, 人更着急 | 消息晚回五分钟，就有人不高兴。 = Trả lời chậm năm phút là có người không vui. ; 以前一封信等一个月。 = Trước một lá thư đợi cả tháng. | 使 trang trọng, hợp nói lý lẽ.
+你担心人工智能会取代你的工作吗？ | Bạn có lo trí tuệ nhân tạo thay công việc của bạn không? | Đặt câu hỏi. | 你的工作 | 我更担心不会用它的人。 = Mình lo cho người không biết dùng nó hơn. ; 有些事只有人能做。 = Có việc chỉ con người làm được. | Hỏi nỗi lo, đừng hù dọa.
+它帮我查资料，可是决定还是我来做。 | Nó giúp mình tra tài liệu, nhưng quyết định vẫn là mình. | Nêu cách dùng. | 查资料 | 它写的，我都要再检查一遍。 = Nó viết gì mình cũng kiểm tra lại. ; 它也会说错，而且说得很自信。 = Nó cũng nói sai, mà nói rất tự tin. | Nêu ranh giới giữa công cụ và người dùng.
+装软件以前，看看它要什么权限。 | Trước khi cài phần mềm, xem nó đòi quyền gì. | Nhắc an toàn. | Câu cố định | 一个手电筒，为什么要看我的照片？ = Một cái đèn pin sao lại đòi xem ảnh của tôi? ; 不给也能用，就别给。 = Không cho mà vẫn dùng được thì đừng cho. | 权限 = quyền truy cập.
+字太小了，能不能调大一点儿？ | Chữ nhỏ quá, chỉnh to lên được không? | Giúp người lớn tuổi. | 字, 大 | 这个按钮叫什么？ = Cái nút này gọi là gì? ; 您慢慢点，点错了也不会坏。 = Bác cứ từ từ bấm, nhầm cũng không hỏng. | Dạy bằng việc họ cần, không dạy hết chức năng.
+不会用手机的人，也应该能看病、坐车。 | Người không biết dùng điện thoại cũng phải được khám bệnh, đi xe. | Nói về công bằng. | 看病、坐车 | 窗口别都关了。 = Đừng đóng hết các quầy. ; 科技应该等一等走得慢的人。 = Công nghệ nên đợi người đi chậm. | Quan điểm rõ, có hình ảnh.
+我每天晚上九点以后不看屏幕。 | Mỗi tối sau chín giờ mình không nhìn màn hình. | Đặt giới hạn. | 九点 | 手机放在客厅充电。 = Để điện thoại sạc ngoài phòng khách. ; 第一个星期特别难受。 = Tuần đầu khó chịu lắm. | Một quy tắc nhỏ, dễ giữ.
+工具没有好坏，看人怎么用。 | Công cụ không có tốt xấu, tùy người dùng. | Kết. | 工具 | 可是设计它的人也有责任。 = Nhưng người thiết kế nó cũng có trách nhiệm. ; 这句话只说对了一半。 = Câu này chỉ đúng một nửa. | Nêu ý rồi tự phản biện làm lập luận sâu hơn.
+@hoithoai 第一个用户 | Người dùng đầu tiên | Mẹ A Minh, qua video, tay cầm điện thoại rất xa mắt. | 妈妈 | 阿明
+A: 儿子，我点了那只小猫，它说我是"新朋友"，对不对？ | Con ơi, mẹ bấm con mèo, nó bảo mẹ là "bạn mới", đúng không?
+B: 对！妈，您是第一个用户！字看得清楚吗？ | Đúng! Mẹ là người dùng đầu tiên! Chữ nhìn rõ không ạ?
+A: 太小了，我把手机拿到阳台才看见。 | Nhỏ quá, mẹ cầm ra tận ban công mới thấy.
+B: 糟了，我都没想到。我马上更新，把字调大。 | Chết, con không nghĩ tới. Con cập nhật ngay, chỉnh chữ to lên.
+A: 还有，它问我要电话号码，我没给。你不是说别乱给吗？ | Còn nữa, nó hỏi số điện thoại, mẹ không cho. Chẳng phải con bảo đừng cho lung tung sao?
+B: ……妈，您又发现了一个漏洞。学中文根本不需要这个数据，我删掉。 | ... Mẹ lại phát hiện một lỗ hổng nữa. Học tiếng Trung đâu cần dữ liệu này, con xóa.
+A: 那我合格了吗？ | Thế mẹ đạt chưa?
+B: 您是我们公司最好的研发人员。工资用水果付，行吗？ | Mẹ là nhân viên phát triển giỏi nhất công ty con. Trả lương bằng hoa quả được không ạ?
+* 把手机拿到阳台才看见 | Người dùng thật cho biết điều lập trình viên không thấy.
+* 学中文根本不需要这个数据 | Nguyên tắc hay: không cần thì đừng hỏi.
+@hoithoai 机器会不会写小说 | Máy có viết tiểu thuyết được không | Quán cà phê. Tiểu Lộc vừa nhờ trí tuệ nhân tạo viết thử chương cuối. | 小鹿 | 小周
+A: 我让人工智能写了我小说的最后一章，三秒钟。我写了三个月。 | Mình bảo trí tuệ nhân tạo viết chương cuối tiểu thuyết, ba giây. Mình viết mất ba tháng.
+B: 写得怎么样？ | Viết thế nào?
+A: 很通顺，甚至有几句挺漂亮。看完我难受了一晚上：我会不会被取代？ | Rất trôi chảy, thậm chí có mấy câu khá đẹp. Đọc xong mình buồn cả tối: liệu mình có bị thay thế không?
+B: 给我看看……嗯，"她站在雨中，泪水和雨水混在一起"。你会这么写吗？ | Đưa xem nào... ừm, "Nàng đứng trong mưa, nước mắt hòa cùng nước mưa". Bạn có viết thế không?
+A: 不会。她最讨厌下雨，她会先骂一句，然后去买伞。 | Không. Cô ấy ghét mưa nhất, cô ấy sẽ chửi một câu rồi đi mua ô.
+B: 你看，它知道"人"会怎么样，你知道"她"会怎么样。 | Đấy, nó biết "người ta" sẽ thế nào, bạn biết "cô ấy" sẽ thế nào.
+A: ……这句话我可以用吗？ | ... Câu này mình dùng được không?
+B: 用吧，不收费。相机刚普及的时候，画家也怕没饭吃，后来反而画出了照片拍不到的东西。 | Dùng đi, miễn phí. Hồi máy ảnh mới phổ biến, họa sĩ cũng sợ đói, sau lại vẽ ra thứ ảnh không chụp được.
+A: 所以技术使我们更清楚，什么是自己的。 | Nên công nghệ khiến ta rõ hơn cái gì là của mình.
+B: 对，不过它也不是没用。让它帮你找错别字，从而省出时间写她骂人的那句。 | Đúng, nhưng nó không phải vô dụng. Để nó tìm lỗi chính tả, nhờ đó dư thời gian viết câu cô ấy chửi.
+A: 那句我改了十九遍。 | Câu đó mình sửa mười chín lần rồi.
+B: 十九遍，机器会说："任务完成了，为什么还改？" | Mười chín lần, máy sẽ bảo: "Nhiệm vụ xong rồi, sao còn sửa?"
+* 它知道"人"会怎么样，你知道"她"会怎么样 | Phân biệt cái chung và cái riêng: lập luận gọn, sâu.
+* 不过它也不是没用 | Không rơi vào hai cực khen hết hoặc chê hết.
+@khaungu
+? Nói về ảnh hưởng của công nghệ
+- sach | 科技进步深刻改变了人类的生活方式。 | Tiến bộ công nghệ làm thay đổi sâu sắc lối sống con người. | Bài luận.
+- thuong | 现在干什么都离不开手机。 | Giờ làm gì cũng không rời được điện thoại. | Trò chuyện.
+- khau | 手机在，人在；手机没电，人也没电。 | Điện thoại còn thì người còn; điện thoại hết pin, người cũng hết pin. | Đùa.
+? Nói máy móc trục trặc
+- congso | 系统出现异常，正在处理。 | Hệ thống gặp sự cố, đang xử lý. | Thông báo.
+- thuong | 我的手机又死机了。 | Điện thoại mình lại treo rồi. | Hằng ngày.
+- khau | 重启一下，包治百病。 | Khởi động lại đi, chữa bách bệnh. | Mẹo ai cũng biết.
+? Bày tỏ lo ngại
+- sach | 个人信息安全不容忽视。 | An toàn thông tin cá nhân không thể xem nhẹ. | Văn viết.
+- thuong | 我不太敢什么都交给它。 | Mình không dám giao hết cho nó. | Trao đổi.
+- khau | 我刚说想吃面，手机就推荐面馆，吓人！ | Mình vừa nói thèm mì, điện thoại đã gợi ý quán mì, sợ thật! | Kể chuyện.
+@nguphap
+= …，甚至… | …, thậm chí… | Nêu ví dụ vượt mức chờ đợi. Đứng trước phần được nhấn.
++ 他忙得没时间吃饭，甚至没时间喝水。 | Cậu ấy bận không có giờ ăn, thậm chí không có giờ uống nước.
++ 这首歌大家都会，甚至我奶奶也会。 | Bài này ai cũng biết, thậm chí bà mình cũng biết.
+x 他甚至是老师。 (không có mức nào trước đó) | 他是老师。 | 甚至 cần một chuỗi tăng dần đứng trước.
+= A 使 B + V / Adj | A khiến B… | Văn viết, trang trọng; khẩu ngữ dùng 让. Sau 使 phải có người hoặc vật chịu tác động.
++ 这次经历使我成熟了很多。 | Lần trải nghiệm này khiến mình trưởng thành nhiều.
++ 手机使距离变短了。 | Điện thoại làm khoảng cách ngắn lại.
+x 使我很高兴，他来了。 | 他来了，使我很高兴。 | Nguyên nhân đứng trước 使.
+= …，从而… | …, nhờ đó / từ đó… | Vế sau là kết quả của vế trước, cùng chủ ngữ, văn viết hoặc nói chững chạc.
++ 我们改了时间，从而避免了堵车。 | Chúng tôi đổi giờ, nhờ đó tránh được kẹt xe.
++ 他每天复习，从而提高了成绩。 | Ngày nào nó cũng ôn, từ đó nâng được điểm.
+x 从而我累了，我睡了。 | 我累了，所以睡了。 | 从而 không mở đầu câu và không dùng cho chuyện vặt đời thường.
+@baitap
+chon | 有些工作会被机器___，有些新工作会出现。 | 取代 / 卸载 / 更新 / 泄露 | 取代 = thay thế.
+dien | 技术是双刃___，要看握在谁手里。 | 剑 | kiếm | 双刃剑 = con dao hai lưỡi.
+xep | 这首歌 / 大家都会 / ， / 甚至 / 我奶奶 / 也会 | Bài này ai cũng biết, thậm chí bà mình cũng biết. | …, 甚至…也….
+sua | 使我很高兴，他来了。 | 他来了，使我很高兴。 / 他来了，让我很高兴。 / 他来使我很高兴。 | Nguyên nhân trước 使.
+vt | Nó giúp mình tra tài liệu, nhưng quyết định vẫn là mình. | 它帮我查资料，可是决定还是我来做。 / 它帮我查资料，但是决定还是我来做。 / 它帮我查资料，不过决定还是我来做。 | 还是我来做 = vẫn do mình làm.
+tv | 科技应该等一等走得慢的人。 | Công nghệ nên đợi người đi chậm một chút. | 等一等 = đợi một chút.
+tunhien | Bố bạn lại lỡ xóa mất ứng dụng gọi video. | 没事儿，爸，我陪您装一次，您自己点。 / 您怎么又弄丢了！ / 您别用了。 | Kiên nhẫn và để bố tự làm.
+ht | A: 人工智能什么都会，以后还学外语干什么？ ## B: ___ | 它能翻译句子，可是交朋友还得自己来。 / 那就别学了。 / 它不会做饭。 | Chỉ ra điều công cụ không thay được.
+tl | Một công nghệ đã đổi cuộc sống của bạn thế nào? (5–7 câu, có mặt trái) | 对我影响最大的是地图。以前去一个新地方，我得问三个人，每个人说的都不一样，可是因此认识了不少人。现在手机使我不会迷路，甚至能告诉我哪节车厢离出口最近。可是上个月手机没电，我发现自己连家附近的路都说不清楚。所以现在每个星期天，我会关掉导航走一次，走错了，就当散步。 | Có trước và sau ; Có mặt trái ; Có cách tự cân bằng
+viet | Viết 8–10 câu: "Nếu một ngày không có điện thoại". | 早上没有闹钟，我是被鸟叫醒的，已经九点了。我想看天气，只好打开窗户，把手伸出去。去公司的路上，我第一次发现那栋老楼的屋顶上有一棵树。中午没法付钱，老板说："明天再给吧，我认识你。"原来他认识我。下午有人找不到我，直接走到了我的桌子前面，我们聊了十分钟，解决了一个星期的问题。晚上回家，我把手机从抽屉里拿出来，有四十七条消息。我一条一条看完，没有一条是真正着急的。 | Có trình tự một ngày ; Có phát hiện ; Kết có dư vị
+@thucchien 车站的老人 | Ga tàu, quầy vé đã đóng, chỉ còn máy tự động. Một cụ bà cầm tờ tiền năm mươi tệ đứng trước màn hình, sau lưng là hàng người sốt ruột. | Bạn | 老奶奶 | Giúp bà mua vé mà bà không thấy mình là gánh nặng
+= n1 | 姑娘，这个机器不要我的钱…… | Cháu ơi, cái máy này không nhận tiền của bà...
+> + | 奶奶，不是您的问题，这个机器做得不好。您要去哪儿？咱们一起点。 | Bà ơi, không phải tại bà đâu, cái máy này làm không tốt. Bà đi đâu ạ? Mình cùng bấm nhé. | Gỡ lỗi khỏi bà ngay câu đầu. | n2
+> = | 我来帮您点吧。 | Để cháu bấm hộ bà. | Nhanh gọn, nhưng lần sau bà vẫn kẹt. | n3
+> - | 奶奶，这个得用手机，您不会用吗？ | Bà ơi, cái này phải dùng điện thoại, bà không biết dùng à? | Câu hỏi làm bà lùi ra khỏi hàng. | k3
+= n2 | 去杭州，看我孙女。她说现在都用手机买，我怕按错，花了钱还没有票。 | Đi Hàng Châu thăm cháu gái. Nó bảo giờ toàn mua bằng điện thoại, bà sợ bấm nhầm, mất tiền mà không có vé.
+> + | 按错了可以回去，您看这个"返回"。您来点"杭州"，对，就是这个！ | Bấm nhầm thì quay lại được, bà xem chữ "quay lại" này. Bà bấm "Hàng Châu" đi, đúng rồi, cái đó! | Dạy đúng nỗi sợ của bà và để bà tự bấm. | n4
+> = | 您把钱给我，我用手机付。 | Bà đưa tiền cháu, cháu trả bằng điện thoại. | Giải quyết được, rất thực tế. | k2
+= n3 | 谢谢啊，你点得太快了，我没看清。 | Cảm ơn cháu, cháu bấm nhanh quá, bà không kịp nhìn.
+> + | 对不起奶奶，咱们重新来，这次您点，我在旁边。 | Cháu xin lỗi bà, mình làm lại, lần này bà bấm, cháu đứng cạnh. | Chậm lại đúng nhịp của bà. | n2
+> - | 没关系，反正票买好了。 | Không sao, dù gì vé cũng mua xong rồi. | Có vé, nhưng bà thấy mình vô dụng. | k3
+= n4 | 出来了！票出来了！是我自己买的！ | Ra rồi! Vé ra rồi! Bà tự mua đấy!
+> + | 您太厉害了！回来的票您也会买了。我去跟车站说一声，让他们留一个窗口。 | Bà giỏi quá! Vé về bà cũng tự mua được rồi. Cháu sẽ nói với nhà ga để họ giữ lại một quầy. | Mừng với bà và nghĩ tới người tiếp theo. | k1
+> = | 太好了，您路上小心。 | Hay quá, bà đi đường cẩn thận. | Ấm áp, trọn vẹn cho một người. | k2
+! k1 | tot | Cháu gái nhận được ảnh: bà giơ tấm vé như giơ huy chương | Bạn giúp bà làm được, chứ không làm hộ. Và bạn nghĩ tới những người đứng sau bà.
+! k2 | vua | Bà lên tàu đúng giờ | Bà có vé rồi. Lần tới, thử để người ta tự bấm nút cuối cùng.
+! k3 | xau | Bà gấp tờ năm mươi tệ lại, đi về | Với người chưa quen, công nghệ là một bức tường. Câu đầu tiên của ta có thể là cánh cửa, hoặc thêm một viên gạch.

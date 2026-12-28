@@ -1,0 +1,121 @@
+@muctieu
+- Bàn điểm đến, thời gian, kinh phí của chuyến đi
+- Nêu ý thích khác nhau và tìm phương án chung
+- Kể lại chuyến đi sau khi về
+@tinhhuong
+Ba người bạn có năm ngày nghỉ. Một người muốn nằm biển, một người muốn leo núi, một người chỉ quan tâm ăn gì. Tối nay phải chốt điểm đến.
+@ketqua
+- Dẫn dắt được cuộc bàn kế hoạch nhóm
+- Lên lịch theo ngày, nói rõ ngân sách
+- Kể chuyến đi có điểm nhấn
+@tuvung
+攻略 | danh từ | cẩm nang, bí kíp | 旅游攻略 = cẩm nang du lịch ; 做攻略 = lên kế hoạch chi tiết | 他做的攻略比导游还详细。 | Cẩm nang cậu ấy làm còn chi tiết hơn hướng dẫn viên. | Bắt nguồn từ game: cách qua màn. | thuong
+自由行 | danh từ | du lịch tự túc | 去云南自由行 = đi Vân Nam tự túc | 我喜欢自由行，想在哪儿停就在哪儿停。 | Tôi thích đi tự túc, muốn dừng đâu thì dừng. | Trái với 跟团游. | thuong
+跟团 | động từ | đi theo tour | 跟团游 = du lịch theo đoàn ; 旅行团 = đoàn du lịch | 带老人出去，还是跟团省事儿。 | Đưa người già đi thì theo tour vẫn đỡ việc. | 团费 = tiền tour. | thuong
+行程 | danh từ | lịch trình | 安排行程 = sắp lịch trình ; 行程太满 = lịch dày quá | 行程别排太满，留点儿时间发呆。 | Lịch trình đừng xếp dày quá, chừa thời gian ngồi thẩn thơ. | 日程 là lịch làm việc; 行程 là lịch chuyến đi. | thuong
+预算 | danh từ | ngân sách | 每人预算两千 = ngân sách mỗi người hai nghìn ; 超预算 = vượt ngân sách | 咱们先定个预算，再决定去哪儿。 | Mình định ngân sách trước rồi quyết đi đâu. | 开销 = khoản chi tiêu thực tế. | thuong
+目的地 | danh từ | điểm đến | 选目的地 = chọn điểm đến ; 到达目的地 = đến nơi | 有时候路上的风景比目的地还美。 | Đôi khi phong cảnh dọc đường còn đẹp hơn điểm đến. | Câu ví dụ rất hay được trích trong du ký. | thuong
+打卡 | động từ | check-in | 打卡景点 = điểm check-in ; 网红打卡地 = điểm check-in nổi trên mạng | 我们不想去网红景点打卡，人太多。 | Bọn mình không muốn đến điểm hot check-in, đông quá. | Nghĩa gốc: chấm công. Còn có nghĩa làm đều một việc mỗi ngày. | than
+踩雷 | động từ | dính quả dở | 又踩雷了 = lại dính quả dở ; 避雷 = tránh chỗ dở | 那家民宿照片很美，去了才知道踩雷了。 | Homestay đó ảnh đẹp lắm, đến mới biết dính quả dở. | Gốc: giẫm phải mìn. | than
+人山人海 | thành ngữ | biển người | 到处人山人海 = đâu cũng biển người | 国庆节的长城人山人海，走都走不动。 | Quốc khánh Trường Thành biển người, đi không nổi. | Dùng cho đám đông nơi công cộng. | thuong
+风景 | danh từ | phong cảnh | 看风景 = ngắm cảnh ; 风景如画 = cảnh đẹp như tranh | 山顶的风景真美，累也值了。 | Cảnh trên đỉnh núi đẹp thật, mệt cũng đáng. | 景色 trang trọng hơn. | thuong
+轻装 | phó từ | hành lý gọn nhẹ | 轻装出发 = lên đường gọn nhẹ | 就去三天，轻装出发，一个背包够了。 | Đi có ba ngày, gọn nhẹ thôi, một ba lô là đủ. | Trái lại: 大包小包. | thuong
+水土不服 | thành ngữ | không hợp nước, lạ nước lạ cái | 有点儿水土不服 = hơi không hợp khí hậu | 刚到高原，我水土不服，吐了一晚上。 | Mới lên cao nguyên tôi lạ nước, nôn cả đêm. | Dùng cho cả người chuyển nơi làm. | thuong
+说走就走 | cụm từ | thích là đi luôn | 说走就走的旅行 = chuyến đi ngẫu hứng | 年轻的时候，我也有过说走就走的旅行。 | Hồi trẻ tôi cũng từng có những chuyến đi ngẫu hứng. | Cụm quen thuộc của giới trẻ du lịch. | thuong
+泡温泉 | cụm động từ | tắm suối nước nóng | 去泡温泉 = đi tắm suối nước nóng | 冬天爬完山泡个温泉，别提多舒服了。 | Mùa đông leo núi xong tắm suối nóng, khỏi nói sướng thế nào. | 泡 = ngâm: 泡脚, 泡茶. | thuong
+纪念品 | danh từ | đồ lưu niệm | 买纪念品 = mua đồ lưu niệm | 纪念品都差不多，不如多拍几张照片。 | Đồ lưu niệm chỗ nào cũng na ná, thà chụp thêm vài tấm ảnh. | 特产 là đặc sản (thường là đồ ăn). | thuong
+@maucau
+这次放假，你想去哪儿玩儿？ | Kỳ nghỉ này bạn muốn đi đâu chơi? | Mở đầu bàn kế hoạch. | 这次放假 | 去海边还是去山里？ = Ra biển hay lên núi? ; 有没有特别想去的地方？ = Có chỗ nào đặc biệt muốn đi không? | 去…玩儿 chỉ đi chơi, khác 去旅游 hơi trang trọng hơn.
+我来做攻略，你们负责拍照。 | Mình lên kế hoạch, các bạn phụ trách chụp ảnh. | Chia việc nhóm. | 做攻略; 拍照 | 谁会开车？ = Ai biết lái xe? ; 钱先由我来付，回来再算。 = Tiền mình trả trước, về rồi tính. | Nhóm nào cũng cần một người 做攻略 và một người 算账.
+不想太累，每天两三个地方就行。 | Không muốn quá mệt, mỗi ngày hai ba nơi là được. | Nêu nhịp đi. | 两三个 | 别五点起床啊，是去玩儿不是去上班。 = Đừng bắt năm giờ dậy, đi chơi chứ có phải đi làm đâu. ; 留一天什么都不做。 = Chừa một ngày không làm gì. | Nói trước nhịp độ để khỏi giận nhau dọc đường.
+住的地方别太偏，晚上回去不方便。 | Chỗ ở đừng hẻo lánh quá, tối về bất tiện. | Chọn chỗ ở. | 太偏 | 离景点近，贵一点儿也行。 = Gần điểm tham quan, đắt chút cũng được. ; 靠海的房间要早订。 = Phòng nhìn ra biển phải đặt sớm. | 偏 = hẻo lánh, xa trung tâm.
+要不这样，前三天去海边，后两天去爬山。 | Hay thế này, ba ngày đầu ra biển, hai ngày sau leo núi. | Dung hòa. | số ngày, nơi | 两个都去，就是路上赶一点儿。 = Đi cả hai, chỉ là đường hơi vội. ; 少数服从多数吧。 = Thiểu số phục tùng đa số đi. | 要不这样 mở ra phương án trung hòa.
+去的时候坐飞机，回来坐火车。 | Lúc đi đi máy bay, lúc về đi tàu. | Lên lịch. | 飞机, 火车 | 第一天先休息，适应一下。 = Ngày đầu nghỉ đã, thích nghi chút. ; 第三天的船票要提前订。 = Vé thuyền ngày ba phải đặt trước. | 去的时候…回来… cấu trúc kể lịch rất gọn.
+别提多美了，照片根本拍不出来。 | Đẹp khỏi nói, ảnh không chụp ra được. | Kể sau chuyến đi. | 美 | 比照片上好看一百倍。 = Đẹp hơn trong ảnh trăm lần. ; 有点儿失望，全是商店。 = Hơi thất vọng, toàn cửa hàng. | 别提多…了 = khỏi phải nói… đến mức nào.
+下雨也有下雨的玩法。 | Mưa thì có cách chơi của trời mưa. | Kế hoạch bị hỏng. | 下雨 | 错过了日出，那就看日落。 = Lỡ bình minh thì ngắm hoàng hôn. ; 计划赶不上变化。 = Kế hoạch không theo kịp thay đổi. | 有…的玩法 = có cách của nó, tinh thần của người đi nhiều.
+那儿的海鲜又新鲜又便宜，千万别错过。 | Hải sản ở đó vừa tươi vừa rẻ, tuyệt đối đừng bỏ lỡ. | Gợi ý cho người khác. | 海鲜 | 门口那家别进，专门宰游客。 = Quán ngay cổng đừng vào, chuyên chém khách. ; 早上去人少。 = Đi buổi sáng vắng. | 千万别错过 là câu giới thiệu mạnh nhất.
+虽然累，可是特别值。 | Tuy mệt nhưng rất đáng. | Tổng kết chuyến đi. | 累 | 下次还想跟你们一起去。 = Lần sau vẫn muốn đi cùng các bạn. ; 回来以后还想再去一次。 = Về rồi vẫn muốn đi lại lần nữa. | 值 = đáng, dùng như tính từ: 这钱花得值.
+@hoithoai 海边还是山里 | Ra biển hay lên núi | Nhóm ba người bàn chuyến đi năm ngày. A Linh nói chuyện với A Minh, đang ghi vào bảng. | 阿玲, muốn ra biển | 阿明, mê leo núi
+B: 五天假，目的地还没定。我提议去黄山，看日出！ | Năm ngày nghỉ, điểm đến còn chưa chốt. Mình đề nghị Hoàng Sơn, ngắm bình minh!
+A: 看日出要几点起床？ | Ngắm bình minh phải dậy mấy giờ?
+B: 三点半。 | Ba rưỡi.
+A: 我是去玩儿的，不是去上班的。我想躺在海边，什么都不做。 | Mình đi chơi chứ không phải đi làm. Mình muốn nằm biển, không làm gì cả.
+B: 躺着有什么意思？而且国庆节海边人山人海，躺都没地方躺。 | Nằm có gì vui? Với lại Quốc khánh biển người, nằm cũng chẳng có chỗ.
+A: 那黄山人就少了？ | Thế Hoàng Sơn ít người chắc?
+B: ……也是。要不去个小地方？我做攻略的时候看到福建有个岛，有海也有山，知道的人不多。 | ...Cũng phải. Hay đi chỗ nhỏ? Lúc làm kế hoạch mình thấy Phúc Kiến có một hòn đảo, có biển có núi, ít người biết.
+A: 真的？那上午你去爬山，我在沙滩上睡觉，中午一起吃海鲜！ | Thật à? Thế sáng bạn leo núi, mình ngủ trên bãi cát, trưa cùng ăn hải sản!
+B: 可以！预算呢？每个人两千够不够？ | Được! Ngân sách thì sao? Mỗi người hai nghìn đủ không?
+A: 够了，住民宿，坐高铁。行程别排太满，留一天发呆。 | Đủ, ở homestay, đi tàu cao tốc. Lịch đừng dày quá, chừa một ngày ngồi thẩn thơ.
+* 躺都没地方躺 | V + 都 + 没…V: đến nằm cũng chẳng có chỗ. Nhấn mức độ đông.
+* 那黄山人就少了 | Câu hỏi phản vấn vặn lại lý lẽ của đối phương, vui mà trúng.
+* 发呆 | Ngồi thẩn thơ, không nghĩ gì. Người trẻ Trung Quốc coi đây là một hoạt động nghỉ ngơi chính thức.
+@hoithoai 旅行回来以后 | Sau chuyến đi | Tuần sau, Tiểu Vũ (không đi được vì bận) hỏi A Linh về chuyến đảo. | 小雨, ở nhà làm việc | 阿玲, vừa đi về
+A: 快说快说，好玩儿吗？看你朋友圈，海蓝得跟假的一样。 | Kể đi kể đi, vui không? Xem khoảnh khắc của bạn, biển xanh như giả ấy.
+B: 别提多美了！不过第一天差点儿哭了。 | Đẹp khỏi nói! Nhưng ngày đầu suýt khóc.
+A: 怎么了？踩雷了？ | Sao thế? Dính quả dở à?
+B: 民宿照片上是海景房，到了一看，站在椅子上才能看见海。 | Ảnh homestay ghi phòng nhìn ra biển, đến nơi phải đứng lên ghế mới thấy biển.
+A: 哈哈哈！那后来呢？ | Ha ha ha! Rồi sao nữa?
+B: 老板特别不好意思，晚上请我们吃他自己打的鱼，还教我们看潮水。结果那顿饭成了整个行程最好的回忆。 | Chủ nhà ngại lắm, tối mời bọn mình ăn cá anh ấy tự đánh, còn dạy xem thủy triều. Rốt cuộc bữa đó thành kỷ niệm đẹp nhất cả chuyến.
+A: 阿明呢？爬山了吗？ | A Minh thì sao? Có leo núi không?
+B: 爬了，三点半起床，结果下大雨，日出没看成，淋得跟落汤鸡似的。 | Leo rồi, ba rưỡi dậy, rốt cuộc mưa to, không ngắm được bình minh, ướt như chuột lột.
+A: 计划赶不上变化啊。他是不是很失望？ | Kế hoạch không theo kịp thay đổi mà. Bạn ấy thất vọng lắm nhỉ?
+B: 没有，他说下雨也有下雨的玩法，在山上的小庙里跟老师傅喝了一上午茶。 | Không, bạn ấy bảo mưa có cách chơi của mưa, ngồi uống trà cả sáng với một ông cụ trong ngôi miếu nhỏ trên núi.
+A: 听得我都后悔没去了。一共花了多少钱？ | Nghe mà mình hối hận vì không đi. Tổng hết bao nhiêu?
+B: 每人一千八，还剩二百，买了一堆鱼干，这包是你的纪念品。 | Mỗi người một nghìn tám, còn dư hai trăm, mua một đống cá khô, gói này là quà lưu niệm của bạn.
+* 日出没看成 | V成 = làm được trọn vẹn; 没看成 = định mà rốt cuộc không được.
+* 淋得跟落汤鸡似的 | "Ướt như gà rơi vào nồi canh", tương đương "ướt như chuột lột".
+* 听得我都后悔没去了 | Người kể hay thì người nghe mới tiếc. Lời khen gián tiếp.
+@khaungu
+? Rủ đi du lịch
+- congso | 公司计划组织一次两天一夜的团建，欢迎大家提建议。 | Công ty dự kiến tổ chức một chuyến gắn kết hai ngày một đêm, mời mọi người góp ý. | Thông báo. 团建 = hoạt động gắn kết.
+- thuong | 国庆有空吗？一起出去玩儿几天吧。 | Quốc khánh rảnh không? Đi chơi mấy ngày nhé. | Bạn bè.
+- thanmat | 别想了，票我都给你买了！ | Đừng nghĩ nữa, vé mình mua cho bạn rồi! | Bạn cực thân.
+? Nói nơi đó không đáng đi
+- sach | 该景点商业化程度较高。 | Điểm này mức thương mại hóa khá cao. | Bài đánh giá.
+- thuong | 去过一次就够了，没什么特别的。 | Đi một lần là đủ, không có gì đặc biệt. | Lời khuyên bạn bè.
+- khau | 别去，纯纯的踩雷！ | Đừng đi, dính quả dở hoàn toàn! | Bạn trẻ, mạng xã hội.
+? Nói nơi đó tuyệt vời
+- sach | 风景秀丽，令人流连忘返。 | Phong cảnh hữu tình, khiến người ta quên lối về. | Văn du ký.
+- thuong | 真的值得去，我都想再去一次。 | Thật sự đáng đi, tôi muốn đi lại lần nữa. | Hằng ngày.
+- khau | 去就完了，信我！ | Cứ đi là được, tin mình! | Bạn bè.
+@nguphap
+= 别提(有)多 + 形 + 了 | Khỏi phải nói… đến mức nào | Khẩu ngữ, nhấn mức độ rất cao, dùng cho cả chuyện tốt và xấu.
++ 泡完温泉，别提多舒服了。 | Tắm suối nóng xong, khỏi nói sướng thế nào.
++ 那天堵车，别提多着急了。 | Hôm đó tắc đường, sốt ruột khỏi nói.
+x 那儿的风景别提很美。 | 那儿的风景别提多美了。 | Phải có 多 trước tính từ và 了 ở cuối.
+= 没 + V + 成 | Định mà không thành | V成 nêu việc làm được trọn; phủ định 没V成 nêu kế hoạch hỏng.
++ 下大雨，山没爬成。 | Mưa to nên không leo núi được.
++ 票卖完了，电影没看成。 | Hết vé nên không xem được phim.
+x 我们不看成日出。 | 我们没看成日出。 | Việc đã qua, phủ định bằng 没.
+= …不如… | A không bằng B, thà B | 不如 vừa so sánh vừa đề nghị. Không thêm 很 sau vế so.
++ 与其在家发呆，不如出去走走。 | Thà ra ngoài dạo còn hơn ở nhà thẫn thờ.
++ 网红店不如小巷子里的店好吃。 | Quán nổi trên mạng không ngon bằng quán trong ngõ nhỏ.
+x 跟团不如自由行很自由。 | 跟团不如自由行自由。 | Tính từ sau 不如 không đi với 很.
+@baitap
+chon | ___别排太满，留点儿时间发呆。 | 行程 / 风景 / 预算 / 纪念品 | 行程 = lịch trình chuyến đi.
+dien | 别去那家民宿，照片很美，去了才知道踩___了。 | 雷 | quả dở | 踩雷 = dính chỗ dở.
+xep | 泡完 / 温泉 / ， / 别提 / 多 / 舒服 / 了 | Tắm suối nóng xong, khỏi nói sướng thế nào. | 别提多…了.
+sua | 下大雨，我们不看成日出。 | 下大雨，我们没看成日出。 / 下大雨，日出没看成。 | Phủ định việc đã qua: 没…成.
+vt | Kế hoạch không theo kịp thay đổi. | 计划赶不上变化。 / 计划赶不上变化啊。 | Câu nói cửa miệng khi kế hoạch hỏng.
+tv | 我喜欢自由行，想在哪儿停就在哪儿停。 | Tôi thích đi tự túc, muốn dừng ở đâu thì dừng ở đó. | 想…就… với từ để hỏi lặp lại.
+tunhien | Bạn không muốn dậy lúc 5 giờ sáng trong chuyến đi. | 咱们是去玩儿的，能不能八点再出发？ / 我拒绝早起。 / 五点是不可能的时间。 | Nêu lý do vui và đề nghị giờ khác.
+ht | A: 我想去海边，你想爬山，怎么办？ ## B: ___ | 要不这样，前两天爬山，后三天去海边？ / 山在海边。 / 那我不去了。 | 要不这样 đưa phương án dung hòa.
+tl | Bạn Trung Quốc có 4 ngày ở Việt Nam, thích ăn uống và ngại chỗ đông. Gợi ý lịch trình. | 第一天在河内，上午逛老街，中午吃烤肉米线，晚上去听水上木偶戏。第二、三天去宁平，那儿风景像小桂林，人比下龙湾少多了，坐小船、骑自行车，住在田边的民宿。第四天慢慢回河内，喝杯鸡蛋咖啡，买点儿咖啡豆当纪念品。行程不赶，好吃的也不会错过。 | Chia theo ngày ; Đúng sở thích của người đi ; Có lý do chọn nơi ít người
+viet | Viết 7–9 câu kể một chuyến đi có một việc ngoài kế hoạch. | 去年春天，我和两个朋友去了一趟桂林。攻略做得很详细，几点起床、几点坐船都写好了。结果第一天就下大雨，船停了。我们坐在江边的小店里，别提多失望了。老板看我们可怜，就教我们做当地的米粉。我们一边学一边聊，不知不觉天就黑了。第二天放晴，江上全是雾，比照片上还美。回来以后，我最常想起的不是风景，而是那碗自己做的、有点儿咸的米粉。 | Có kế hoạch và việc bất ngờ ; Dùng 别提多…了 hoặc 没V成 ; Kết bằng điều đọng lại
+@thucchien 带爸妈旅行 | Bạn đưa bố mẹ đi Quế Lâm. Bố muốn đi hết các điểm, mẹ mệt mà không nói, còn bạn đã đặt lịch kín cả ngày. | Bạn, người con lên lịch | 妈妈, mệt nhưng sợ làm phiền con | Để cả nhà vui đến ngày cuối
+= n1 | （揉着膝盖）没事儿没事儿，妈不累，走吧，下一个地方。 | (Xoa đầu gối) Không sao không sao, mẹ không mệt, đi thôi, chỗ tiếp theo.
+> + | 妈，是我走累了，咱们先坐下喝杯茶吧，风景又跑不了。 | Mẹ, con mới là người mỏi, mình ngồi uống trà đã, phong cảnh có chạy đi đâu. | Nhận phần mệt về mình để mẹ đỡ ngại. | n2
+> = | 妈，您累了就说啊。 | Mẹ mệt thì cứ nói chứ. | Đúng, nhưng mẹ sẽ lại nói không mệt. | n3
+> - | 那快点儿，四点的船要开了。 | Thế nhanh lên mẹ, thuyền bốn giờ sắp chạy. | Lịch trình thắng, đầu gối của mẹ thua. | k3
+= n2 | 哎，坐下真舒服。就是怕耽误你爸看那个什么洞。 | Ôi, ngồi xuống dễ chịu thật. Chỉ sợ lỡ việc bố con xem cái động gì ấy.
+> + | 不耽误。让爸跟导游去看洞，咱俩在这儿看江。晚上让他给咱们讲。 | Không lỡ đâu mẹ. Để bố đi xem động với hướng dẫn viên, hai mẹ con mình ngắm sông. Tối bố kể cho nghe. | Tách nhóm hợp lý, ai cũng được điều mình thích. | n4
+> = | 那洞就不去了，都休息。 | Vậy bỏ xem động, cả nhà nghỉ. | Mẹ đỡ mệt nhưng bố sẽ tiếc cả tối. | k2
+= n3 | 真不累。票都买了，不去多浪费啊。 | Không mệt thật mà. Vé mua rồi, không đi phí lắm.
+> + | 票是小事儿，您的腿是大事儿。咱们慢慢走，歇十分钟走十分钟。 | Vé là chuyện nhỏ, chân mẹ là chuyện lớn. Mình đi từ từ, nghỉ mười phút đi mười phút. | Nói rõ điều gì quan trọng hơn. | n2
+> - | 也对，一张票一百多呢。 | Cũng phải, một vé hơn trăm tệ mà. | Mẹ sẽ cố đi, và ngày mai cả nhà ở khách sạn. | k3
+= n4 | 这江真漂亮。妈年轻的时候就想来，没想到老了还能跟你来。 | Sông đẹp thật. Hồi trẻ mẹ đã muốn đến, không ngờ già rồi còn được đi với con.
+> + | 您哪儿老了？明年咱们去看海，这次您来做攻略，想去哪儿就去哪儿。 | Mẹ già đâu mà già? Sang năm mình đi ngắm biển, lần này mẹ lên kế hoạch, muốn đi đâu thì đi. | Trao quyền chọn cho mẹ, đó là món quà lớn nhất. | k1
+> = | 来，妈，我给您拍张照。 | Nào mẹ, con chụp cho mẹ một tấm. | Dễ thương, có ảnh đẹp mang về. | k2
+! k1 | tot | Mẹ bắt đầu xem bản đồ | Tối đó mẹ hỏi bạn cách tìm vé tàu. Đi với bố mẹ, điểm đến chỉ là cái cớ, thời gian bên nhau mới là hành trình.
+! k2 | vua | Một ngày êm đềm | Có ảnh, có trà, có gió sông. Hỏi thêm mong muốn riêng của từng người thì chuyến sau còn vui hơn.
+! k3 | xau | Đủ mọi điểm, thiếu nụ cười | Bạn tích hết danh sách, còn mẹ dán cao đầy đầu gối. Lịch trình là để phục vụ người đi, không phải ngược lại.

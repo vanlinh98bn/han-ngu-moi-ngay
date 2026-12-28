@@ -1,0 +1,121 @@
+@muctieu
+- Đặt phòng, hỏi giá, bữa sáng, chính sách hủy
+- Nhận phòng, xin đổi phòng, gửi hành lý
+- Báo hỏng hóc và trả phòng gọn gàng
+@tinhhuong
+Bạn đến khách sạn lúc 11 giờ đêm sau một chuyến bay trễ. Lễ tân nói không tìm thấy đơn đặt của bạn, còn điện thoại bạn vẫn lưu email xác nhận.
+@ketqua
+- Đặt phòng qua điện thoại đủ thông tin
+- Xử lý khi khách sạn không thấy đơn đặt
+- Xin đổi phòng, trả phòng muộn một cách lịch sự
+@tuvung
+标准间 | danh từ | phòng tiêu chuẩn hai giường | 一个标准间 = một phòng hai giường ; 双人间 = phòng đôi | 我想订一个标准间，住两晚。 | Tôi muốn đặt một phòng tiêu chuẩn, ở hai đêm. | 标准间 thường có hai giường đơn. | thuong
+大床房 | danh từ | phòng một giường lớn | 一间大床房 = một phòng giường lớn | 大床房订满了，只剩标准间。 | Phòng giường lớn kín rồi, chỉ còn phòng hai giường. | 家庭房 = phòng gia đình. | thuong
+入住 | động từ | nhận phòng | 办理入住 = làm thủ tục nhận phòng ; 几点可以入住 = mấy giờ nhận phòng được | 下午两点以后才能入住。 | Sau hai giờ chiều mới nhận phòng được. | Trả phòng là 退房. | thuong
+退房 | động từ | trả phòng | 办退房 = làm thủ tục trả phòng ; 退房时间 = giờ trả phòng | 退房时间是中午十二点。 | Giờ trả phòng là mười hai giờ trưa. | Trả vé: 退票; trả hàng: 退货. | thuong
+前台 | danh từ | quầy lễ tân | 给前台打电话 = gọi lễ tân ; 问前台 = hỏi lễ tân | 需要什么就打九找前台。 | Cần gì cứ bấm số 9 gọi lễ tân. | Ở công ty cũng gọi nhân viên lễ tân là 前台. | thuong
+房卡 | danh từ | thẻ phòng | 房卡刷不开 = thẻ không mở được cửa ; 补一张房卡 = làm lại thẻ | 房卡忘在房间里了，能帮我开一下门吗？ | Tôi để quên thẻ trong phòng, mở cửa giúp được không? | Cắm thẻ vào ổ mới có điện. | thuong
+含早餐 | cụm từ | gồm bữa sáng | 含双早 = gồm hai suất sáng ; 不含早 = không gồm sáng | 这个价格含早餐吗？ | Giá này gồm bữa sáng không? | 双早, 单早 = hai suất, một suất. | thuong
+预订 | động từ / danh từ | đặt trước | 预订房间 = đặt phòng ; 取消预订 = hủy đặt | 我在网上预订过，这是确认邮件。 | Tôi đã đặt trên mạng, đây là email xác nhận. | 预定 cũng thấy nhưng 预订 đúng nghĩa "đặt" hơn. | thuong
+确认 | động từ | xác nhận | 确认信息 = xác nhận thông tin ; 确认订单 = xác nhận đơn | 出发前一天再打电话确认一下。 | Trước khi đi một ngày gọi xác nhận lại. | 确认 + việc; 肯定 là chắc chắn (thái độ). | thuong
+订满 | động từ | kín phòng | 全部订满了 = kín hết rồi ; 客满 = kín khách | 国庆节附近的酒店都订满了。 | Khách sạn gần đó dịp Quốc khánh kín hết. | 满 = đầy: 坐满, 装满. | thuong
+升级 | động từ | nâng hạng | 免费升级 = nâng hạng miễn phí ; 升级到豪华间 = nâng lên phòng sang | 因为系统出错，酒店给我们免费升级了。 | Vì hệ thống lỗi, khách sạn nâng hạng miễn phí cho chúng tôi. | Phần mềm cũng dùng 升级. | thuong
+寄存 | động từ | gửi giữ đồ | 寄存行李 = gửi hành lý ; 行李寄存处 = chỗ gửi hành lý | 退房以后行李可以寄存在前台。 | Trả phòng rồi có thể gửi hành lý ở lễ tân. | 寄 ở đây là gửi giữ, không phải gửi đi. | thuong
+叫醒 | động từ | gọi dậy | 叫醒服务 = dịch vụ báo thức | 请明早五点叫醒我。 | Sáng mai năm giờ xin gọi tôi dậy. | 叫醒服务 rất hữu ích khi đi máy bay sớm. | thuong
+民宿 | danh từ | homestay | 住民宿 = ở homestay ; 特色民宿 = homestay đặc sắc | 比起酒店，我更喜欢住民宿。 | So với khách sạn, tôi thích ở homestay hơn. | Chủ nhà homestay cũng gọi 房东. | thuong
+性价比 | danh từ | mức đáng tiền | 性价比高 = đáng tiền ; 性价比最高的 = loại đáng tiền nhất | 这家位置好、干净，性价比很高。 | Chỗ này vị trí tốt, sạch, rất đáng tiền. | Từ cửa miệng khi đánh giá mọi thứ. | thuong
+@maucau
+我想订一间房，下周五入住，住两晚。 | Tôi muốn đặt một phòng, nhận phòng thứ Sáu tuần sau, ở hai đêm. | Gọi đặt phòng. | ngày, số đêm | 还有大床房吗？ = Còn phòng giường lớn không? ; 能加一张床吗？ = Kê thêm giường được không? | Lượng từ của phòng là 间. 住两晚 = ở hai đêm.
+一晚多少钱？含早餐吗？ | Một đêm bao nhiêu? Có gồm bữa sáng không? | Hỏi giá. | Câu cố định | 周末会不会贵一点儿？ = Cuối tuần có đắt hơn không? ; 可以免费取消吗？ = Hủy miễn phí được không? | Hỏi chuyện hủy trước khi trả tiền.
+您好，我姓阮，在网上订了一间房。 | Chào anh, tôi họ Nguyễn, đã đặt một phòng trên mạng. | Nhận phòng. | 阮 | 这是我的护照和订单。 = Đây là hộ chiếu và đơn đặt. ; 能帮我查一下手机尾号吗？ = Tra giúp theo số cuối điện thoại được không? | 我姓… trước, đầy đủ tên sau.
+能不能安排一间安静点儿的？ | Có thể sắp cho phòng yên tĩnh chút không? | Xin phòng. | 安静点儿的 | 最好高一点儿的楼层。 = Tốt nhất là tầng cao chút. ; 离电梯远一点儿行吗？ = Xa thang máy chút được không? | 安排 lịch sự hơn 给我. Hỏi lúc nhận phòng là hiệu quả nhất.
+我到得早，能先把行李放在这儿吗？ | Tôi đến sớm, gửi hành lý ở đây trước được không? | Chưa đến giờ nhận phòng. | 行李 | 有房间打扫好了的话，可以提前入住吗？ = Nếu có phòng dọn xong thì nhận sớm được không? ; 两点回来取。 = Hai giờ tôi quay lại lấy. | 能先…吗 = có thể làm… trước không.
+房间里的热水不热，麻烦派人看一下。 | Nước nóng trong phòng không nóng, phiền cử người xem. | Báo hỏng. | 热水 | 空调关不掉。 = Điều hòa không tắt được. ; 毛巾少一条。 = Thiếu một khăn tắm. | 派人 = cử người. Nêu số phòng trước: 我是八零三的.
+我想换个房间，隔壁实在太吵了。 | Tôi muốn đổi phòng, phòng bên quá ồn. | Đổi phòng. | 太吵 | 有烟味，我受不了。 = Có mùi thuốc lá, tôi chịu không nổi. ; 换到别的楼层也行。 = Đổi sang tầng khác cũng được. | 实在 = thật sự là (đã chịu hết mức).
+附近有什么好吃的？你推荐一下。 | Gần đây có gì ngon? Bạn giới thiệu giúp. | Hỏi lễ tân. | 好吃的 đổi thành 好玩的 | 走路能到吗？ = Đi bộ đến được không? ; 现在还开着吗？ = Giờ còn mở cửa không? | 推荐 = giới thiệu, gợi ý. Lễ tân biết quán ngon hơn app.
+我要退房，麻烦开一张发票。 | Tôi trả phòng, phiền xuất hóa đơn. | Trả phòng. | Câu cố định | 可以晚一点儿退房吗？ = Trả phòng muộn chút được không? ; 押金退回来了吗？ = Cọc trả lại chưa? | 晚退 = trả muộn, nhiều nơi cho thêm một hai tiếng miễn phí.
+早餐几点到几点？在几楼？ | Bữa sáng từ mấy giờ đến mấy giờ? Ở tầng mấy? | Hỏi bữa sáng. | Câu cố định | 无线网密码是多少？ = Mật khẩu wifi là gì? ; 有健身房吗？ = Có phòng gym không? | 几点到几点 = từ mấy giờ đến mấy giờ, nói gọn không cần 从.
+@hoithoai 电话订房 | Đặt phòng qua điện thoại | A Linh gọi đến một khách sạn nhỏ ở Tây An. | 阿玲, khách | 前台, lễ tân
+A: 您好，我想订一间房，下周五入住，住两晚。 | Chào bạn, tôi muốn đặt một phòng, nhận thứ Sáu tuần sau, ở hai đêm.
+B: 好的，几位？要大床房还是标准间？ | Vâng, mấy người ạ? Phòng giường lớn hay hai giường?
+A: 两位，标准间。一晚多少钱？ | Hai người, hai giường. Một đêm bao nhiêu?
+B: 周末三百二，含双早。 | Cuối tuần ba trăm hai, gồm hai suất ăn sáng.
+A: 我看网上写的是二百八呀。 | Tôi thấy trên mạng ghi hai trăm tám mà.
+B: 网上的不含早餐，而且不能取消。您在我们这儿订，可以免费取消到前一天晚上六点。 | Giá trên mạng không gồm ăn sáng, lại không hủy được. Đặt trực tiếp thì được hủy miễn phí đến sáu giờ tối hôm trước.
+A: 那还是在你们这儿订划算。能安排一间安静点儿的吗？我朋友睡觉特别轻。 | Vậy đặt ở đây hời hơn. Sắp cho phòng yên tĩnh được không? Bạn tôi ngủ rất tỉnh.
+B: 可以，给您安排六楼朝里的，不临街。您贵姓？ | Được ạ, tôi sắp phòng tầng sáu quay vào trong, không giáp phố. Quý khách họ gì ạ?
+A: 我姓阮，耳朵旁，一个元旦的元。我们火车晚上十点才到，没关系吧？ | Tôi họ Nguyễn, bộ nhĩ, bên cạnh chữ nguyên trong nguyên đán. Tàu mười giờ tối mới đến, không sao chứ?
+B: 没关系，我们二十四小时有人，房间给您留着。 | Không sao ạ, chúng tôi có người trực hai mươi bốn giờ, phòng giữ cho quý khách.
+* 可以免费取消到前一天晚上六点 | Thời hạn hủy là chi tiết quan trọng nhất khi so giá.
+* 耳朵旁，一个元旦的元 | Cách tả chữ họ Nguyễn (阮) qua điện thoại. Người Việt họ Nguyễn nên thuộc câu này.
+* 房间给您留着 | V着 cho trạng thái được giữ nguyên: "vẫn giữ cho anh chị".
+@hoithoai 查不到您的预订 | Không tìm thấy đơn đặt | Mười một giờ đêm, A Linh kéo vali đến quầy lễ tân một khách sạn ở Thành Đô. | 阿玲, mệt lả | 前台, lễ tân trực đêm
+A: 您好，我姓阮，在网上订了一间大床房，今晚入住。 | Chào anh, tôi họ Nguyễn, đặt một phòng giường lớn trên mạng, nhận phòng tối nay.
+B: 稍等……不好意思，系统里没有您的预订。 | Xin đợi... xin lỗi, hệ thống không có đơn đặt của chị.
+A: 怎么会呢？您看，这是确认邮件，钱也付了。 | Sao thế được? Anh xem, đây là email xác nhận, tiền cũng trả rồi.
+B: 我看看……啊，您订的是我们的另一家店，在火车东站那边。 | Để tôi xem... à, chị đặt ở cơ sở khác của chúng tôi, bên ga Đông.
+A: 啊？两家名字一模一样！那离这儿有多远？ | Hả? Hai nơi tên giống hệt nhau! Cách đây bao xa?
+B: 打车要四十分钟。您别急，我给那边打个电话，看看能不能把预订转到我们这儿。 | Đi taxi bốn mươi phút. Chị đừng lo, tôi gọi cho bên đó xem chuyển đơn sang đây được không.
+A: 太谢谢了。我飞机晚点四个小时，实在走不动了。 | Cảm ơn anh nhiều. Máy bay tôi trễ bốn tiếng, thật sự không đi nổi nữa.
+B: ……说好了，可以转。不过大床房订满了，给您免费升级到家庭房，行吗？ | ...Nói xong rồi, chuyển được. Nhưng phòng giường lớn kín rồi, tôi nâng miễn phí lên phòng gia đình cho chị, được không ạ?
+A: 当然行！您真是救了我一命。 | Đương nhiên được! Anh cứu tôi một mạng đấy.
+B: 应该的。这是您的房卡，八零六。早餐七点到十点，在二楼。需要叫醒服务吗？ | Việc nên làm mà. Đây là thẻ phòng, 806. Bữa sáng bảy giờ đến mười giờ, ở tầng hai. Chị có cần báo thức không?
+A: 不用不用，我明天谁都别叫我。能晚一点儿退房吗？ | Không cần không cần, mai đừng ai gọi tôi. Trả phòng muộn được không anh?
+B: 给您延到下午两点，好好休息。 | Tôi gia hạn đến hai giờ chiều cho chị, nghỉ ngơi thoải mái nhé.
+* 您订的是我们的另一家店 | Chuỗi khách sạn hay trùng tên: xem kỹ địa chỉ, đừng chỉ xem tên.
+* 实在走不动了 | V不动 = không còn sức để làm. Nói thật tình trạng của mình giúp người ta muốn giúp hơn.
+* 应该的 | Câu đáp lời cảm ơn trong dịch vụ: "Đó là việc nên làm".
+@khaungu
+? Báo có vấn đề trong phòng
+- congso | 您好，我是八零三房间的，热水器好像出了点儿问题。 | Chào bạn, tôi ở phòng 803, bình nóng lạnh hình như có chút vấn đề. | Gọi lễ tân. Số phòng trước, vấn đề sau.
+- thuong | 房间没热水，能来看看吗？ | Phòng không có nước nóng, đến xem được không? | Gọn, đủ ý.
+- khau | 洗到一半没热水了，救命啊！ | Đang tắm thì hết nước nóng, cứu với! | Nhắn bạn đi cùng.
+? Khen chỗ ở
+- sach | 环境优雅，服务周到。 | Không gian trang nhã, phục vụ chu đáo. | Viết đánh giá.
+- thuong | 干净、安静，老板人也好。 | Sạch, yên tĩnh, chủ cũng tốt. | Kể với bạn.
+- khau | 性价比绝了，下次还住这儿！ | Đáng tiền tuyệt đối, lần sau vẫn ở đây! | Nhắn nhóm bạn.
+? Xin một ngoại lệ
+- lichsu | 我知道规定是十二点，不知道能不能通融一下？ | Tôi biết quy định là mười hai giờ, không biết có thể linh động chút không? | 通融 = linh động, từ rất đắt khi xin ngoại lệ.
+- thuong | 晚一个小时退行吗？ | Trả muộn một tiếng được không? | Bình thường.
+- khau | 帮帮忙呗，就一个小时。 | Giúp chút đi mà, một tiếng thôi. | Homestay, chủ nhà thân thiện.
+@nguphap
+= V + 着 (giữ trạng thái) | Đang giữ, vẫn để | 留着, 放着, 开着, 关着: trạng thái kéo dài sau hành động.
++ 灯还开着呢，你没关。 | Đèn vẫn bật kìa, bạn chưa tắt.
++ 我给你留着座位。 | Mình giữ chỗ cho bạn đây.
+x 门在开着。 | 门开着。 | Tả trạng thái đồ vật bằng V着, không dùng 在.
+= V + 得 / 不 + 动 | (Không) còn sức làm | 走不动, 搬得动, 拿不动: khả năng về sức lực, trọng lượng.
++ 箱子太重，我一个人搬不动。 | Vali nặng quá, một mình tôi khiêng không nổi.
++ 年纪大了，爬不动山了。 | Lớn tuổi rồi, leo núi không nổi nữa.
+x 我很累，不能走动。 | 我很累，走不动了。 | "Không đi nổi" vì hết sức là 走不动.
+= 从 A 到 B / A 到 B | Từ… đến… | Khoảng thời gian, địa điểm. Khẩu ngữ hay bỏ 从 khi nói giờ giấc.
++ 早餐七点到十点。 | Bữa sáng từ bảy giờ đến mười giờ.
++ 从车站到酒店走路五分钟。 | Từ ga đến khách sạn đi bộ năm phút.
+x 从七点早餐到十点。 | 早餐从七点到十点。 | Chủ đề (早餐) đứng trước, khoảng thời gian đứng sau.
+@baitap
+chon | 退房以后，行李可以___在前台。 | 寄存 / 升级 / 确认 / 叫醒 | 寄存 = gửi giữ.
+dien | 这个价格___早餐吗？ | 含 / 包 | gồm, bao gồm | 含早餐 = gồm bữa sáng; 包早餐 cũng nói được.
+xep | 我想 / 订 / 一间房 / ， / 下周五 / 入住 / ， / 住两晚 | Tôi muốn đặt một phòng, nhận phòng thứ Sáu tuần sau, ở hai đêm. | Nêu phòng, ngày nhận, số đêm.
+sua | 我很累，不能走动了。 | 我很累，走不动了。 | Hết sức nên không đi nổi: 走不动.
+vt | Tôi muốn đổi phòng, phòng bên thật sự quá ồn. | 我想换个房间，隔壁实在太吵了。 / 我想换一个房间，隔壁实在太吵了。 / 我想换房间，隔壁实在太吵了。 | 实在 = thật sự (đã hết chịu nổi).
+tv | 我们二十四小时有人，房间给您留着。 | Chúng tôi trực hai mươi bốn giờ, phòng vẫn giữ cho anh chị. | 给 + người + V着.
+tunhien | Bạn muốn trả phòng muộn hơn quy định. | 您好，能不能晚一个小时退房？ / 我不想现在离开这里。 / 我一点走。 | Hỏi xin và nêu thời gian cụ thể.
+ht | A: 您好，办理入住吗？ ## B: ___ | 对，我姓阮，这是护照和订单。 / 我住在越南。 / 入住很好。 | Cho họ và giấy tờ ngay, lễ tân không phải hỏi tiếp.
+tl | Vào phòng bạn thấy có mùi thuốc lá nặng, bạn bị viêm mũi. Gọi lễ tân. | 您好，我是五零二的客人，刚入住。房间里烟味特别重，我有鼻炎，实在受不了。能不能帮我换一间不抽烟的房间？换到别的楼层也没关系。麻烦您了。 | Nêu số phòng ; Nêu vấn đề và lý do ; Đề nghị cụ thể, dễ đáp ứng
+viet | Viết đánh giá 6–8 câu cho một khách sạn hoặc homestay. | 我们住的是一家老院子改的民宿，离地铁站走路五分钟，很好找。房间不大，但是特别干净，床也舒服。老板娘每天早上亲手煮小米粥，还送我们自己腌的小菜。唯一的缺点是隔音一般，早上能听见院子里的鸟叫，不过我们觉得挺好听的。退房那天火车晚，老板娘还让我们把行李寄存到晚上。性价比很高，下次来还住这儿。 | Có vị trí, vệ sinh, phục vụ ; Nêu một nhược điểm nhẹ nhàng ; Có kết luận có quay lại không
+@thucchien 半夜的钻机 | Bạn chọn khách sạn vì "yên tĩnh". Bảy giờ sáng, tầng trên bắt đầu khoan tường. Tối nay bạn còn ở thêm một đêm và mai có buổi phỏng vấn quan trọng. | Bạn, khách đang cần nghỉ ngơi | 经理, quản lý khách sạn | Có chỗ ngủ yên trước buổi phỏng vấn
+= n1 | 您好，实在抱歉，楼上在装修，我们已经在大堂贴了通知了。 | Chào quý khách, thành thật xin lỗi, tầng trên đang sửa, chúng tôi đã dán thông báo ở sảnh.
+> + | 我昨晚十一点才到，没看见通知。而且订房的时候我特意问过，说很安静。 | Tối qua mười một giờ tôi mới đến, không thấy thông báo. Với lại lúc đặt tôi đã hỏi kỹ, bên anh nói rất yên tĩnh. | Nêu sự thật từng điểm, không to tiếng. | n2
+> = | 几点能停？ | Mấy giờ thì dừng? | Hỏi được việc trước mắt, chưa giải quyết đêm nay. | n3
+> - | 你们这是骗人！我要给你们差评！ | Các anh lừa người ta! Tôi cho đánh giá xấu! | Dọa ngay làm quản lý vào thế phòng thủ. | n3
+= n2 | 您说得对，前台应该提前告诉您。您看怎么处理比较合适？ | Quý khách nói đúng, lễ tân lẽ ra phải báo trước. Quý khách thấy xử lý thế nào thì hợp ạ?
+> + | 我明天有很重要的面试。要么换到另一栋楼，要么帮我联系附近的酒店，差价你们承担，可以吗？ | Mai tôi có buổi phỏng vấn rất quan trọng. Hoặc đổi sang tòa khác, hoặc liên hệ giúp khách sạn gần đây, chênh lệch bên anh chịu, được không ạ? | Hai phương án rõ, có lý do, dễ quyết. | n4
+> = | 退我一点儿钱吧。 | Trả lại tôi ít tiền đi. | Được chút tiền nhưng sáng mai vẫn bị đánh thức. | k2
+= n3 | 工人下午五点就停，明天早上八点再开始…… | Thợ năm giờ chiều là nghỉ, tám giờ sáng mai lại bắt đầu...
+> + | 可是我明天九点面试，早上正需要安静。咱们能不能商量一个别的办法？ | Nhưng chín giờ mai tôi phỏng vấn, sáng đúng lúc cần yên tĩnh. Mình bàn cách khác được không? | Đưa nhu cầu thật để hai bên cùng tìm cách. | n2
+> - | 我不管，现在就让他们停！ | Tôi không biết, bảo họ dừng ngay! | Quản lý không thể quyết việc đó, cuộc nói chuyện tắc. | k3
+= n4 | 可以。我们后面有一栋新楼，还没装修的那种噪音。我给您安排顶层，再送您明早的早餐，六点半就能吃。 | Được ạ. Phía sau có tòa mới, không có tiếng ồn sửa chữa. Tôi sắp tầng trên cùng cho quý khách, tặng thêm bữa sáng mai, sáu rưỡi là ăn được.
+> + | 太周到了，谢谢您！麻烦再给我一个六点的叫醒服务。 | Chu đáo quá, cảm ơn anh! Phiền thêm dịch vụ gọi dậy lúc sáu giờ. | Ghi nhận thiện chí, lo nốt chi tiết cuối. | k1
+> = | 好，那我去收拾东西。 | Được, vậy tôi đi dọn đồ. | Xong việc, hơi khô. | k2
+! k1 | tot | Ngủ ngon, phỏng vấn tốt | Sáng hôm sau quản lý còn gửi lời chúc may mắn. Khiếu nại tốt nhất gồm: sự thật, lý do, hai phương án.
+! k2 | vua | Tạm giải quyết | Bạn được bù chút ít, vẫn hơi mệt. Hãy đòi đúng thứ mình cần: lần này là giấc ngủ, không phải tiền.
+! k3 | xau | Kéo vali đi tìm chỗ khác | Bạn giận dữ bỏ đi và mất cả buổi tìm phòng. Yêu cầu một việc người trước mặt làm được thì mới có kết quả.

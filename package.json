@@ -1,0 +1,39 @@
+{
+  "name": "han-ngu-moi-ngay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hán Ngữ Mỗi Ngày – 每日汉语: học tiếng Trung qua 80 chủ đề giao tiếp thực tế",
+  "scripts": {
+    "dev": "next dev -p 3080",
+    "build": "next build",
+    "start": "next start -p 3080",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src scripts tests",
+    "noi-dung": "node scripts/dong-goi.mjs",
+    "test": "tsx --test tests/*.test.ts",
+    "pinyin": "node scripts/xem-pinyin.mjs",
+    "tieng": "node scripts/giong/tao-tieng.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "@fontsource/be-vietnam-pro": "^6.0.1",
+    "@supabase/supabase-js": "^2.121.0",
+    "lucide-react": "^1.96.0",
+    "next": "^15.5.31",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.7",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.31",
+    "pinyin-pro": "^3.29.5",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}

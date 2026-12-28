@@ -1,0 +1,121 @@
+@muctieu
+- Gửi hàng: giá, thời gian, đóng gói, địa chỉ
+- Nhận hàng: hẹn shipper, tủ nhận hàng, mã lấy hàng
+- Khiếu nại khi hàng hỏng, thất lạc, giao nhầm
+@tinhhuong
+App báo "đã ký nhận" nhưng bạn chưa hề thấy gói hàng đâu. Trong đó là quà sinh nhật cho ngày mai. Bạn gọi cho người giao hàng.
+@ketqua
+- Gửi được một gói hàng dễ vỡ ở bưu cục
+- Nói rõ với shipper để hàng ở đâu
+- Đòi bồi thường có bằng chứng
+@tuvung
+快递 | danh từ | hàng chuyển phát nhanh | 寄快递 = gửi hàng ; 收快递 = nhận hàng ; 取快递 = đi lấy hàng | 你的快递到了，放门口了。 | Hàng của bạn đến rồi, để ở cửa. | Vừa chỉ dịch vụ, vừa chỉ gói hàng. | thuong
+快递员 | danh từ | người giao hàng, shipper | 给快递员打电话 = gọi shipper | 快递员说十分钟以后到。 | Shipper bảo mười phút nữa đến. | Gọi trực tiếp thì xưng 师傅 hoặc 小哥. Shipper đồ ăn: 外卖员. | thuong
+包裹 | danh từ | bưu kiện | 一个包裹 = một bưu kiện ; 国际包裹 = bưu kiện quốc tế | 我有一个从越南寄来的包裹。 | Tôi có một bưu kiện gửi từ Việt Nam sang. | Trang trọng hơn 快递, hay dùng ở bưu điện. | thuong
+快递单号 | cụm danh từ | mã vận đơn | 查快递单号 = tra mã vận đơn ; 把单号发给我 = gửi mã cho tôi | 把快递单号发给我，我自己查。 | Gửi mã vận đơn cho tôi, tôi tự tra. | Nói gọn: 单号. | thuong
+物流 | danh từ | vận chuyển, hành trình hàng | 查物流 = tra hành trình ; 物流信息 = thông tin vận chuyển | 物流显示昨天就到北京了。 | Hành trình báo hôm qua đã đến Bắc Kinh. | 物流 còn là ngành logistics. | thuong
+签收 | động từ | ký nhận | 本人签收 = chính chủ ký nhận ; 已签收 = đã ký nhận | 贵重的东西一定要当面签收。 | Đồ quý nhất định phải ký nhận trực tiếp. | "已签收" mà chưa thấy hàng: gọi shipper ngay. | thuong
+取件码 | danh từ | mã lấy hàng | 输入取件码 = nhập mã lấy hàng | 取件码发到你手机上了。 | Mã lấy hàng gửi vào điện thoại bạn rồi. | Có dạng như 6-2-1035: kệ, tầng, số. | thuong
+快递柜 | danh từ | tủ nhận hàng tự động | 放快递柜 = để ở tủ nhận hàng ; 超时收费 = quá giờ thu phí | 我不在家，您放快递柜吧。 | Tôi không ở nhà, anh để ở tủ nhận hàng nhé. | Điểm nhận hàng có người trông: 驿站. | thuong
+包装 | động từ / danh từ | đóng gói, bao bì | 包装好 = gói kỹ ; 包装破了 = bao bì rách | 里面是玻璃的，麻烦包装厚一点儿。 | Bên trong là thủy tinh, phiền gói dày một chút. | 气泡膜 = màng xốp hơi. | thuong
+易碎品 | danh từ | hàng dễ vỡ | 贴上易碎品 = dán nhãn hàng dễ vỡ | 请在箱子上写"易碎品"。 | Xin ghi "hàng dễ vỡ" lên thùng. | 易 = dễ: 易燃 = dễ cháy. | trong
+运费 | danh từ | phí vận chuyển | 运费到付 = người nhận trả phí ; 包邮 = miễn phí gửi | 买满九十九块免运费。 | Mua đủ chín mươi chín tệ miễn phí vận chuyển. | 包邮 là chữ được yêu thích nhất khi mua mạng. | thuong
+保价 | động từ | mua bảo hiểm hàng gửi | 保价五百 = bảo hiểm giá trị năm trăm ; 不保价 = không bảo hiểm | 值钱的东西最好保个价。 | Đồ có giá trị tốt nhất nên mua bảo hiểm. | Không 保价 mà vỡ thì đền rất ít. | thuong
+赔偿 | động từ / danh từ | bồi thường | 要求赔偿 = yêu cầu bồi thường ; 按原价赔偿 = đền theo giá gốc | 东西摔坏了，应该按原价赔偿。 | Đồ vỡ rồi, đáng ra phải đền theo giá gốc. | Khẩu ngữ: 赔. | thuong
+寄丢 | động từ | gửi thất lạc | 包裹寄丢了 = bưu kiện thất lạc | 上次的包裹寄丢了，这次我想保价。 | Lần trước bưu kiện thất lạc, lần này tôi muốn mua bảo hiểm. | 丢 làm bổ ngữ kết quả: 弄丢, 寄丢, 走丢. | thuong
+派送 | động từ | đi giao hàng | 正在派送 = đang giao ; 今天派送 = giao trong hôm nay | 您的包裹正在派送中，请保持电话畅通。 | Bưu kiện đang được giao, xin giữ liên lạc điện thoại. | Khẩu ngữ: 送. | trong
+@maucau
+您好，我要寄一个快递到上海。 | Chào anh, tôi muốn gửi một gói đến Thượng Hải. | Ở bưu cục. | 上海 | 最快几天能到？ = Nhanh nhất mấy ngày đến? ; 能上门取件吗？ = Đến nhà lấy hàng được không? | 上门 = đến tận nhà.
+运费怎么算？按重量还是按大小？ | Phí tính thế nào? Theo cân nặng hay kích thước? | Hỏi giá gửi. | Câu cố định | 寄到越南多少钱一公斤？ = Gửi sang Việt Nam bao nhiêu một ký? ; 有便宜一点儿的吗？慢点儿没关系。 = Có loại rẻ hơn không? Chậm cũng được. | 按 = theo (tiêu chuẩn).
+里面是玻璃的，帮我多包两层。 | Bên trong là thủy tinh, gói giúp tôi thêm hai lớp. | Gửi đồ dễ vỡ. | 玻璃 | 箱子能换个结实点儿的吗？ = Đổi cái thùng chắc hơn được không? ; 上面写"轻拿轻放"。 = Ghi lên trên "nhẹ tay". | 结实 = chắc chắn.
+麻烦放门口就行，谢谢。 | Phiền để ở cửa là được, cảm ơn. | Shipper gọi. | 门口 đổi thành 快递柜, 楼下保安那儿 | 您敲门就行，家里有人。 = Anh cứ gõ cửa, nhà có người. ; 我五分钟就下来。 = Năm phút nữa tôi xuống. | Shipper rất bận: trả lời một câu, có nơi để rõ ràng.
+我不在家，您能晚上再送吗？ | Tôi không ở nhà, tối anh giao được không? | Vắng nhà. | 晚上 | 先放邻居家吧，三零二。 = Để tạm nhà hàng xóm nhé, 302. ; 明天上午我都在。 = Sáng mai tôi ở nhà cả buổi. | Nêu luôn lúc nào bạn có nhà.
+显示已经签收了，可是我没收到啊。 | Báo đã ký nhận mà tôi chưa nhận được. | Không thấy hàng. | Câu cố định | 您记得放在哪儿了吗？ = Anh nhớ để ở đâu không? ; 是不是送错楼了？ = Có phải giao nhầm tòa không? | Hỏi có phải giao nhầm không sẽ nhẹ hơn nói mất hàng.
+我来取快递，取件码是六二零三五。 | Tôi lấy hàng, mã lấy hàng là 62035. | Ở điểm nhận hàng. | mã số | 手机尾号二二一零。 = Số cuối điện thoại 2210. ; 帮我室友也取一下。 = Lấy giúp cả bạn cùng phòng. | Đọc từng số, chậm rãi.
+收到的时候盒子就是破的，我拍了照片。 | Lúc nhận hộp đã rách, tôi có chụp ảnh. | Khiếu nại. | 破的 | 里面的杯子碎了一个。 = Cốc bên trong vỡ một cái. ; 这种情况怎么赔？ = Trường hợp này đền thế nào? | Tốt nhất là quay video khi mở hàng (开箱视频).
+快递怎么还没到？都三天没更新了。 | Hàng sao chưa đến? Ba ngày không cập nhật rồi. | Giục hàng. | 三天 | 麻烦帮我催一下。 = Phiền giục giúp tôi. ; 是不是卡在哪儿了？ = Có phải bị kẹt ở đâu không? | 卡在 = mắc kẹt tại.
+下楼取快递，要不要帮你带？ | Mình xuống lấy hàng, lấy hộ bạn không? | Bạn cùng nhà. | Câu cố định | 帮我拿一下，取件码发你了。 = Lấy giúp mình, mã gửi bạn rồi. ; 你怎么天天有快递？ = Sao ngày nào bạn cũng có hàng thế? | 带 = tiện tay mang giúp.
+@hoithoai 寄一箱鱼露 | Gửi một thùng nước mắm | A Linh đến bưu cục gửi quà cho Tiểu Vũ ở Trùng Khánh. | 阿玲, người gửi | 工作人员, nhân viên bưu cục
+A: 您好，我要寄一个快递到重庆。 | Chào anh, tôi muốn gửi một gói đến Trùng Khánh.
+B: 里面是什么？液体有的不能寄。 | Bên trong là gì? Chất lỏng có loại không gửi được.
+A: 两瓶鱼露，还有一个瓷杯子。 | Hai chai nước mắm, còn một cái cốc sứ.
+B: 鱼露是食品，密封好就可以。杯子得包厚一点儿，我给您多缠几层。 | Nước mắm là thực phẩm, đóng kín là được. Cốc phải gói dày, tôi quấn thêm mấy lớp.
+A: 谢谢，箱子上帮我写"易碎品"，好吗？ | Cảm ơn anh, ghi giúp lên thùng "hàng dễ vỡ" được không?
+B: 写上了。要保价吗？不保价的话，碎了只赔运费的三倍。 | Ghi rồi. Có mua bảo hiểm không? Không mua mà vỡ thì chỉ đền gấp ba phí gửi.
+A: 那保两百吧，这杯子是我自己做的，其实多少钱都赔不了。 | Vậy bảo hiểm hai trăm nhé, cốc này tôi tự làm, thật ra bao nhiêu tiền cũng không đền được.
+B: 哟，手真巧！运费十八，加保价一共二十块。三天左右到。 | Ồ, khéo tay thật! Phí gửi mười tám, cộng bảo hiểm tổng hai mươi. Khoảng ba ngày đến.
+A: 快递单号能发到我手机上吗？我怕把单子弄丢。 | Gửi mã vận đơn vào điện thoại tôi được không? Tôi sợ làm mất tờ phiếu.
+B: 已经发了，您随时可以查物流。 | Gửi rồi, bạn tra hành trình lúc nào cũng được.
+* 多少钱都赔不了 | Bao nhiêu tiền cũng không đền được: giá trị tình cảm. 多少…都… = bao nhiêu cũng.
+* 手真巧 | 手巧 = khéo tay. Lời khen cho người làm đồ thủ công, nấu ăn.
+* 随时可以查 | 随时 = bất cứ lúc nào.
+@hoithoai 已签收，可是人呢 | Đã ký nhận, nhưng hàng đâu | A Linh gọi cho shipper, vì quà sinh nhật "đã ký nhận" mà không thấy. | 阿玲, đang lo | 快递员, anh giao hàng đang chạy
+A: 师傅您好，我是幸福小区三号楼的，物流显示我的快递已经签收了，可是我没收到。 | Chào anh, tôi ở tòa 3 khu Hạnh Phúc, hành trình báo hàng của tôi đã ký nhận mà tôi chưa nhận được.
+B: 三号楼？我中午送的，放门口了啊。单号后四位是多少？ | Tòa ba? Trưa tôi giao rồi, để ở cửa mà. Bốn số cuối mã là gì?
+A: 六六二八，一个不大的盒子。门口我找了，邻居也问了，都没有。 | 6628, một cái hộp không to. Cửa nhà tôi tìm rồi, hàng xóm cũng hỏi rồi, đều không có.
+B: 您是三单元还是二单元？ | Chị ở cầu thang ba hay hai?
+A: 二单元，四零二。 | Cầu thang hai, 402.
+B: 坏了，我可能放到三单元四零二了！今天三百多个包裹，跑晕了，对不起对不起。 | Chết rồi, chắc tôi để nhầm cầu thang ba 402! Hôm nay hơn ba trăm bưu kiện, chạy choáng cả đầu, xin lỗi xin lỗi.
+A: 没事儿，找到就好。我现在过去看看，您先别挂。 | Không sao, tìm thấy là được. Giờ tôi sang xem, anh khoan cúp máy.
+B: 好，要是没有，我马上调头回去找。 | Vâng, nếu không có tôi quay lại tìm ngay.
+A: ……找到了找到了！就在门口的鞋柜上，包装也没破。 | ...Thấy rồi thấy rồi! Ngay trên tủ giày trước cửa, bao bì cũng không rách.
+B: 吓我一跳！真不好意思，您没投诉我吧？ | Làm tôi hết hồn! Ngại quá, chị không khiếu nại tôi chứ?
+A: 没有没有，这么热的天您也不容易。以后送我的，放快递柜就行，省得您爬楼。 | Không đâu, trời nóng thế này anh cũng vất vả. Sau này hàng của tôi cứ để tủ nhận hàng, đỡ anh leo cầu thang.
+B: 哎，谢谢您理解！祝您生活愉快！ | Vâng, cảm ơn chị thông cảm! Chúc chị vui vẻ!
+* 跑晕了 | Chạy đến choáng váng. V晕 = làm V đến mức chóng mặt.
+* 找到就好 | …就好 = là tốt rồi. Câu xoa dịu khi người khác xin lỗi.
+* 您没投诉我吧 | Khiếu nại ảnh hưởng tiền lương của shipper, nên họ rất sợ. Lỗi nhỏ đã sửa thì không cần.
+@khaungu
+? Hỏi hàng đến đâu
+- congso | 您好，麻烦帮我查询一下这个订单的物流情况。 | Chào anh, phiền tra giúp tình trạng vận chuyển của đơn này. | Nhắn chăm sóc khách hàng.
+- thuong | 我的快递到哪儿了？ | Hàng của tôi đến đâu rồi? | Hằng ngày.
+- khau | 我的宝贝怎么还没到啊！ | "Bảo bối" của tôi sao chưa đến! | Người mê mua mạng. 宝贝 cũng là cách shop gọi sản phẩm.
+? Trả lời shipper khi đang bận
+- lichsu | 不好意思，我在开会，麻烦您放快递柜，谢谢。 | Xin lỗi, tôi đang họp, phiền anh để tủ nhận hàng, cảm ơn. | Nói nhỏ khi đang họp.
+- thuong | 放门口就行，辛苦了。 | Để ở cửa là được, vất vả rồi. | Hằng ngày.
+- khau | 您搁那儿吧，我一会儿下来。 | Anh cứ để đấy, lát tôi xuống. | Đã quen anh shipper trong khu.
+? Than hàng hỏng
+- sach | 商品在运输过程中损坏，请予以赔偿。 | Hàng hư hỏng trong quá trình vận chuyển, đề nghị bồi thường. | Văn bản khiếu nại.
+- thuong | 收到的时候已经坏了，能退吗？ | Lúc nhận đã hỏng, trả được không? | Nhắn shop.
+- khau | 打开一看，碎成渣了！ | Mở ra xem, vỡ vụn rồi! | Kể với bạn.
+@nguphap
+= 按 + tiêu chuẩn + V | Tính theo, làm theo | 按重量算, 按原价赔, 按时到. 按 nêu căn cứ để tính hoặc thực hiện.
++ 运费按公斤算。 | Phí gửi tính theo ký.
++ 请按说明书安装。 | Xin lắp theo hướng dẫn.
+x 运费算按重量。 | 运费按重量算。 | Cụm 按… đứng trước động từ.
+= V + 丢 / 坏 / 碎 / 破 | Kết quả không mong muốn | 寄丢 gửi mất, 摔坏 rơi hỏng, 打碎 đánh vỡ, 弄破 làm rách. 弄 dùng khi không cần nói rõ động tác.
++ 我把单子弄丢了。 | Tôi làm mất tờ phiếu rồi.
++ 杯子在路上摔碎了。 | Cốc bị rơi vỡ trên đường.
+x 我丢了弄单子。 | 我把单子弄丢了。 | 丢 là kết quả, đứng sau 弄.
+= 多少 / 谁 / 什么 + 都 + … | Bao nhiêu / ai / gì cũng | Từ để hỏi + 都 mang nghĩa bao quát, không còn là câu hỏi.
++ 谁都可以帮我签收。 | Ai cũng ký nhận giúp tôi được.
++ 什么时候送都行。 | Giao lúc nào cũng được.
+x 都什么东西能寄。 | 什么东西都能寄。 | 都 đứng sau từ để hỏi, trước động từ.
+@baitap
+chon | 物流显示已经___了，可是我没收到。 | 签收 / 保价 / 包装 / 寄丢 | 签收 = ký nhận.
+dien | 我来取快递，取件___是六二零三五。 | 码 | mã | 取件码 = mã lấy hàng.
+xep | 里面 / 是玻璃的 / ， / 麻烦 / 包装 / 厚一点儿 | Bên trong là thủy tinh, phiền gói dày một chút. | Nêu lý do trước, nhờ sau.
+sua | 运费算按重量。 | 运费按重量算。 | 按 + căn cứ + động từ.
+vt | Tôi không ở nhà, anh để ở tủ nhận hàng nhé. | 我不在家，您放快递柜吧。 / 我不在家，您放快递柜就行。 / 我不在家，麻烦您放快递柜。 | 放 + nơi chốn, khẩu ngữ lược 在.
+tv | 这杯子是我自己做的，多少钱都赔不了。 | Cái cốc này tôi tự làm, bao nhiêu tiền cũng không đền được. | 多少…都 + phủ định.
+tunhien | Shipper gọi khi bạn đang họp. | 不好意思，我在开会，麻烦放门口，谢谢。 / 你等我三个小时。 / 我现在没有时间跟你说话。 | Xin lỗi, nêu lý do ngắn, chỉ chỗ để.
+ht | A: 您好，您的快递，我在楼下。 ## B: ___ | 好的，我马上下来，两分钟。 / 楼下有什么？ / 快递很快。 | Trả lời kèm thời gian cụ thể.
+tl | Bạn nhận bộ cốc sáu chiếc, vỡ hai chiếc. Nhắn cho cửa hàng. | 您好，我昨天收到了订单尾号三三五的杯子，打开一看有两个碎了。外面的盒子没破，可能是里面包得太薄。我拍了开箱视频和照片，发给您。请问能补寄两个，或者按价格退两个的钱吗？ | Nêu đơn và vấn đề ; Có bằng chứng ; Đưa hai cách giải quyết
+viet | Viết 6–8 câu kể một lần gửi hoặc nhận hàng có trục trặc. | 去年我妈从越南给我寄了一箱东西，有咖啡、鱼干，还有一件她织的毛衣。物流查了两个星期，一直卡在海关。我每天给客服打电话，都快成朋友了。第三个星期，箱子终于到了，外面破了一个角，我心都凉了。打开一看，咖啡洒了一半，毛衣上全是咖啡味儿。我给妈妈打视频，她笑着说，这下你穿着毛衣就能提神了。那件毛衣我到现在都舍不得洗。 | Kể theo trình tự ; Dùng ít nhất 4 từ của bài ; Có cảm xúc hoặc chi tiết vui
+@thucchien 摔碎的礼物 | Bộ ấm trà bạn đặt tặng thầy hướng dẫn đến nơi thì vỡ nắp. Lễ tri ân là chiều mai. Bạn nhắn cho chủ cửa hàng. | Bạn, người mua | 店主, chủ cửa hàng gốm nhỏ | Có quà lành lặn trước chiều mai
+= n1 | 您好，在的，请问有什么可以帮您？ | Chào bạn, có tôi đây, tôi giúp gì được ạ?
+> + | 您好，我昨天收到的茶壶盖子碎了，这是照片和开箱视频。我明天下午要送人，想看看怎么解决最快。 | Chào anh, ấm trà tôi nhận hôm qua bị vỡ nắp, đây là ảnh và video mở hàng. Chiều mai tôi phải tặng, muốn xem cách nào nhanh nhất. | Vấn đề, bằng chứng, thời hạn, mục tiêu: đủ trong một tin. | n2
+> = | 茶壶碎了，怎么办？ | Ấm vỡ rồi, làm sao đây? | Thiếu thông tin, sẽ mất mấy lượt hỏi lại. | n3
+> - | 什么破包装！退钱！ | Đóng gói kiểu gì thế! Trả tiền! | Lấy lại được tiền, nhưng mai vẫn không có quà. | k3
+= n2 | 太抱歉了，这批包装确实有问题。今天补发的话，最快后天到。 | Rất xin lỗi, đợt này đóng gói đúng là có vấn đề. Hôm nay gửi bù thì nhanh nhất ngày kia đến.
+> + | 后天就来不及了。您的店在哪个城市？同城的话，我可以自己去取。 | Ngày kia thì không kịp. Cửa hàng anh ở thành phố nào? Cùng thành phố thì tôi tự đến lấy. | Nghĩ ra cách rút ngắn thời gian, chủ động góp sức. | n4
+> = | 那算了，退款吧。 | Vậy thôi, hoàn tiền đi. | Hợp lý, nhưng chưa thử hết cách. | k2
+= n3 | 您别着急，能发张照片吗？什么时候要用？ | Bạn đừng lo, gửi tôi tấm ảnh được không? Khi nào cần dùng?
+> + | 照片发了，盖子碎成三块。明天下午三点要送给我老师。 | Ảnh gửi rồi, nắp vỡ ba mảnh. Ba giờ chiều mai tôi tặng thầy. | Bù đủ thông tin còn thiếu. | n2
+> - | 你自己看看你们发的什么东西！ | Anh tự xem các anh gửi cái thứ gì! | Chủ quán vẫn chưa biết bạn cần gì. | k3
+= n4 | 我们就在城东！您明天上午来，我亲自给您挑一个，盖子配好，再送您一个木盒。 | Cửa hàng ngay phía đông thành phố! Sáng mai bạn đến, tôi tự tay chọn cho một bộ, khớp nắp, tặng thêm hộp gỗ.
+> + | 太好了，十点到可以吗？碎的那个我带过去给您看，以后包装也好改进。 | Tốt quá, mười giờ tôi đến được không? Cái vỡ tôi mang qua cho anh xem, sau này cải thiện đóng gói. | Chốt giờ, còn giúp chủ quán làm tốt hơn. | k1
+> = | 来回的路费谁出？ | Tiền đi lại ai trả? | Hỏi được, chỉ là người ta vừa tặng thêm hộp gỗ. | k2
+! k1 | tot | Thầy khen chiếc ấm có hồn | Chủ quán còn khắc hai chữ 恩师 dưới đáy ấm. Đưa đủ thông tin và cùng nghĩ cách thì sự cố cũng thành câu chuyện hay.
+! k2 | vua | Có cách giải quyết, thiếu trọn vẹn | Bạn được hoàn tiền hoặc có ấm mới sau chút mặc cả. Lúc gấp, ưu tiên thứ mình cần nhất trước.
+! k3 | xau | Bó hoa mua vội ngoài cổng | Tiền về tài khoản, món quà thì không. Câu nóng giận đầu tiên thường làm mất phương án tốt nhất.

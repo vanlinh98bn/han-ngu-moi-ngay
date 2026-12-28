@@ -1,0 +1,89 @@
+# Hán Ngữ Mỗi Ngày – 每日汉语
+
+Web app học tiếng Trung giao tiếp cho người Việt: 80 chủ đề, 8 cấp độ, 1200 từ vựng.
+Giao diện tiếng Việt, nội dung chữ Hán giản thể kèm pinyin. Mọi câu có giọng đọc lấy từ file có sẵn trong app, nên máy tính và điện thoại nghe giống nhau. App không dùng micro.
+
+## Chạy trên máy
+
+Cần Node.js 20 trở lên.
+
+```
+npm install
+npm run build
+npm run start
+```
+
+Mở http://localhost:3080. Khi sửa mã nguồn, dùng `npm run dev` (dừng `start` trước vì chung cổng).
+
+Không cần cấu hình gì thêm. Tiến độ học lưu trong trình duyệt đang dùng; đổi máy hoặc xóa dữ liệu trình duyệt thì mất.
+Trang Hồ sơ có nút xuất và nhập bản sao lưu.
+
+## Sửa nội dung bài học
+
+- `content/danh-muc.txt`: tên 8 cấp và 80 chủ đề.
+- `content/chu-de/01.txt` đến `80.txt`: mỗi chủ đề một tệp chữ thường, các cột cách nhau bằng dấu `|`.
+- `content/HUONG-DAN-SOAN.md`: cách viết từng phần của một chủ đề.
+- `content/pinyin-sua.json` và `scripts/phien-am.mjs`: sửa cách đọc chữ đa âm.
+
+Sửa xong chạy:
+
+```
+npm run noi-dung          # kiểm tra và ghi vào src/data
+npm run noi-dung -- 12    # chỉ xem lỗi của bài 12
+npm run pinyin -- 得 还    # xem app đang đọc các chữ này thế nào
+```
+
+`LỖI` là chưa ghi gì, phải sửa. `TRÙNG` là bị lặp với bài khác. `nhắc` chỉ để tham khảo.
+Không sửa tay trong `src/data`, vì lần đóng gói sau sẽ ghi đè. Sau đó build lại.
+
+## Giọng đọc
+
+File tiếng nằm trong `public/am`, tên suy ra từ chính câu chữ. Sửa một câu tiếng Trung thì câu đó cần tạo tiếng lại:
+
+```
+npm run tieng              # tạo mọi file còn thiếu, dừng rồi chạy lại sẽ làm tiếp
+npm run tieng -- 1 10      # chỉ các bài 1 đến 10
+node scripts/giong/nghe-lai.mjs 40   # máy nghe lại 40 câu ngẫu nhiên, báo câu nghe lệch
+```
+
+Bộ giọng đặt trong `.giong` (không đưa lên mạng), chạy ngay trên máy, không tốn tiền. Cách đọc lấy theo pinyin đã rà của app.
+Giọng nữ: mô hình Matcha học từ bộ ghi âm Baker, **chỉ được dùng phi thương mại**. Giọng nam: Piper "chaowen", CC0.
+Muốn bán app thì phải thay giọng nữ. Sau khi tạo tiếng, khởi động lại `npm run start` để máy chủ thấy file mới.
+
+## Kiểm tra
+
+```
+npm run typecheck
+npm run lint
+npm test
+```
+
+## Đăng nhập và đồng bộ (không bắt buộc)
+
+1. Tạo một dự án Supabase (có gói miễn phí).
+2. Mở SQL Editor, chạy toàn bộ `supabase/thiet-lap.sql`.
+3. Chép `.env.example` thành `.env.local`, điền `NEXT_PUBLIC_SUPABASE_URL` và `NEXT_PUBLIC_SUPABASE_ANON_KEY`.
+4. Trong Supabase, phần Authentication, thêm địa chỉ web vào danh sách được phép.
+5. Build lại.
+
+## AI (không bắt buộc, TỐN TIỀN)
+
+Mặc định tắt. Tắt AI thì cả 80 chủ đề, bài tập, hội thoại phân nhánh và ôn tập vẫn dùng được.
+
+Muốn bật, điền trong `.env.local`: `AI_ENABLED=true`, `ANTHROPIC_API_KEY`, và khi chạy bản build thì cần cả `AI_ACCESS_CODE`.
+
+- Tiền tính theo lượng chữ gửi và nhận, trả thẳng cho Anthropic theo khóa API của bạn. Xem giá hiện hành trên trang của Anthropic trước khi bật.
+- `AI_DAILY_LIMIT` là số lượt tối đa mỗi ngày (mặc định 40), `AI_MONTHLY_BUDGET_USD` là trần chi mỗi tháng (mặc định 2 USD).
+- Sổ chi tiêu cần `SUPABASE_SERVICE_ROLE_KEY` để không mất khi máy chủ khởi động lại. Nên đặt thêm hạn mức chi ngay trong tài khoản Anthropic.
+- Khóa chỉ nằm ở máy chủ. Không thêm `NEXT_PUBLIC_` vào các biến AI và không đưa `.env.local` lên mạng.
+
+## Bản trên GitHub Pages
+
+Mỗi lần đẩy lên nhánh `main`, GitHub tự kiểm tra, build và đăng web (`.github/workflows/dang-web.yml`). Bản này không có AI và đăng nhập.
+Tiến độ lưu trong trình duyệt của từng máy, giống bản chạy trên máy.
+
+## Đưa lên mạng (Vercel, khi cần AI hoặc đăng nhập)
+
+1. Đưa thư mục này lên một kho GitHub (nên để riêng tư).
+2. Trong Vercel chọn Import, giữ nguyên thiết lập Next.js.
+3. Nếu dùng Supabase hoặc AI, nhập các biến trong `.env.example` ở mục Environment Variables.

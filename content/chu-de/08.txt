@@ -1,0 +1,122 @@
+@muctieu
+- Hẹn giờ, dời giờ, hủy hẹn rõ ràng
+- Nói thời gian ước chừng: sắp, khoảng, chậm nhất
+- Từ chối một mốc thời gian mà vẫn đưa lựa chọn khác
+@tinhhuong
+Tuần này lịch của bạn kín đặc. Khách muốn đổi giờ họp, bạn bè rủ ăn tối, nha sĩ gọi nhắc lịch khám. Bạn phải sắp xếp lại mà không để ai chờ hụt.
+@ketqua
+- Đề xuất, xác nhận và đổi lịch bằng câu ngắn gọn
+- Phân biệt 时间, 时候, 点, 小时
+- Báo trễ kèm giờ đến cụ thể
+@tuvung
+日程 | danh từ | lịch trình | 日程表 = bảng lịch ; 日程很满 = lịch kín | 我看一下日程，下午应该可以。 | Để tôi xem lịch, buổi chiều chắc được. | Công việc. Hằng ngày nói 安排. | trong
+安排 | động từ / danh từ | sắp xếp; kế hoạch | 有安排 = có kế hoạch rồi ; 安排时间 = sắp xếp thời gian | 你周六有安排吗？ | Thứ Bảy bạn có kế hoạch gì chưa? | 我有安排了 là cách từ chối lịch sự, không phải giải thích. | thuong
+抽空 | động từ | tranh thủ, bớt chút thời gian | 抽空回个电话 = tranh thủ gọi lại ; 抽不出空 = không dứt ra được | 你抽空看一下我发的文件。 | Bạn tranh thủ xem giúp file mình gửi. | Còn nói 抽时间. Dùng cho việc nhỏ chen vào lúc bận. | thuong
+推迟 | động từ | hoãn, lùi lại | 推迟到下周 = lùi sang tuần sau ; 推迟一天 = hoãn một ngày | 会议推迟到周四下午三点。 | Cuộc họp lùi sang ba giờ chiều thứ Năm. | Trái nghĩa 提前. | thuong
+提前 | động từ / phó từ | sớm hơn; trước | 提前半小时 = sớm nửa tiếng ; 提前告诉我 = báo trước cho tôi | 要是来不了，提前跟我说一声。 | Nếu không đến được thì báo trước cho mình một tiếng. | 提前 + thời lượng + động từ. | thuong
+来得及 | cụm động từ | kịp | 还来得及 = còn kịp ; 来不及了 = không kịp nữa | 别急，现在出发还来得及。 | Đừng vội, giờ đi vẫn kịp. | 来得及 + động từ. Kịp xe, kịp chuyến thì dùng 赶得上. | thuong
+准时 | tính từ | đúng giờ | 准时到 = đến đúng giờ ; 准时下班 = tan làm đúng giờ | 她特别准时，说八点就是八点。 | Cô ấy rất đúng giờ, nói tám giờ là tám giờ. | 按时 = đúng hạn đã định (uống thuốc, nộp bài). | thuong
+放鸽子 | cụm động từ | cho leo cây | 被放鸽子 = bị cho leo cây ; 放我鸽子 = cho tôi leo cây | 说好了啊，别放我鸽子！ | Hẹn rồi nhé, đừng cho mình leo cây! | Nghĩa đen là "thả bồ câu". Chỉ dùng với người thân. | than
+截止 | động từ | hết hạn | 截止日期 = hạn chót ; 报名截止 = hết hạn đăng ký | 报名明天中午十二点截止。 | Đăng ký hết hạn lúc mười hai giờ trưa mai. | Dân văn phòng hay dùng thẳng DDL (deadline). | thuong
+差不多 | phó từ / tính từ | xấp xỉ; gần như | 差不多两个小时 = chừng hai tiếng ; 时间差不多了 = đến lúc rồi | 时间差不多了，咱们走吧。 | Đến lúc rồi, mình đi thôi. | 时间差不多了 còn là câu khéo để kết thúc cuộc gặp. | thuong
+撞 | động từ | đụng, trùng (lịch) | 时间撞了 = trùng giờ ; 撞衫 = trùng quần áo | 不巧，两个会撞到一块儿了。 | Không may, hai cuộc họp trùng nhau. | Trang trọng: 时间冲突. | than
+空出来 | cụm động từ | để trống ra | 把下午空出来 = để trống buổi chiều | 我把周五晚上空出来了，专门陪你。 | Mình để trống tối thứ Sáu rồi, dành riêng cho bạn. | Dùng với 把. 空 ở đây đọc kòng. | thuong
+一言为定 | thành ngữ | quyết định thế nhé | 那就一言为定 = vậy chốt thế nhé | 周六七点，老地方，一言为定！ | Bảy giờ thứ Bảy, chỗ cũ, chốt nhé! | Kết thúc cuộc hẹn một cách chắc chắn, vui vẻ. | thuong
+临时 | tính từ / phó từ | đột xuất, tạm thời | 临时有事 = có việc đột xuất ; 临时改主意 = đổi ý phút chót | 不好意思，我临时有点儿事，得晚半个小时。 | Xin lỗi, mình có việc đột xuất, phải muộn nửa tiếng. | 临时有事 là lý do thường dùng, không cần nói rõ việc gì. | thuong
+改天 | phó từ | hôm khác | 改天再说 = hôm khác nói tiếp ; 改天约 = hẹn hôm khác | 今天不行，咱们改天吧。 | Hôm nay không được, mình để hôm khác nhé. | Nói 改天 mà không nêu ngày thường chỉ là xã giao. | thuong
+@maucau
+你看周四下午三点方便吗？ | Bạn xem ba giờ chiều thứ Năm có tiện không? | Đề nghị giờ hẹn. | 周四下午三点 | 你看哪天合适？ = Bạn xem hôm nào hợp? ; 你什么时候有空？ = Khi nào bạn rảnh? | 你看…方便吗 nhường quyền quyết định, lịch sự hơn 我们周四见.
+周四恐怕不行，周五怎么样？ | Thứ Năm e là không được, thứ Sáu thế nào? | Từ chối mốc giờ và đưa mốc khác. | hai ngày | 上午恐怕不行，下午都可以。 = Buổi sáng e không được, buổi chiều lúc nào cũng được. ; 这周排满了，下周一行吗？ = Tuần này kín rồi, thứ Hai tuần sau được không? | 恐怕 làm lời từ chối mềm đi. Luôn kèm phương án khác.
+我临时有点儿事，能不能改到明天？ | Mình có việc đột xuất, đổi sang mai được không? | Xin đổi hẹn. | 明天; 改到 | 能不能往后推半个小时？ = Lùi lại nửa tiếng được không? ; 能提前到两点吗？ = Đẩy sớm lên hai giờ được không? | 改到 + thời điểm mới. Không nói 改明天.
+我大概二十分钟后到，你先点菜。 | Khoảng hai mươi phút nữa mình đến, bạn gọi món trước đi. | Báo trễ. | 二十分钟; 点菜 | 路上堵车，你别着急走。 = Đường tắc, bạn đừng vội về nhé. ; 我五分钟就到。 = Năm phút nữa mình đến. | Nêu số phút cụ thể tốt hơn 马上到 (có thể là rất lâu).
+最晚周三给你答复。 | Chậm nhất thứ Tư mình trả lời bạn. | Hẹn hạn trả lời. | 周三; 答复 | 最快也要两天。 = Nhanh nhất cũng phải hai ngày. ; 月底之前一定交。 = Trước cuối tháng nhất định nộp. | 最晚 + mốc rõ ràng. 尽快 (sớm nhất có thể) mơ hồ hơn.
+这个时间我跟别人约好了。 | Giờ này mình hẹn với người khác rồi. | Từ chối vì đã có hẹn. | 别人 đổi thành 医生, 客户 | 那天我有安排了。 = Hôm đó mình có kế hoạch rồi. ; 正好那天我不在。 = Đúng hôm đó mình lại không có ở đây. | V好了 = đã chốt xong. 我有约了 ngắn gọn hơn.
+咱们几点碰头？在哪儿碰？ | Mình gặp nhau lúc mấy giờ? Gặp ở đâu? | Chốt chi tiết. | 碰头 đổi thành 出发, 集合 | 咱们在地铁口集合吧。 = Mình tập trung ở cửa tàu điện nhé. ; 几点出发比较合适？ = Mấy giờ xuất phát thì hợp? | 碰头 là khẩu ngữ, dùng cho gặp nhanh. 见面 chung hơn.
+时间过得真快，一晃就年底了。 | Thời gian trôi nhanh thật, thoắt cái đã cuối năm. | Cảm thán, mở chuyện. | 年底 | 一晃五年过去了。 = Thoắt cái năm năm đã qua. ; 怎么又周一了？ = Sao lại thứ Hai rồi? | 一晃 = chớp mắt, nói quãng dài trôi nhanh.
+我等了你一个小时，手机都快没电了。 | Mình đợi bạn một tiếng, điện thoại sắp hết pin rồi. | Trách nhẹ người đến muộn. | 一个小时 | 你再不来，菜都凉了。 = Bạn còn không đến là đồ ăn nguội hết. ; 我差点儿以为你放我鸽子。 = Mình suýt tưởng bạn cho leo cây. | Thời lượng sau động từ: 等了你一个小时 hoặc 等你等了一个小时.
+那就这么定了，周六见！ | Vậy chốt thế nhé, thứ Bảy gặp! | Kết thúc việc hẹn. | 周六 | 不见不散！ = Không gặp không về! ; 到时候联系。 = Đến lúc đó liên lạc. | 不见不散 nghe thân tình, hợp với hẹn đi chơi.
+@hoithoai 改个时间 | Đổi giờ | A Linh gọi cho anh Trương, khách hàng, vì giờ hẹn trùng với một cuộc họp đột xuất. | 阿玲, nhân viên | 张先生, khách hàng
+A: 张先生您好，我是阿玲。不好意思打扰您，周四的会可能得改一下时间。 | Chào anh Trương, em là A Linh. Xin lỗi làm phiền anh, cuộc họp thứ Năm có lẽ phải đổi giờ ạ.
+B: 哦，怎么了？ | Ồ, sao thế?
+A: 我们公司临时有个会，正好跟您的时间撞了。您看能不能改到周五上午？ | Công ty em có cuộc họp đột xuất, trùng đúng giờ của anh. Anh xem đổi sang sáng thứ Sáu được không ạ?
+B: 周五上午恐怕不行，我十点要去机场接人。 | Sáng thứ Sáu e là không được, mười giờ tôi phải ra sân bay đón người.
+A: 那下午呢？两点以后我都可以。 | Vậy buổi chiều ạ? Sau hai giờ lúc nào em cũng được.
+B: 我看一下日程……三点半吧，不过我只能待一个小时。 | Để tôi xem lịch... ba rưỡi nhé, nhưng tôi chỉ ở được một tiếng.
+A: 一个小时够了，我提前把资料发给您，您抽空看一眼就行。 | Một tiếng là đủ ạ, em gửi tài liệu trước cho anh, anh tranh thủ xem qua là được.
+B: 好，最晚什么时候能发？ | Được, chậm nhất khi nào gửi được?
+A: 明天下班之前一定发到您邮箱。真对不起，给您添麻烦了。 | Trước giờ tan làm ngày mai nhất định gửi vào email anh. Xin lỗi anh, làm phiền anh quá.
+B: 没事儿，谁还没个临时有事的时候？周五见。 | Không sao, ai chẳng có lúc bận đột xuất? Thứ Sáu gặp.
+* 正好跟您的时间撞了 | 跟…撞了 = trùng với. Trong email trang trọng viết 与您的时间冲突.
+* 您抽空看一眼就行 | 看一眼 = liếc qua. Giảm nhẹ yêu cầu để người kia không thấy nặng nề.
+* 谁还没个临时有事的时候 | Câu hỏi tu từ: "ai mà chẳng có lúc…", dùng để thông cảm.
+@hoithoai 又迟到了 | Lại đến muộn | Bảy giờ tối, cửa rạp chiếu phim. Phim bắt đầu lúc bảy rưỡi. Đại Vĩ vẫn chưa tới, A Linh gọi điện. | 阿玲, đến từ sáu rưỡi | 大伟, nổi tiếng hay muộn
+A: 喂，大伟，你到哪儿了？ | Alo, Đại Vĩ, bạn đến đâu rồi?
+B: 马上到，马上到！ | Đến ngay, đến ngay!
+A: 你的"马上"我太了解了。说实话，出门了没有？ | "Ngay" của bạn mình hiểu quá rồi. Nói thật đi, ra khỏi nhà chưa?
+B: 出了出了！就是堵在三环上，一动不动。 | Ra rồi ra rồi! Chỉ là kẹt trên vành đai ba, không nhúc nhích.
+A: 电影七点半开始，现在都七点了，来得及吗？ | Phim bảy rưỡi chiếu, giờ bảy giờ rồi, kịp không?
+B: 导航说还要二十五分钟。要不我下车坐地铁？两站就到。 | Bản đồ báo còn hai mươi lăm phút. Hay mình xuống xe đi tàu điện? Hai ga là đến.
+A: 坐地铁吧！我先取票，在三号门等你。要不要给你买点儿吃的？ | Đi tàu điện đi! Mình lấy vé trước, đợi bạn ở cửa số ba. Có cần mua gì ăn không?
+B: 你真是天使！爆米花，大份的，我请客。我还以为你要骂我呢。 | Bạn đúng là thiên thần! Bắp rang, phần lớn, mình mời. Mình cứ tưởng bạn sẽ mắng.
+A: 骂你管用吗？认识你五年，你准时过几次？其实我跟你说的时间，提前了半个小时。 | Mắng có ăn thua không? Quen bạn năm năm, bạn đúng giờ được mấy lần? Thật ra giờ mình báo cho bạn đã sớm lên nửa tiếng.
+B: 什么？那电影到底几点开始？ | Cái gì? Thế rốt cuộc phim mấy giờ chiếu?
+A: 八点！所以你别跑，慢慢来，注意安全。 | Tám giờ! Nên bạn đừng chạy, cứ từ từ, chú ý an toàn.
+B: 我又感动又生气……行吧，为了我，你也是操碎了心。 | Mình vừa cảm động vừa tức... Thôi được, vì mình mà bạn cũng lo nát cả lòng.
+* 你的"马上"我太了解了 | Trêu từ 马上: nhiều người nói "đến ngay" khi còn chưa ra khỏi nhà.
+* 骂你管用吗 | 管用 = có tác dụng (khẩu ngữ), trang trọng là 有用, 有效.
+* 你也是操碎了心 | 操碎了心 = lo đến nát lòng, thường nói đùa để cảm ơn.
+@khaungu
+? Báo mình sẽ đến muộn
+- congso | 非常抱歉，路上堵车，我预计十点十分到。 | Thành thật xin lỗi, đường tắc, tôi dự kiến mười giờ mười đến. | Khách hàng, đối tác: xin lỗi, lý do, giờ cụ thể.
+- thuong | 不好意思，我可能晚十分钟。 | Xin lỗi, chắc mình muộn mười phút. | Đồng nghiệp, bạn bè.
+- khau | 堵死了，你们先吃，别等我！ | Tắc cứng rồi, mọi người ăn trước đi, đừng đợi mình! | Nhóm bạn.
+? Hỏi giờ rảnh
+- sach | 你什么时候有时间？ | Khi nào bạn có thời gian? | Đúng trong mọi trường hợp, hơi trung tính.
+- lichsu | 您看哪天比较方便？ | Anh xem hôm nào tiện hơn ạ? | Khách, người lớn tuổi.
+- khau | 你哪天闲着？ | Hôm nào bạn rảnh rang? | Bạn thân. Với sếp đừng nói 闲, nghe như bảo người ta rảnh rỗi.
+? Từ chối vì bận
+- congso | 这周日程比较满，下周我再跟您约。 | Tuần này lịch hơi kín, tuần sau em hẹn lại với anh. | Công việc.
+- thuong | 那天我有安排了，下次吧。 | Hôm đó mình có kế hoạch rồi, để lần sau nhé. | Không cần giải thích thêm.
+- thanmat | 没空没空，忙得脚不沾地。 | Không rảnh, bận chân không chạm đất. | Bạn bè thân, nói quá cho vui.
+@nguphap
+= 来得及 / 来不及 + 动词 | Kịp / không kịp làm gì | Đứng trước động từ: 来不及吃饭. Có thể đứng một mình. Kịp phương tiện, chuyến xe thì dùng 赶得上 / 赶不上.
++ 现在改还来得及。 | Giờ sửa vẫn còn kịp.
++ 早上来不及吃饭，我就买个包子。 | Sáng không kịp ăn thì tôi mua cái bánh bao.
+x 我吃早饭来不及。 | 我来不及吃早饭。 | Động từ đứng sau 来不及, ngược với trật tự "ăn sáng không kịp" của tiếng Việt.
+= 动词 + 到 + 时间 | Dời, kéo dài đến lúc nào | 改到, 推迟到, 提前到, 等到, 忙到 + thời điểm. 到 là bắt buộc trước mốc thời gian mới.
++ 考试提前到这个星期五了。 | Kỳ thi đẩy sớm lên thứ Sáu tuần này.
++ 昨天我们聊到半夜。 | Hôm qua chúng tôi nói chuyện đến nửa đêm.
+x 会议改明天下午。 | 会议改到明天下午。 | Thiếu 到 thì câu nghe như "sửa buổi chiều mai".
+= 再不……就……(了) | Còn không… nữa là… | Cảnh báo, thúc giục: nếu tiếp tục không làm thì hậu quả xảy ra. Vế sau thường có 了.
++ 再不走就赶不上末班车了。 | Còn không đi là lỡ chuyến cuối đấy.
++ 你再不回信，客户就生气了。 | Bạn còn không trả lời là khách giận đấy.
+x 不再走就晚了。 | 再不走就晚了。 | 不再 = không… nữa (thôi hẳn). 再不 = còn chưa… nữa. Đảo vị trí là đổi nghĩa.
+@baitap
+chon | 说好了周六见，你可别___啊！ | 放鸽子 / 一言为定 / 抽空 / 截止 | 放鸽子 = cho leo cây.
+chon | 我临时有事，会议能不能___到周五？ | 推迟 / 提前 / 截止 / 准时 | Việc bận nên lùi lại: 推迟到.
+dien | 别着急，现在出发还___得及。 | 来 | còn kịp | 来得及 = kịp thời gian.
+xep | 再不 / 出发 / 就 / 赶不上 / 飞机 / 了 | Còn không xuất phát là lỡ máy bay đấy. | 再不…就…了 dùng để thúc giục.
+sua | 我们的会改下周一了。 | 我们的会改到下周一了。 / 我们的会改到下周一。 | Đổi sang thời điểm mới cần 到 sau động từ.
+vt | Thứ Năm e là không được, thứ Sáu thế nào? | 周四恐怕不行，周五怎么样？ / 星期四恐怕不行，星期五怎么样？ / 周四恐怕不行，周五行吗？ | 恐怕 từ chối mềm, luôn kèm phương án thay thế.
+tv | 你抽空看一眼就行，不着急。 | Bạn tranh thủ liếc qua là được, không gấp. | 抽空 = bớt chút thời gian; 看一眼 = xem lướt.
+tunhien | Khách hàng quan trọng hỏi bạn có rảnh thứ Tư không. Bạn đã có hẹn khác. | 周三我跟别人约好了，您看周四行吗？ / 没空，忙死了。 / 周三不可以，请你换。 | Báo bận nhẹ nhàng kèm mốc khác. Hai câu kia thô với khách.
+ht | A: 你到哪儿了？电影都快开始了！ ## B: ___ | 堵在路上了，大概十分钟后到，你先进去。 / 我在家里没有出门的打算。 / 电影很好看。 | Báo vị trí, thời gian cụ thể và cách xử lý.
+tl | Bạn lỡ hẹn với bạn thân vì ngủ quên. Bạn nhắn tin thế nào? | 真对不起，我睡过头了，刚看到你的十个电话。让你白等了一个小时，是我的错。你现在在哪儿？要是还没走，我二十分钟就到，今天吃什么都我请。 | Nhận lỗi thẳng, không viện cớ ; Nói rõ thời gian có thể đến ; Có cách bù lại
+viet | Viết tin nhắn 5–6 câu cho nhóm bạn để hẹn một buổi đi chơi: giờ, chỗ gặp, việc cần mang, nhắc đúng giờ. | 各位，周六徒步定了！早上七点半在三号线终点站的A口集合，八点准时出发。请大家自带水和午饭，穿运动鞋。天气预报说下午可能有雨，最好带把伞。来不了的最晚周五中午跟我说一声。大伟，你按七点到，别放我们鸽子！ | Có ngày, giờ, địa điểm rõ ; Có hạn báo lại dùng 最晚 ; Có một câu đùa hoặc nhắc nhở thân mật
+@thucchien 两个约会撞车了 | Tối thứ Bảy bạn hẹn ăn với Tiểu Vũ từ hai tuần trước. Sáng nay sếp báo tối thứ Bảy phải tiếp khách. Bạn gọi cho Tiểu Vũ. | Bạn, người phải đổi hẹn | 小雨, bạn thân, đã đặt bàn quán khó đặt | Đổi được hẹn mà không làm bạn mình buồn
+= n1 | 喂！我正想找你呢，周六那家店我终于订到位子了！ | Alo! Mình đang định tìm bạn đây, quán hôm thứ Bảy cuối cùng mình cũng đặt được chỗ rồi!
+> + | 啊……小雨，我得先跟你道个歉。公司临时让我周六晚上陪客户，我推了两次都没推掉。 | A... Tiểu Vũ, mình phải xin lỗi bạn trước. Công ty đột xuất bắt mình tối thứ Bảy tiếp khách, mình từ chối hai lần mà không được. | Xin lỗi ngay, nói rõ là bất khả kháng và mình đã cố. | n2
+> = | 周六我可能去不了了。 | Thứ Bảy chắc mình không đi được. | Thiếu lý do và lời xin lỗi, người kia sẽ hụt hẫng. | n3
+> - | 哦，那个啊，改天吧。 | À, vụ đó à, để hôm khác đi. | 改天 không kèm ngày nghe như chẳng coi trọng buổi hẹn. | k3
+= n2 | 哎，好吧……工作要紧。可是那家店很难订的。 | Ôi, thôi được... công việc quan trọng. Nhưng quán đó khó đặt lắm.
+> + | 我知道，所以我刚查了，周日中午还有位子。你要是有空，我现在就订，这顿我请。 | Mình biết, nên mình vừa xem rồi, trưa Chủ nhật còn chỗ. Nếu bạn rảnh thì mình đặt luôn, bữa này mình mời. | Đã tìm sẵn phương án, thể hiện thành ý bằng hành động. | n4
+> = | 那你找别人去吧，别浪费了位子。 | Hay bạn rủ người khác đi, đừng phí chỗ. | Có ý tốt, nhưng dễ bị hiểu là bạn không tiếc buổi hẹn. | k2
+= n3 | 什么？都约了两个星期了！为什么呀？ | Cái gì? Hẹn hai tuần rồi! Sao thế?
+> + | 真对不起，是我没安排好。老板临时让我陪客户，我也特别不想去。我一定补给你。 | Xin lỗi bạn thật, là mình sắp xếp không tốt. Sếp đột xuất bắt tiếp khách, mình cũng rất không muốn đi. Mình nhất định bù cho bạn. | Bổ sung đủ lý do và cảm xúc, vẫn kịp chữa. | n2
+> - | 没办法，工作嘛，你别这么小气。 | Đành chịu, công việc mà, bạn đừng nhỏ nhen thế. | Mình lỡ hẹn mà lại trách ngược người ta. | k3
+= n4 | 周日中午……行吧！不过说好了，这回再放我鸽子，我可真生气了。 | Trưa Chủ nhật... được! Nhưng nói trước, lần này còn cho mình leo cây là mình giận thật đấy.
+> + | 一言为定！周日十二点，我提前十分钟到，不见不散。 | Chốt nhé! Mười hai giờ Chủ nhật, mình đến trước mười phút, không gặp không về. | Chốt giờ cụ thể và hứa một điều nhỏ có thể làm được. | k1
+> = | 好好好，到时候再联系。 | Được được, đến lúc đó liên lạc lại. | 到时候再联系 nghe chưa chắc chắn, bạn mình vẫn còn lo. | k2
+! k1 | tot | Bữa trưa Chủ nhật | Tiểu Vũ cười và gửi luôn thực đơn. Xin lỗi sớm, nêu lý do thật và đưa sẵn phương án khác là công thức đổi hẹn không mất lòng.
+! k2 | vua | Bỏ qua, nhưng hơi buồn | Bạn ấy không trách, chỉ là buổi hẹn không còn háo hức như trước. Lần sau hãy đưa ngay một ngày cụ thể.
+! k3 | xau | Tin nhắn "đã xem" | Tiểu Vũ cúp máy, mấy hôm liền không trả lời tin. Lỡ hẹn không đáng sợ, đáng sợ là để người ta thấy buổi hẹn ấy không quan trọng với mình.

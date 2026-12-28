@@ -1,0 +1,121 @@
+@muctieu
+- Làm thủ tục, gửi hành lý, qua an ninh, hỏi cửa ra máy bay
+- Trả lời câu hỏi khi nhập cảnh
+- Xử lý quá cân, chuyến bay hoãn, thất lạc hành lý
+@tinhhuong
+Bạn bay từ Hà Nội sang Quảng Châu rồi nối chuyến đi Bắc Kinh. Vali quá cân hai ký vì mẹ nhét thêm cà phê và nước mắm, chuyến đầu lại hoãn bốn mươi phút.
+@ketqua
+- Hoàn thành thủ tục bằng tiếng Trung từ quầy đến cửa máy bay
+- Trả lời hải quan ngắn, đủ, đúng
+- Báo mất hành lý với đặc điểm rõ
+@tuvung
+值机 | động từ | làm thủ tục lên máy bay | 值机柜台 = quầy thủ tục ; 网上值机 = làm thủ tục online | 国际航班最好提前三个小时去值机。 | Chuyến quốc tế tốt nhất đến làm thủ tục trước ba tiếng. | Khẩu ngữ: 办登机牌. | thuong
+托运 | động từ | gửi hành lý ký gửi | 托运行李 = gửi hành lý ; 不托运 = không gửi | 您有几件行李要托运？ | Quý khách có mấy kiện gửi? | Hành lý xách tay là 随身行李, 手提行李. | thuong
+登机牌 | danh từ | thẻ lên máy bay | 打印登机牌 = in thẻ lên máy bay | 登机牌和护照请拿在手上。 | Thẻ lên máy bay và hộ chiếu xin cầm trên tay. | Có thể dùng bản điện tử ở nhiều sân bay. | thuong
+登机口 | danh từ | cửa ra máy bay | 登机口改了 = đổi cửa ; 十二号登机口 = cửa số 12 | 登机口临时改到二十八号了。 | Cửa ra máy bay đột ngột đổi sang số 28. | Nên nhìn bảng điện tử lần nữa trước giờ bay. | thuong
+超重 | động từ | quá cân | 行李超重 = hành lý quá cân ; 超重费 = phí quá cân | 您的箱子超重两公斤。 | Vali của quý khách quá hai ký. | 超重 còn nói về cân nặng của người. | thuong
+护照 | danh từ | hộ chiếu | 护照过期 = hộ chiếu hết hạn ; 出示护照 = xuất trình hộ chiếu | 请出示您的护照和签证。 | Xin xuất trình hộ chiếu và thị thực. | 出示 là từ trang trọng của nhân viên. | thuong
+签证 | danh từ | thị thực | 旅游签证 = visa du lịch ; 办签证 = làm visa | 我的签证还有三个月到期。 | Visa của tôi còn ba tháng hết hạn. | 工作签证 = visa lao động. | thuong
+入境 | động từ | nhập cảnh | 入境卡 = tờ khai nhập cảnh ; 出境 = xuất cảnh | 下飞机以后先填入境卡。 | Xuống máy bay điền tờ khai nhập cảnh trước. | Nơi làm thủ tục có biển 边检. | thuong
+海关 | danh từ | hải quan | 过海关 = qua hải quan ; 海关检查 = kiểm tra hải quan | 过海关的时候问什么答什么就行。 | Qua hải quan, hỏi gì đáp nấy là được. | Hải quan kiểm hàng, biên phòng 边检 kiểm người. | thuong
+申报 | động từ | khai báo | 有没有要申报的 = có gì cần khai không ; 申报单 = tờ khai | 带很多现金要主动申报。 | Mang nhiều tiền mặt phải chủ động khai. | Lối xanh: 无申报通道. | trong
+延误 | động từ | bị hoãn, trễ chuyến | 航班延误 = chuyến bay trễ ; 延误两小时 = trễ hai tiếng | 因为天气原因，航班延误了。 | Vì thời tiết, chuyến bay bị trễ. | Khẩu ngữ: 晚点. Hủy hẳn là 取消. | thuong
+转盘 | danh từ | băng chuyền hành lý | 行李转盘 = băng chuyền ; 三号转盘 = băng số ba | 您的行李在三号转盘取。 | Hành lý quý khách lấy ở băng số ba. | Nhìn bảng ghi số hiệu chuyến bay. | thuong
+随身 | phó từ / tính từ | mang theo người | 随身携带 = mang theo người ; 随身行李 = hành lý xách tay | 贵重物品请随身带着，别托运。 | Đồ quý mang theo người, đừng ký gửi. | 充电宝 (sạc dự phòng) bắt buộc mang theo người. | thuong
+液体 | danh từ | chất lỏng | 液体不能超过一百毫升 = chất lỏng không quá 100 ml | 这瓶水是液体，不能带进去。 | Chai nước này là chất lỏng, không mang vào được. | Nước mắm, nước hoa, tương ớt đều tính. | thuong
+广播 | động từ / danh từ | loa thông báo | 听广播 = nghe loa ; 广播找人 = loa tìm người | 广播里叫你的名字呢，快跑！ | Loa đang gọi tên bạn kìa, chạy mau! | Nghe tên mình trên loa nghĩa là sắp trễ. | thuong
+@maucau
+您好，我要办去广州的登机牌。 | Chào bạn, tôi làm thẻ lên máy bay đi Quảng Châu. | Ở quầy thủ tục. | 广州 | 我在网上值机了，只托运行李。 = Tôi đã làm thủ tục online, chỉ gửi hành lý. ; 能给我靠过道的座位吗？ = Cho tôi ghế cạnh lối đi được không? | 办登机牌 là câu nói thường; 值机 hay thấy trên biển.
+这件要托运，这个小包我随身带。 | Kiện này gửi, túi nhỏ này tôi mang theo. | Gửi hành lý. | 这件 | 里面有易碎的东西。 = Bên trong có đồ dễ vỡ. ; 可以贴一个"小心轻放"吗？ = Dán giúp nhãn "nhẹ tay" được không? | 件 là lượng từ cho hành lý.
+超重了怎么办？能不能拿一点儿出来？ | Quá cân thì làm sao? Lấy bớt ra được không? | Hành lý quá cân. | Câu cố định | 超重费一公斤多少钱？ = Phí quá cân một ký bao nhiêu? ; 我把这两本书放手提包里。 = Tôi bỏ hai quyển sách này vào túi xách tay. | Hầu hết quầy cho bạn mở vali ra sắp lại ngay bên cạnh.
+电脑要拿出来吗？ | Máy tính có phải lấy ra không? | Qua an ninh. | 电脑 | 水可以带吗？ = Mang nước được không? ; 这是我的药。 = Đây là thuốc của tôi. | Nhân viên hay nói 请把电脑、充电宝拿出来.
+我来旅游，住一个星期。 | Tôi đến du lịch, ở một tuần. | Biên phòng hỏi mục đích. | 旅游 đổi thành 出差, 学习 | 我住在朋友家，地址在这儿。 = Tôi ở nhà bạn, địa chỉ đây. ; 我是跟旅行团来的。 = Tôi đến theo đoàn du lịch. | Trả lời đúng câu hỏi, ngắn. Nói thêm nhiều chỉ làm lâu hơn.
+请问去国内航班怎么转？ | Xin hỏi chuyển sang chuyến nội địa thế nào? | Nối chuyến. | 国内航班 | 行李要取出来重新托运吗？ = Hành lý có phải lấy ra gửi lại không? ; 我只有一个小时转机。 = Tôi chỉ có một tiếng nối chuyến. | Nói số giờ còn lại, nhân viên sẽ chỉ lối ưu tiên.
+飞机晚点了，大概晚一个小时。 | Máy bay trễ, khoảng một tiếng. | Nhắn người đón. | 一个小时 | 你别来那么早。 = Bạn đừng đến sớm thế. ; 登机口又改了，我得跑。 = Lại đổi cửa rồi, mình phải chạy. | Nhắn người đón trước khi cất cánh là phép lịch sự.
+我的行李没出来，在哪儿登记？ | Hành lý tôi không ra, đăng ký ở đâu? | Thất lạc hành lý. | Câu cố định | 是一个黑色的大箱子，上面绑着红绳子。 = Vali đen to, buộc dây đỏ. ; 找到了能送到酒店吗？ = Tìm được có gửi đến khách sạn không? | Buộc dây màu hay dán nhãn riêng để tả cho dễ.
+能给我一条毯子吗？ | Cho tôi một cái chăn được không? | Trên máy bay. | 毯子 đổi thành 水, 耳机 | 请把座椅靠背调直。 = Xin dựng thẳng lưng ghế. ; 不好意思，我想出去一下。 = Xin lỗi, tôi muốn ra ngoài chút. | Ngồi trong muốn ra: 不好意思，我出去一下.
+落地了给我发个信息。 | Hạ cánh rồi nhắn mình nhé. | Tiễn người đi. | Câu cố định | 我刚下飞机，还没取行李。 = Mình vừa xuống máy bay, chưa lấy hành lý. ; 我在到达口等你，举着牌子。 = Mình đợi ở cửa ra, cầm biển. | 到达口 = cửa đến, 出发 = khu đi.
+@hoithoai 妈妈塞的鱼露 | Nước mắm mẹ nhét | Quầy thủ tục ở sân bay Quảng Châu, A Linh bay tiếp đi Bắc Kinh. | 阿玲, hành khách | 工作人员, nhân viên quầy
+B: 您好，护照给我一下。有行李要托运吗？ | Chào bạn, cho tôi xin hộ chiếu. Có hành lý ký gửi không?
+A: 有，就这一个箱子。 | Có ạ, chỉ một vali này.
+B: 二十五公斤，超重两公斤。超重费一公斤二十。 | Hai mươi lăm ký, quá hai ký. Phí quá cân một ký hai mươi tệ.
+A: 我妈昨天晚上又塞了东西进去……能不能拿一点儿出来？ | Tối qua mẹ em lại nhét thêm đồ vào... lấy bớt ra được không ạ?
+B: 可以，您到旁边整理一下，不用重新排队。 | Được, bạn ra bên cạnh sắp lại, không phải xếp hàng lại.
+A: 这两瓶是鱼露，能随身带吗？ | Hai chai này là nước mắm, mang theo người được không ạ?
+B: 这个不行，液体超过一百毫升只能托运。把书拿出来吧，书重。 | Cái này không được, chất lỏng quá 100 ml chỉ được ký gửi. Lấy sách ra đi, sách nặng.
+A: 对，还有这双鞋。好了，您再称一下。 | Đúng rồi, cả đôi giày này nữa. Xong rồi, chị cân lại giúp em.
+B: 二十三公斤，正好。要靠窗还是靠过道？ | Hai mươi ba ký, vừa đẹp. Muốn cạnh cửa sổ hay lối đi?
+A: 靠窗，谢谢。对了，里面是鱼露，能贴一个"小心轻放"吗？要是碎了，整架飞机都得是这个味儿。 | Cạnh cửa sổ, cảm ơn chị. À, trong có nước mắm, dán nhãn "nhẹ tay" được không ạ? Vỡ ra là cả máy bay toàn mùi này.
+* 又塞了东西进去 | 塞 = nhét. Bố mẹ hai nước giống nhau: vali con đi xa luôn nặng hơn.
+* 不用重新排队 | 重新 = lại từ đầu. Quầy thường cho sắp lại đồ bên cạnh.
+* 整架飞机都得是这个味儿 | 整 + lượng từ = cả. Đùa nhưng rất thuyết phục.
+@hoithoai 我的箱子没出来 | Vali của tôi không ra | Sân bay Bắc Kinh, băng chuyền dừng mà A Linh vẫn đứng đợi. Cô đến quầy hành lý thất lạc. | 阿玲, hành khách | 工作人员, nhân viên quầy hành lý
+A: 您好，我是从广州来的，转盘都停了，我的箱子还没出来。 | Chào anh, em từ Quảng Châu đến, băng chuyền dừng rồi mà vali em chưa ra.
+B: 别着急，航班号是多少？行李牌给我看看。 | Đừng lo, số hiệu chuyến bay? Cho tôi xem thẻ hành lý.
+A: CZ3101，行李牌在登机牌后面。航班延误了，我在广州转机只有四十分钟。 | CZ3101, thẻ hành lý ở sau thẻ lên máy bay. Chuyến bị trễ, em nối chuyến ở Quảng Châu chỉ có bốn mươi phút.
+B: 那可能是人赶上了，箱子没赶上。我查一下……对，还在广州，下一班飞机送过来。 | Vậy chắc người kịp mà vali không kịp. Để tôi tra... đúng, còn ở Quảng Châu, chuyến sau gửi ra.
+A: 还好没丢！大概什么时候能到？ | May là chưa mất! Khoảng bao giờ đến ạ?
+B: 今天晚上十一点落地，明天上午可以送到您住的地方。箱子什么样？ | Mười một giờ tối nay hạ cánh, sáng mai có thể giao đến chỗ bạn ở. Vali thế nào?
+A: 深蓝色的，不大，上面绑着一根红绳子，里面有两瓶鱼露。 | Màu xanh đậm, không to, buộc một sợi dây đỏ, bên trong có hai chai nước mắm.
+B: 哈哈，要是漏了，我们肯定第一个知道。地址和电话写在这儿。 | Ha ha, nếu rò ra thì chúng tôi chắc chắn biết đầu tiên. Địa chỉ và điện thoại ghi vào đây.
+A: 我今晚没有换洗的衣服，这种情况有补偿吗？ | Tối nay em không có đồ thay, trường hợp này có bồi thường không ạ?
+B: 有，您可以买一些必需的日用品，发票留着，凭这张单子找我们报销，最多三百。 | Có, bạn có thể mua đồ thiết yếu, giữ hóa đơn, cầm tờ này đến chỗ chúng tôi thanh toán, tối đa ba trăm.
+A: 好的，谢谢您，您这么一说我就放心了。 | Vâng, cảm ơn anh, anh nói vậy em yên tâm rồi.
+B: 明天送之前会给您打电话，保持手机开机啊。 | Mai trước khi giao sẽ gọi cho bạn, nhớ mở máy nhé.
+* 人赶上了，箱子没赶上 | Nối chuyến gấp hay gặp: hành lý đến sau. Nói gọn mà hài hước.
+* 凭这张单子 | 凭 = dựa vào, cầm (giấy tờ) làm căn cứ. 凭票入场 = có vé mới vào.
+* 您这么一说我就放心了 | Câu ghi nhận người hỗ trợ mình rất tốt.
+@khaungu
+? Chuyến bay bị trễ
+- sach | 因天气原因，本次航班将推迟起飞。 | Vì lý do thời tiết, chuyến bay này sẽ cất cánh muộn. | Loa sân bay.
+- thuong | 飞机晚点了，不知道几点飞。 | Máy bay trễ rồi, không biết mấy giờ bay. | Nhắn người nhà.
+- khau | 又晚点！我快在机场安家了！ | Lại trễ! Tôi sắp dựng nhà ở sân bay rồi! | Than vui.
+? Xin chen lên vì sắp trễ
+- lichsu | 不好意思，我的飞机还有二十分钟就关门了，能让我先过一下吗？ | Xin lỗi, còn hai mươi phút là máy bay của tôi đóng cửa, cho tôi qua trước được không ạ? | Xếp hàng an ninh. Nêu con số cụ thể.
+- thuong | 我赶飞机，能插个队吗？ | Tôi kịp chuyến bay, chen hàng được không? | Người trẻ, giọng ngại ngùng.
+- khau | 麻烦让让，来不及了！ | Phiền cho qua, không kịp mất! | Đang chạy.
+? Trả lời mang gì trong vali
+- congso | 都是个人物品，没有需要申报的。 | Đều là đồ cá nhân, không có gì phải khai. | Trả lời hải quan.
+- thuong | 衣服和一些特产。 | Quần áo và ít đặc sản. | Khi được hỏi bình thường.
+- khau | 都是吃的，我妈怕我饿着。 | Toàn đồ ăn, mẹ tôi sợ tôi đói. | Kể với bạn.
+@nguphap
+= 凭 / 靠 + căn cứ | Dựa vào (giấy tờ / sức lực) | 凭 + giấy tờ, chứng cứ; 靠 + sức lực, con người.
++ 凭登机牌可以打折。 | Có thẻ lên máy bay thì được giảm giá.
++ 他靠自己考上了大学。 | Anh ấy tự sức mình đỗ đại học.
+x 靠护照登机。 | 凭护照登机。 | Xuất trình giấy tờ thì dùng 凭.
+= V + 进去 / 出来 / 下来 | Bổ ngữ xu hướng | 进去, 出来, 过来, 上去 đứng sau động từ. Có tân ngữ thì đặt giữa: 拿电脑出来, hoặc 把电脑拿出来.
++ 把箱子拿下来。 | Lấy vali xuống.
++ 她往箱子里又塞了两瓶进去。 | Bà lại nhét thêm hai chai vào vali.
+x 请拿出来您的电脑。 | 请把您的电脑拿出来。 | Tân ngữ xác định nên dùng 把 và để 出来 ở cuối.
+= 只能 / 只有 / 只好 | Chỉ có / chỉ được | 只能 nêu lựa chọn duy nhất; 只好 nêu sự bất đắc dĩ.
++ 液体只能托运。 | Chất lỏng chỉ được ký gửi.
++ 转机时间只有四十分钟。 | Thời gian nối chuyến chỉ có bốn mươi phút.
+x 我能只带一件行李。 | 我只能带一件行李。 | 只 đứng trước 能 khi nói "chỉ được".
+@baitap
+chon | 您的箱子___两公斤，要不要拿一点儿出来？ | 超重 / 延误 / 申报 / 入境 | 超重 = quá cân.
+dien | 贵重物品请___身带着，别托运。 | 随 | theo người | 随身 = mang bên mình.
+xep | 请 / 把 / 您的 / 电脑 / 拿出来 | Xin lấy máy tính của quý khách ra. | 把 + tân ngữ + động từ + bổ ngữ xu hướng.
+sua | 液体能只托运。 | 液体只能托运。 | 只 đứng trước 能.
+vt | Hành lý của tôi không ra, đăng ký ở đâu? | 我的行李没出来，在哪儿登记？ / 我的行李没有出来，在哪儿登记？ / 我的箱子没出来，在哪儿登记？ | 没出来 = chưa thấy ra ở băng chuyền.
+tv | 人赶上了，箱子没赶上。 | Người thì kịp, vali thì không kịp. | 赶上 = kịp; so sánh hai vế ngắn cho gọn.
+tunhien | Biên phòng hỏi: 来中国做什么? | 旅游，住一个星期，这是酒店的地址。 / 我来中国因为我喜欢中国的文化和美食还有很多别的。 / 没什么。 | Trả lời ngắn, đủ, có địa chỉ sẵn.
+ht | A: 要靠窗还是靠过道？ ## B: ___ | 靠过道，我腿长，谢谢。 / 我靠你。 / 窗户很干净。 | Chọn một và có thể nêu lý do ngắn.
+tl | Còn 25 phút là đóng cửa máy bay, hàng an ninh rất dài. Xin người phía trước. | 不好意思，打扰一下。我的飞机两点四十关门，现在还有二十五分钟，能不能让我先过？真的太感谢了！ | Xin lỗi trước ; Nêu thời gian cụ thể ; Cảm ơn
+viet | Viết 6–8 câu kể một lần ở sân bay gặp trục trặc. | 去年我从河内飞北京，在广州转机。第一班飞机延误了一个小时，我一下飞机就开始跑。到了安检，我跟前面的人说明情况，大家都让我先过。跑到登机口的时候，广播里正在叫我的名字。我上了飞机，箱子却没赶上。第二天早上，工作人员把箱子送到了酒店，里面的鱼露一滴都没漏。从那以后，转机我至少留三个小时。 | Kể theo thứ tự ; Dùng ít nhất 4 từ sân bay ; Kết bằng kinh nghiệm rút ra
+@thucchien 海关的问题 | Hải quan mở vali của bạn: mười hai hộp cà phê, tám gói mực khô, ba thỏi son mới tinh. Nhân viên nhìn bạn. | Bạn, sang thăm bạn bè | 海关工作人员, nghiêm nghị, đúng nguyên tắc | Qua cửa hải quan thuận lợi và trung thực
+= n1 | 这么多东西，都是自己用的吗？ | Nhiều đồ thế này, đều là tự dùng à?
+> + | 不全是。咖啡是送朋友的，一共六个朋友，一人两盒。鱿鱼干和口红也是礼物。 | Không phải hết ạ. Cà phê là quà cho bạn, tổng sáu người, mỗi người hai hộp. Mực khô với son cũng là quà. | Thật, có con số, dễ kiểm tra. | n2
+> = | 是，都是自己用。 | Vâng, đều tự dùng ạ. | Mười hai hộp cà phê khó mà tự dùng, câu này gây nghi. | n3
+> - | 你们怎么老查我？ | Sao các anh cứ kiểm tra tôi thế? | Thái độ này làm việc kiểm tra kỹ hơn. | n3
+= n2 | 有购物小票吗？这个鱿鱼干是包装好的吧？ | Có hóa đơn không? Mực khô này đóng gói rồi chứ?
+> + | 有，小票都在手机里，您看。鱿鱼干是真空包装，上面有生产日期。要是不能带，我听您的安排。 | Có ạ, hóa đơn trong điện thoại đây. Mực khô đóng gói chân không, có ngày sản xuất. Nếu không được mang, em làm theo hướng dẫn ạ. | Chủ động đưa bằng chứng và thể hiện hợp tác. | n4
+> = | 小票好像在家里。 | Hóa đơn hình như ở nhà. | Không có bằng chứng, việc sẽ lâu hơn. | k2
+= n3 | 十二盒咖啡，一个人喝？请您再说清楚一点儿。 | Mười hai hộp cà phê, một người uống? Xin nói rõ hơn.
+> + | 对不起，我说得不清楚。咖啡是送给六个朋友的，我有点儿紧张，刚才没解释好。 | Em xin lỗi, em nói chưa rõ. Cà phê là tặng sáu người bạn, em hơi căng thẳng nên vừa rồi giải thích không tốt. | Sửa lời kịp thời và thành thật. | n2
+> - | 我说了，就是自己喝！ | Tôi nói rồi, tự uống! | Khăng khăng điều khó tin, bạn sẽ được mời vào phòng riêng. | k3
+= n4 | 行。咖啡和口红没问题。海产品以后少带，不是每种都能入境，来之前先查清楚。 | Được. Cà phê với son không vấn đề. Hải sản lần sau mang ít thôi, không phải loại nào cũng nhập cảnh được, trước khi đến hãy tra kỹ.
+> + | 明白了，下次我先在海关网站上查一下。谢谢您，辛苦了。 | Em hiểu rồi, lần sau em tra trang web hải quan trước. Cảm ơn anh, anh vất vả rồi. | Nhận lời nhắc và cho biết sẽ làm thế nào. | k1
+> = | 好。那我能走了吗？ | Vâng. Em đi được chưa ạ? | Ổn, hơi vội. | k2
+! k1 | tot | "Chúc bạn chơi vui" | Nhân viên tự tay đóng vali lại cho bạn. Với cơ quan chức năng, sự thật có con số luôn là đường ngắn nhất.
+! k2 | vua | Qua được sau hai mươi phút | Không có vấn đề gì, chỉ mất thời gian. Giữ sẵn hóa đơn trong điện thoại sẽ nhanh hơn nhiều.
+! k3 | xau | Trễ mất chuyến nối | Bạn phải ngồi lại giải trình và lỡ chuyến đi Bắc Kinh. Lỡ nói sai vì căng thẳng thì sửa lại ngay, đừng cố giữ.

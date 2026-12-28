@@ -1,0 +1,121 @@
+@muctieu
+- Gọi tên nguyên liệu, dụng cụ và các cách nấu
+- Hướng dẫn hoặc làm theo một công thức
+- Xử lý sự cố bếp núc: mặn, cháy, thiếu đồ
+@tinhhuong
+Bạn hứa nấu bữa tối cho hai người bạn nhưng mới chỉ biết luộc trứng. Bạn gọi video cho một người bạn giỏi bếp để được chỉ từng bước làm món trứng xào cà chua và sườn chua ngọt.
+@ketqua
+- Hiểu một công thức nấu ăn ngắn bằng tiếng Trung
+- Chỉ người khác nấu bằng 先…再…然后…最后
+- Cứu được món quá mặn hoặc hơi cháy
+@tuvung
+食材 | danh từ | nguyên liệu | 准备食材 = chuẩn bị nguyên liệu ; 新鲜食材 = nguyên liệu tươi | 食材新鲜，怎么做都好吃。 | Nguyên liệu tươi thì nấu kiểu gì cũng ngon. | 材料 dùng rộng hơn, cả đồ thủ công. | thuong
+调料 | danh từ | gia vị | 放调料 = cho gia vị ; 基本的调料 = gia vị cơ bản | 我家的调料只有盐和酱油。 | Gia vị nhà tôi chỉ có muối và xì dầu. | 油盐酱醋 = dầu muối tương giấm. | thuong
+切 | động từ | cắt, thái | 切丝 = thái sợi ; 切片 = thái lát ; 切丁 = thái hạt lựu | 土豆切丝，越细越好。 | Khoai tây thái sợi, càng nhỏ càng tốt. | 切 + hình dạng là cách nói của công thức. | thuong
+炒 | động từ | xào | 炒菜 = xào rau, nấu ăn ; 大火快炒 = xào nhanh lửa to | 青菜要大火快炒，炒久了就黄了。 | Rau phải xào nhanh lửa to, xào lâu là vàng. | 炒菜 còn chỉ việc nấu ăn nói chung. | thuong
+炖 | động từ | hầm, ninh | 炖汤 = hầm canh ; 炖一个小时 = hầm một tiếng | 牛肉小火炖一个半小时才烂。 | Thịt bò hầm lửa nhỏ tiếng rưỡi mới nhừ. | 煮 = luộc, nấu; 炖 = hầm lâu lửa nhỏ. | thuong
+煎 | động từ | rán áp chảo | 煎鸡蛋 = rán trứng ; 两面煎黄 = rán vàng hai mặt | 鱼煎到两面金黄再放水。 | Cá rán vàng hai mặt rồi mới cho nước. | 炸 = rán ngập dầu. | thuong
+蒸 | động từ | hấp | 蒸鱼 = hấp cá ; 蒸十分钟 = hấp mười phút | 蒸比炸健康多了。 | Hấp tốt cho sức khỏe hơn rán nhiều. | Hấp bánh bao cũng dùng 蒸. | thuong
+腌 | động từ | ướp, muối | 腌半个小时 = ướp nửa tiếng ; 腌肉 = ướp thịt | 肉先用酱油和糖腌一会儿。 | Thịt ướp trước với xì dầu và đường một lúc. | Đọc yān. Muối dưa cũng là 腌. | thuong
+火候 | danh từ | lửa (mức độ và thời gian) | 掌握火候 = canh lửa ; 火候到了 = lửa tới rồi | 做菜最难的是掌握火候。 | Nấu ăn khó nhất là canh lửa. | Nghĩa bóng: độ chín của tay nghề. | thuong
+糊 | động từ / tính từ | cháy khét | 炒糊了 = xào cháy ; 糊锅 = dính cháy nồi | 我接了个电话，菜就糊了。 | Tôi nghe một cuộc điện thoại, món ăn cháy luôn. | Người miền Bắc nói 糊 (hú), nghe trang trọng hơn thì nói 焦. | thuong
+适量 | tính từ | lượng vừa phải | 盐适量 = muối vừa đủ ; 少许 = một chút | 菜谱上写"盐适量"，适量到底是多少？ | Công thức ghi "muối vừa đủ", vừa đủ là bao nhiêu? | Chữ khiến mọi người mới học nấu bối rối. | trong
+菜谱 | danh từ | công thức nấu ăn | 照着菜谱做 = làm theo công thức ; 网上的菜谱 = công thức trên mạng | 我照着菜谱做，还是做失败了。 | Tôi làm theo công thức mà vẫn hỏng. | Ở nhà hàng, 菜谱 còn là thực đơn (菜单). | thuong
+下厨 | động từ | vào bếp | 亲自下厨 = tự tay vào bếp ; 很少下厨 = ít vào bếp | 今天我下厨，你们等着吃就行。 | Hôm nay tôi vào bếp, các bạn chỉ việc đợi ăn. | Có sắc thái trân trọng hơn 做饭. | thuong
+锅 | danh từ | nồi, chảo | 平底锅 = chảo ; 电饭锅 = nồi cơm điện ; 锅热了再放油 = chảo nóng mới cho dầu | 锅热了再放油，就不容易粘。 | Chảo nóng rồi mới cho dầu thì khó dính. | 背锅 = gánh tội thay (khẩu ngữ). | thuong
+手忙脚乱 | thành ngữ | cuống cuồng | 忙得手忙脚乱 = bận cuống lên | 三个菜一起做，我一个人手忙脚乱。 | Nấu ba món cùng lúc, một mình tôi cuống cuồng. | Dùng cho mọi việc bị dồn. | thuong
+@maucau
+先把西红柿洗干净，再切成块。 | Rửa sạch cà chua trước, rồi cắt thành miếng. | Chỉ bước nấu. | 西红柿; 块, 片, 丝 | 把鸡蛋打散，放一点儿盐。 = Đánh tan trứng, cho chút muối. ; 把肉切成片。 = Thái thịt thành lát. | Hướng dẫn nấu ăn gần như câu nào cũng có 把: xử lý đồ vật thành trạng thái khác.
+等油热了，再下鸡蛋。 | Đợi dầu nóng rồi mới cho trứng. | Nói thời điểm. | 油热了; 下鸡蛋 | 水开了以后下面条。 = Nước sôi rồi thả mì. ; 汤汁快干的时候关火。 = Nước gần cạn thì tắt bếp. | 下 = cho vào nồi, rất đặc trưng trong bếp.
+盐放多少？ | Cho bao nhiêu muối? | Hỏi lượng. | 盐 | 一勺还是两勺？ = Một thìa hay hai thìa? ; 差不多就行，不够再加。 = Tầm tầm là được, thiếu thì thêm. | Người nấu giỏi hay trả lời 适量, 看着放. Hỏi 几勺 để có con số.
+小火慢慢炖，别着急。 | Lửa nhỏ hầm từ từ, đừng vội. | Dặn lửa. | 小火 đổi thành 中火, 大火 | 大火炒两分钟就出锅。 = Lửa to xào hai phút là bắc ra. ; 盖上盖子焖五分钟。 = Đậy nắp om năm phút. | 出锅 = múc ra khỏi chảo, tức món đã xong.
+你尝尝咸淡。 | Bạn nếm thử mặn nhạt. | Nhờ nếm. | 咸淡 | 是不是淡了点儿？ = Có hơi nhạt không? ; 差点儿味道，再加点儿糖。 = Thiếu chút vị, thêm ít đường. | Ghép hai từ trái nghĩa thành danh từ: 咸淡, 大小, 长短.
+家里没有醋了，用柠檬代替行吗？ | Nhà hết giấm rồi, dùng chanh thay được không? | Thiếu đồ. | 醋; 柠檬 | 没有葱，不放也行。 = Không có hành, không cho cũng được. ; 你下楼帮我买瓶酱油。 = Bạn xuống mua giúp chai xì dầu. | 用A代替B hoặc 用A代替: lấy A thay.
+哎呀，盐放多了，怎么办？ | Ôi, cho nhiều muối quá, làm sao đây? | Cầu cứu. | 盐放多了 đổi thành 糊了, 粘锅了 | 加点儿水，再放点儿糖。 = Thêm ít nước, cho thêm chút đường. ; 糊的那面别铲，把上面的盛出来。 = Mặt cháy đừng cạo, múc phần trên ra. | V多了 = làm quá tay. Cấu trúc này dùng rất nhiều trong bếp.
+看起来简单，做起来可不容易。 | Trông thì đơn giản, làm thì không dễ. | Than thở. | Câu cố định | 视频里三分钟，我做了一个小时。 = Trong video ba phút, tôi làm một tiếng. ; 我的手艺就这样，别嫌弃。 = Tay nghề tôi chỉ thế, đừng chê. | 别嫌弃 là câu khiêm tốn khi bày món ra mời.
+菜好了，洗手吃饭！ | Đồ ăn xong rồi, rửa tay ăn cơm! | Gọi mọi người. | Câu cố định | 快来端菜！ = Mau ra bưng đồ! ; 趁热吃，凉了就不好吃了。 = Ăn nóng đi, nguội là mất ngon. | Người Trung Quốc gọi ăn cơm bằng 吃饭了! hơn là mời từng người.
+我做饭，你洗碗，公平吧？ | Tôi nấu, bạn rửa bát, công bằng chứ? | Chia việc. | 做饭; 洗碗 | 谁做饭谁不洗碗。 = Ai nấu thì không rửa bát. ; 你帮我剥蒜吧。 = Bạn bóc tỏi giúp mình. | 剥 (bāo) = bóc: 剥蒜, 剥虾, 剥鸡蛋.
+@hoithoai 视频教做菜 | Dạy nấu qua video | A Linh gọi video cho Đại Vĩ, người nấu ăn giỏi nhất nhóm. | 阿玲, lần đầu nấu món Trung Quốc | 大伟, đầu bếp nghiệp dư
+A: 大伟，救命！我答应晚上请人吃饭，可是我只会煮鸡蛋。 | Đại Vĩ, cứu mình! Mình hứa tối nay mời cơm mà chỉ biết luộc trứng.
+B: 别慌，先做最简单的，西红柿炒鸡蛋。食材都有吧？ | Đừng cuống, làm món đơn giản nhất trước, trứng xào cà chua. Có đủ nguyên liệu chứ?
+A: 有，两个西红柿，三个鸡蛋。然后呢？ | Có, hai quả cà chua, ba quả trứng. Rồi sao nữa?
+B: 西红柿切成块，鸡蛋打散。锅热了再放油，先炒鸡蛋，炒好盛出来。 | Cà chua cắt miếng, trứng đánh tan. Chảo nóng rồi cho dầu, xào trứng trước, xong múc ra.
+A: 盛出来？不是一起炒吗？ | Múc ra? Không phải xào cùng nhau à?
+B: 不是，鸡蛋炒久了就老了。再炒西红柿，出汁了，再把鸡蛋倒回去。 | Không, trứng xào lâu là dai. Rồi xào cà chua, ra nước thì đổ trứng trở lại.
+A: 盐放多少？菜谱上写"适量"，我最恨这两个字！ | Cho bao nhiêu muối? Công thức ghi "vừa đủ", mình ghét nhất hai chữ này!
+B: 哈哈，半小勺就够，再放一勺糖，味道更好。 | Ha ha, nửa thìa nhỏ là đủ, thêm một thìa đường nữa vị ngon hơn.
+A: 糖？真的假的？ | Đường? Thật hay đùa?
+B: 信我。出锅以前尝尝咸淡，不够再加，千万别一次放太多。 | Tin mình. Trước khi bắc ra nếm mặn nhạt, thiếu thì thêm, tuyệt đối đừng cho nhiều một lúc.
+* 鸡蛋炒久了就老了 | Trứng, thịt "già" (老) là bị dai, khô, trái với 嫩.
+* 我最恨这两个字 | Đùa: ai mới học nấu cũng khổ vì chữ 适量.
+* 信我 | "Tin mình đi": ngắn, chắc nịch, dùng với bạn bè.
+@hoithoai 糖醋排骨变成黑排骨 | Sườn chua ngọt thành sườn đen | Hai tiếng sau, khách sắp đến, A Linh gọi lại. Bếp mù khói. | 阿玲, đang cuống | 大伟, vẫn trên video
+A: 大伟，出事儿了！排骨糊了，厨房里全是烟！ | Đại Vĩ, có chuyện rồi! Sườn cháy rồi, bếp toàn khói!
+B: 先关火！把窗户打开。人没事儿吧？ | Tắt bếp trước! Mở cửa sổ ra. Người không sao chứ?
+A: 人没事儿。我就去接了个电话，回来它就黑了。 | Người không sao. Mình chỉ đi nghe điện thoại, quay lại nó đã đen rồi.
+B: 炒糖的时候一秒都不能走开。你把镜头对着锅，让我看看……还有救，只糊了下面一层。 | Lúc thắng đường một giây cũng không được rời đi. Quay máy vào chảo cho mình xem... còn cứu được, chỉ cháy lớp dưới.
+A: 真的？怎么救？ | Thật à? Cứu thế nào?
+B: 别铲锅底，把上面的排骨夹出来，换个干净的锅，加热水、两勺醋、一勺酱油，小火炖二十分钟。 | Đừng cạo đáy, gắp sườn phía trên ra, thay nồi sạch, thêm nước nóng, hai thìa giấm, một thìa xì dầu, hầm lửa nhỏ hai mươi phút.
+A: 醋用完了……用柠檬代替行吗？ | Hết giấm rồi... dùng chanh thay được không?
+B: 行，少放点儿，最后再挤，不然会苦。客人几点到？ | Được, cho ít thôi, cuối cùng hãy vắt, không là đắng. Khách mấy giờ đến?
+A: 还有半个小时。我现在头发上都是油烟味儿。 | Còn nửa tiếng. Giờ tóc mình toàn mùi dầu khói.
+B: 你先炖上，然后去洗个脸。记住，端上去的时候说"这是我第一次做"，不好吃也没人敢说。 | Bạn cứ hầm lên rồi đi rửa mặt. Nhớ nhé, lúc bưng ra thì nói "đây là lần đầu tôi làm", dở cũng chẳng ai dám chê.
+A: 哈哈，你太有经验了！大伟，你真是我的救命恩人。 | Ha ha, bạn nhiều kinh nghiệm quá! Đại Vĩ, bạn đúng là ân nhân cứu mạng của mình.
+B: 别客气，给我留两块就行，糊的不要。 | Khỏi khách sáo, để phần mình hai miếng là được, miếng cháy thì thôi.
+* 还有救 | Vẫn cứu được. Dùng cho đồ hỏng, món cháy, cả tình thế khó.
+* 一秒都不能走开 | 一 + lượng từ + 都 + phủ định: một chút cũng không.
+* 不好吃也没人敢说 | Nói rào trước để người ăn thông cảm. Mẹo xã giao rất đời.
+@khaungu
+? Nói về tay nghề của mình
+- sach | 我的厨艺有待提高。 | Tay nghề của tôi còn cần nâng cao. | Văn viết, tự giới thiệu.
+- lichsu | 随便做了几个菜，大家将就吃。 | Tôi nấu qua loa vài món, mọi người ăn tạm. | Chủ nhà mời khách, dù đã nấu cả buổi.
+- thanmat | 能吃，死不了人。 | Ăn được, không chết đâu. | Đùa với bạn thân.
+? Nói món bị hỏng
+- thuong | 菜炒糊了，不好意思。 | Xào cháy mất rồi, xin lỗi nhé. | Thành thật.
+- khau | 翻车了，点外卖吧。 | Lật xe rồi, gọi đồ ngoài thôi. | 翻车 = thất bại bất ngờ, từ mạng.
+- thanmat | 这不叫糊，叫焦香！ | Cái này không gọi là cháy, gọi là thơm cạnh! | Chống chế vui.
+? Nhờ người khác phụ bếp
+- lichsu | 能帮我洗一下菜吗？ | Rửa rau giúp mình được không? | Khách thân, bạn mới.
+- thuong | 你来切菜，我来炒。 | Bạn thái, mình xào. | Chia việc bình đẳng.
+- khau | 别光站着，剥蒜！ | Đừng đứng không, bóc tỏi đi! | Người nhà, bạn thân.
+@nguphap
+= 把 + O + V + 成 / 到 / 出来… | Xử lý một vật cho ra kết quả | Sau động từ phải có phần nêu kết quả hoặc nơi đến: 切成块, 放到锅里, 盛出来, 洗干净.
++ 把土豆切成丝。 | Thái khoai tây thành sợi.
++ 把菜端到桌子上。 | Bưng thức ăn lên bàn.
+x 你把肉切。 | 你把肉切一下。 / 你把肉切成片。 | Động từ trong câu 把 không đứng trơ một mình.
+= V + 多 / 少 / 久 / 老 + 了 | Làm quá mức | Kết quả lệch so với mong muốn: 放多了 (cho quá tay), 炒老了 (xào dai), 煮久了 (nấu lâu quá).
++ 水放少了，饭有点儿硬。 | Cho ít nước quá, cơm hơi cứng.
++ 今天的菜炒老了。 | Rau hôm nay xào bị già.
+x 我放太多了盐。 | 我盐放多了。 / 我放了太多盐。 | 多 là kết quả nên đứng sau động từ; tân ngữ đưa lên đầu nghe tự nhiên nhất.
+= 等…(了)再… | Đợi… rồi mới… | Nêu mốc phải đạt được trước khi làm bước sau. Khác 先…再…, vì nhấn vào việc chờ.
++ 等水开了再放盐。 | Đợi nước sôi rồi cho muối.
++ 等他来了再点菜吧。 | Đợi anh ấy đến rồi hãy gọi món.
+x 等水开了才你放面。 | 等水开了再放面。 | Lời dặn, đề nghị dùng 再; 才 dùng khi kể việc xảy ra muộn.
+@baitap
+chon | 牛肉要小火___一个小时才烂。 | 炖 / 炒 / 切 / 腌 | Hầm lâu lửa nhỏ là 炖.
+dien | 做菜最难的是掌握火___。 | 候 | độ lửa | 火候 = mức lửa và thời gian.
+xep | 锅热了 / 再 / 放油 / ， / 就 / 不容易粘 | Chảo nóng rồi mới cho dầu thì khó dính. | 再 cho bước sau, 就 cho kết quả.
+sua | 你把西红柿切，然后炒。 | 你把西红柿切成块，然后炒。 / 你把西红柿切一下，然后炒。 / 你先把西红柿切成块，再炒。 | Câu 把 cần phần kết quả sau động từ.
+vt | Đợi nước sôi rồi hãy thả mì. | 等水开了再下面条。 / 等水开了再放面条。 / 水开了再下面条。 | 等…了再…; 下面条 = thả mì vào nồi.
+tv | 我就去接了个电话，回来菜就糊了。 | Tôi chỉ đi nghe điện thoại một lát, quay lại thì món ăn đã cháy. | 就 đầu = chỉ; 就 sau = đã, nhanh quá.
+tunhien | Bạn bưng đĩa thức ăn ra mời khách. | 第一次做，大家别嫌弃，快趁热吃！ / 我做的菜质量很高，请使用。 / 你们必须吃完。 | Khiêm tốn và mời ăn nóng là cách chủ nhà Trung Quốc hay nói.
+ht | A: 你尝尝，咸淡怎么样？ ## B: ___ | 正好，就是可以再加一点点糖。 / 咸淡很好看。 / 我不认识咸淡。 | 咸淡 = độ mặn; trả lời bằng nhận xét kèm góp ý.
+tl | Bạn cùng phòng muốn học món cơm rang trứng. Hướng dẫn bạn ấy ngắn gọn. | 先把鸡蛋打散，放一点儿盐。锅热了放油，把鸡蛋炒好盛出来。再把剩米饭倒进去，用大火炒，把米饭炒散。最后把鸡蛋倒回去，放点儿葱和酱油，炒匀就能出锅了。记得用昨天的剩饭，新米饭太湿。 | Có trình tự 先/再/最后 ; Dùng đúng câu 把 ; Có một mẹo nhỏ
+viet | Viết 6–8 câu kể một lần nấu ăn thất bại hoặc thành công. | 上个月我第一次下厨请朋友吃饭，照着菜谱做糖醋排骨。看起来很简单，做起来手忙脚乱。我一边切菜一边看手机，结果糖炒糊了，厨房里全是烟。我赶紧关火，打电话问大伟怎么办。他教我换个锅重新炖，最后味道居然还不错。朋友们吃得一块都不剩，我说这是我的独家菜"黑椒排骨"。从那以后，我炒糖的时候再也不接电话了。 | Kể có đầu có cuối ; Dùng ít nhất 4 từ bếp núc của bài ; Có chi tiết vui
+@thucchien 岳母来了 | Mẹ của bạn gái đến chơi. Bạn xung phong nấu bữa trưa. Bà đứng ở cửa bếp, khoanh tay nhìn. | Bạn, người yêu của con gái bà | 阿姨, nấu ăn rất giỏi và hay góp ý | Có bữa cơm ngon và được bà quý
+= n1 | 小伙子，你这个土豆丝，切得比筷子还粗啊。 | Cậu này, khoai tây thái sợi mà to hơn cả đũa thế.
+> + | 阿姨，我刀工不行，正想跟您请教呢，怎么才能切得又快又细？ | Cô ơi, tay dao cháu kém, đang muốn hỏi cô, làm sao thái vừa nhanh vừa nhỏ ạ? | Nhận điểm yếu và nhờ dạy, người giỏi nấu nào cũng thích. | n2
+> = | 哈哈，粗的好，有嚼劲。 | Ha ha, to cũng hay, nhai sướng ạ. | Vui, nhưng bà đang nói nghiêm túc một nửa. | n3
+> - | 阿姨您去客厅坐吧，这儿油烟大。 | Cô ra phòng khách ngồi đi ạ, ở đây khói lắm. | Ý tốt nhưng lúc này nghe như đuổi bà đi. | n3
+= n2 | 来，我教你。左手这样，指头弯着……对，慢点儿，别切着手。 | Nào, cô dạy cho. Tay trái thế này, ngón gập lại... đúng rồi, chậm thôi, đừng cắt vào tay.
+> + | 原来是这样！怪不得她老说，谁做的土豆丝都不如您的。 | Hóa ra là thế! Bảo sao cô ấy cứ nói khoai tây ai xào cũng không bằng cô. | Vừa học vừa mang lời khen của con gái đến cho bà. | n4
+> = | 明白了，谢谢阿姨。 | Cháu hiểu rồi, cảm ơn cô. | Lễ phép, thiếu chút câu chuyện. | n4
+= n3 | （看着锅）哎，你那个锅冒烟了！ | (Nhìn chảo) Ơ, chảo của cậu bốc khói kìa!
+> + | 糟了！阿姨，先关火再放油对不对？您快帮我看看！ | Chết rồi! Cô ơi, tắt bếp trước rồi mới cho dầu đúng không ạ? Cô xem giúp cháu với! | Lúc cuống mà biết cầu cứu, bà xắn tay vào ngay. | n2
+> - | 没事没事，我知道，菜谱上就是这么写的。 | Không sao ạ, cháu biết, công thức viết thế mà. | Chống chế trong khi khói vẫn bốc. | k3
+= n4 | 尝尝？嗯，火候还差点儿，不过有这个心，不错了。 | Nếm nhé? Ừm, lửa còn non, nhưng có lòng thế này là tốt rồi.
+> + | 有您在旁边指导，我才没翻车。阿姨您坐，碗我来洗。 | Có cô đứng bên chỉ cháu mới không hỏng. Cô ngồi đi ạ, bát để cháu rửa. | Nhường công cho bà và nhận thêm việc, điểm cộng lớn. | k1
+> = | 下次一定做得更好。 | Lần sau nhất định cháu làm tốt hơn. | Có chí, nhưng nếu thêm một việc làm ngay thì trọn vẹn hơn. | k2
+! k1 | tot | "Lần sau cô dạy món thịt kho" | Bà ăn hai bát và hẹn lần sau. Người lớn nhìn thái độ nhiều hơn nhìn độ nhỏ của sợi khoai.
+! k2 | vua | Bữa trưa êm đẹp | Bà gật đầu, chưa nói gì thêm. Hỏi thêm về cách bà nấu sẽ kéo hai người gần nhau hơn.
+! k3 | xau | Cơm hộp cho ba người | Khoai cháy, cả nhà gọi đồ ngoài. Nhận là mình chưa biết bao giờ cũng nhẹ hơn cứng đầu đến cùng.

@@ -1,0 +1,90 @@
+# LEVEL so | tên Việt | tên Trung | mô tả
+# mã | tên Việt | tên Trung
+LEVEL 1 | Giao tiếp cơ bản hằng ngày | 日常基础交际 | Mở lời, giới thiệu và hỏi thăm sao cho tự nhiên, không còn kiểu hỏi đáp trong sách.
+01 | Chào hỏi và làm quen | 打招呼和认识新朋友
+02 | Giới thiệu bản thân | 自我介绍
+03 | Hỏi tuổi, quê quán, quốc tịch | 年龄、家乡和国籍
+04 | Giới thiệu gia đình | 介绍自己的家庭
+05 | Nói về công việc và nghề nghiệp | 工作和职业
+06 | Nói về sở thích cá nhân | 兴趣爱好
+07 | Thói quen sinh hoạt hằng ngày | 日常生活习惯
+08 | Nói về thời gian và lịch trình | 时间和日程安排
+09 | Hỏi thăm sức khỏe | 关心身体健康
+10 | Chia tay và giữ liên lạc | 告别和保持联系
+LEVEL 2 | Sinh hoạt và nhu cầu thường ngày | 生活与日常需求 | Ăn uống, mua sắm, nhà cửa: nói được điều mình cần và xử lý chuyện phát sinh.
+11 | Đi ăn nhà hàng, gọi món | 去餐厅吃饭、点菜
+12 | Đi cà phê, uống trà | 喝咖啡、喝茶
+13 | Mua sắm quần áo | 买衣服
+14 | Mua sắm siêu thị | 逛超市
+15 | Hỏi giá và mặc cả | 问价和讨价还价
+16 | Nói về món ăn yêu thích | 喜欢的食物
+17 | Nấu ăn và nguyên liệu | 做饭和食材
+18 | Thời tiết và các mùa | 天气和季节
+19 | Nhà cửa và nơi ở | 房子和居住环境
+20 | Việc nhà và phân chia công việc | 做家务和分工
+LEVEL 3 | Đi lại, du lịch và dịch vụ | 出行、旅游与服务 | Tự xoay xở khi đi lại, đặt dịch vụ và gặp trục trặc giữa đường.
+21 | Hỏi đường và chỉ đường | 问路和指路
+22 | Đi taxi và xe công nghệ | 坐出租车、网约车
+23 | Đi xe buýt và tàu điện ngầm | 坐公交车和地铁
+24 | Mua vé tàu, vé máy bay | 买火车票和机票
+25 | Làm thủ tục sân bay | 办理机场手续
+26 | Đặt phòng và nhận phòng khách sạn | 预订酒店和办理入住
+27 | Du lịch và lên kế hoạch chuyến đi | 旅游和制定旅行计划
+28 | Hỏi thông tin địa điểm du lịch | 咨询旅游景点
+29 | Gửi hàng và nhận hàng | 寄快递和收快递
+30 | Sử dụng các dịch vụ ngân hàng | 使用银行服务
+LEVEL 4 | Quan hệ xã hội và giao tiếp tự nhiên | 社会关系与自然交际 | Rủ rê, tặng quà, khen, góp ý, từ chối: giữ được cả ý mình lẫn tình cảm.
+31 | Kết bạn và mở rộng quan hệ | 交朋友和拓展人际关系
+32 | Trò chuyện với bạn bè | 和朋友聊天
+33 | Hẹn gặp và lên kế hoạch đi chơi | 约见面和安排活动
+34 | Mời khách đến nhà | 邀请朋友来家里做客
+35 | Tặng quà và nhận quà | 送礼物和收礼物
+36 | Sinh nhật và các dịp kỷ niệm | 生日和纪念日
+37 | Tình yêu và các mối quan hệ | 爱情和人际关系
+38 | Tâm sự và chia sẻ cảm xúc | 倾诉和分享心情
+39 | Khen ngợi và góp ý | 赞美和提出建议
+40 | Từ chối lời mời một cách khéo léo | 如何委婉地拒绝邀请
+LEVEL 5 | Diễn đạt suy nghĩ và xử lý tình huống | 表达想法与处理情况 | Kể chuyện, nêu ý kiến, khiếu nại, xin lỗi có đầu có đuôi.
+41 | Kể lại một câu chuyện đã xảy ra | 讲述过去发生的事情
+42 | Kể về một trải nghiệm đáng nhớ | 分享难忘的经历
+43 | Nói về những kế hoạch tương lai | 谈未来的计划
+44 | Bày tỏ quan điểm cá nhân | 表达个人观点
+45 | Đồng ý và phản đối ý kiến | 同意和反对别人的看法
+46 | So sánh và lựa chọn | 比较和做选择
+47 | Giải thích nguyên nhân và kết quả | 解释原因和结果
+48 | Phàn nàn về dịch vụ | 投诉服务问题
+49 | Giải quyết hiểu lầm | 解决误会
+50 | Xin lỗi và tha thứ | 道歉和原谅
+LEVEL 6 | Giao tiếp chuyên sâu trong cuộc sống | 生活中的深度交流 | Nói sâu về tình bạn, hôn nhân, tiền bạc, áp lực và hạnh phúc.
+51 | Quan điểm về tình bạn | 如何看待友谊
+52 | Quan điểm về tình yêu và hôn nhân | 爱情和婚姻观
+53 | Áp lực trong cuộc sống | 生活中的压力
+54 | Cân bằng công việc và cuộc sống | 平衡工作和生活
+55 | Quản lý tiền bạc và chi tiêu | 理财和日常开销
+56 | Mục tiêu và động lực cá nhân | 个人目标和动力
+57 | Những thay đổi trong cuộc sống | 生活中的变化
+58 | Quan hệ giữa các thế hệ | 代际关系
+59 | Giáo dục con cái | 子女教育
+60 | Quan niệm về hạnh phúc | 对幸福的理解
+LEVEL 7 | Hội thoại tình huống phức tạp | 复杂情境对话 | Tranh cãi, thương lượng, an ủi, khó xử: chọn đúng lời vào đúng lúc.
+61 | Xử lý khi xảy ra tranh cãi | 处理争吵
+62 | Thương lượng và thuyết phục | 协商和说服
+63 | Đưa ra lời khuyên khi người khác gặp khó khăn | 给别人提供建议
+64 | An ủi người đang buồn | 安慰伤心的人
+65 | Đối mặt với lời chỉ trích | 面对批评
+66 | Bảo vệ quan điểm của bản thân | 维护自己的观点
+67 | Xử lý những tình huống khó xử | 应对尴尬的情况
+68 | Giao tiếp với người khó tính | 与难相处的人沟通
+69 | Đặt câu hỏi nhạy cảm một cách lịch sự | 如何礼貌地问敏感问题
+70 | Thảo luận và tìm giải pháp chung | 讨论并寻找共同解决方案
+LEVEL 8 | Hội thoại tự do và tư duy nâng cao | 自由对话与高阶思维 | Bàn về xã hội, công nghệ, văn hóa và tranh luận có lập luận.
+71 | Quan điểm về xã hội hiện đại | 对现代社会的看法
+72 | Công nghệ và cuộc sống | 科技与生活
+73 | Mạng xã hội và ảnh hưởng của Internet | 社交媒体和互联网的影响
+74 | Văn hóa Trung Quốc và Việt Nam | 中越文化
+75 | Sự khác biệt văn hóa trong giao tiếp | 跨文化交际差异
+76 | Áp lực cạnh tranh trong xã hội | 社会竞争压力
+77 | Quan điểm về thành công và thất bại | 对成功与失败的看法
+78 | Các vấn đề môi trường | 环境问题
+79 | Quan điểm về thế hệ trẻ | 对年轻一代的看法
+80 | Tranh luận về các vấn đề trong cuộc sống | 对生活问题进行辩论

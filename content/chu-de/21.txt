@@ -1,0 +1,121 @@
+@muctieu
+- Hỏi đường và hiểu câu chỉ đường
+- Chỉ đường cho người khác bằng mốc dễ thấy
+- Xác nhận lại để không đi nhầm
+@tinhhuong
+Điện thoại bạn còn 2% pin, bản đồ vừa tắt. Bạn đang ở một con ngõ cũ, cách chỗ hẹn đâu đó mười phút. Một ông cụ ngồi phơi nắng trước cửa là người duy nhất bạn thấy.
+@ketqua
+- Hỏi đường gọn, nghe hiểu hướng và mốc
+- Chỉ đường rõ trong 3–4 câu
+- Nói mình bị lạc và mô tả nơi đang đứng qua điện thoại
+@tuvung
+迷路 | động từ | lạc đường | 迷路了 = lạc rồi ; 容易迷路 = dễ lạc | 我第一次来，在胡同里迷路了。 | Lần đầu tôi đến, bị lạc trong ngõ. | 迷路 là động từ li hợp, không mang tân ngữ. | thuong
+路口 | danh từ | ngã tư, ngã đường | 第二个路口 = ngã tư thứ hai ; 十字路口 = ngã tư | 到第二个路口左转。 | Đến ngã tư thứ hai rẽ trái. | 丁字路口 = ngã ba chữ T. | thuong
+红绿灯 | danh từ | đèn giao thông | 过两个红绿灯 = qua hai đèn đỏ | 一直走，过了红绿灯就到了。 | Đi thẳng, qua đèn đỏ là đến. | Đơn vị đo đường của người Trung Quốc: "mấy đèn đỏ". | thuong
+拐 | động từ | rẽ, ngoặt | 往右拐 = rẽ phải ; 拐弯 = ngoặt cua | 前面往右拐，再走两百米。 | Phía trước rẽ phải, đi thêm hai trăm mét. | 拐 khẩu ngữ, 转 trung tính. | thuong
+一直 | phó từ | thẳng, suốt | 一直走 = đi thẳng ; 一直往前 = thẳng về phía trước | 一直往前走，别拐弯。 | Đi thẳng về phía trước, đừng rẽ. | 直走 = đi thẳng, gọn hơn. | thuong
+对面 | danh từ | đối diện | 马路对面 = bên kia đường ; 银行对面 = đối diện ngân hàng | 药店就在银行对面。 | Hiệu thuốc ở ngay đối diện ngân hàng. | 斜对面 = chếch đối diện. | thuong
+拐角 | danh từ | góc rẽ | 街拐角 = góc phố | 拐角有一家花店，很好认。 | Góc phố có tiệm hoa, dễ nhận ra. | Phim 转角遇到爱: gặp tình yêu ở góc phố. | thuong
+胡同 | danh từ | ngõ (Bắc Kinh) | 老胡同 = ngõ cổ ; 小胡同 = ngõ nhỏ | 北京的胡同很窄，汽车进不去。 | Ngõ Bắc Kinh rất hẹp, ô tô không vào được. | Thượng Hải gọi là 弄堂, nơi khác là 巷子. | thuong
+标志 | danh từ | biển hiệu, dấu mốc | 明显的标志 = mốc dễ thấy ; 看标志走 = đi theo biển | 你周围有什么明显的标志吗？ | Quanh bạn có mốc nào dễ thấy không? | 标志性建筑 = công trình biểu tượng. | thuong
+导航 | danh từ / động từ | dẫn đường, định vị | 开导航 = bật chỉ đường ; 跟着导航走 = đi theo chỉ đường | 导航说到了，可是我什么都没看见。 | Chỉ đường báo đã đến mà tôi chẳng thấy gì. | Hai ứng dụng phổ biến: 高德, 百度地图. | thuong
+绕路 | động từ | đi vòng | 绕了一大圈 = đi vòng một vòng lớn ; 绕远了 = vòng xa quá | 前面修路，得绕一下。 | Phía trước sửa đường, phải đi vòng. | Nói vòng vo là 绕圈子. | thuong
+走过头 | cụm động từ | đi quá | 走过头了 = đi quá rồi ; 坐过站 = ngồi quá bến | 你走过头了，往回走一百米。 | Bạn đi quá rồi, quay lại một trăm mét. | 往回走 = quay ngược lại. | thuong
+附近 | danh từ | gần đây | 附近有没有… = gần đây có… không ; 就在附近 = ngay gần đây | 请问附近有没有卫生间？ | Xin hỏi gần đây có nhà vệ sinh không? | Đứng trước 有: 附近有, không nói 有附近. | thuong
+方向感 | danh từ | khả năng định hướng | 方向感很差 = mù đường ; 没有方向感 = không biết phương hướng | 我方向感特别差，出了地铁就分不清东南西北。 | Tôi mù đường lắm, ra khỏi tàu điện là không phân biệt nổi đông tây nam bắc. | Người mù đường: 路痴 (nói vui). | thuong
+顺路 | tính từ / phó từ | tiện đường | 顺路带你过去 = tiện đường dẫn bạn đi ; 不顺路 = không tiện đường | 我正好顺路，带你过去吧。 | Tôi vừa hay tiện đường, để tôi dẫn bạn đi. | 顺便 = nhân tiện nói chung; 顺路 chỉ về đường đi. | thuong
+@maucau
+您好，请问地铁站怎么走？ | Chào bác, xin hỏi ga tàu điện đi thế nào? | Hỏi đường. | 地铁站 | 附近有药店吗？ = Gần đây có hiệu thuốc không? ; 去火车站是往这边走吗？ = Đến ga tàu là đi hướng này phải không? | 怎么走 hỏi đường đi bộ. 怎么去 hỏi phương tiện.
+一直走，到第二个路口往左拐。 | Đi thẳng, đến ngã tư thứ hai rẽ trái. | Chỉ đường. | 第二个; 左 | 过了桥右转。 = Qua cầu rẽ phải. ; 走到头就看见了。 = Đi hết đường là thấy. | Trật tự: đi thế nào, đến đâu, rẽ hướng nào.
+大概走多久？ | Đi bộ khoảng bao lâu? | Hỏi khoảng cách. | 走 đổi thành 坐车, 骑车 | 走路能到吗？ = Đi bộ đến được không? ; 离这儿还有多远？ = Cách đây còn bao xa? | "Không xa, năm phút" của người quen đường có thể là mười lăm phút của bạn.
+是不是那个红色的大楼？ | Có phải tòa nhà to màu đỏ kia không? | Xác nhận mốc. | 红色的大楼 | 您是说先左拐，再过马路，对吗？ = Ý bác là rẽ trái trước rồi qua đường, đúng không ạ? ; 过了银行还是没到银行？ = Qua ngân hàng hay trước ngân hàng ạ? | Nhắc lại lời chỉ đường là cách chắc chắn nhất để khỏi lạc.
+我也不太清楚，你问问那边的保安吧。 | Tôi cũng không rõ lắm, bạn hỏi bảo vệ bên kia xem. | Không biết đường. | 保安 | 不好意思，我也是外地来的。 = Xin lỗi, tôi cũng từ nơi khác đến. ; 我帮你查一下地图。 = Để tôi tra bản đồ giúp. | Nói không biết kèm một gợi ý thì lịch sự hơn 不知道.
+你别挂电话，告诉我你周围有什么。 | Đừng cúp máy, nói xem quanh bạn có gì. | Đón bạn bị lạc. | Câu cố định | 你站着别动，我去找你。 = Đứng yên đấy, mình ra tìm bạn. ; 发个定位给我。 = Gửi định vị cho mình. | 发定位 = gửi vị trí. Bây giờ hầu như ai cũng dùng.
+我好像走反了。 | Hình như tôi đi ngược hướng rồi. | Nhận ra đi sai. | 走反 đổi thành 走错, 走过头 | 导航让我往河里走。 = Chỉ đường bảo tôi đi xuống sông. ; 刚才那个路口应该右拐。 = Ngã tư vừa nãy đáng ra phải rẽ phải. | V反, V错, V过头 là các bổ ngữ kết quả của việc lạc đường.
+就在前面，拐过去就是。 | Ngay phía trước, rẽ qua là tới. | Chỉ nơi gần. | Câu cố định | 过了马路就到。 = Qua đường là đến. ; 你都走到门口了！ = Bạn đi đến tận cửa rồi! | 就 cho thấy rất gần, người nghe yên tâm.
+不远，走路十来分钟。 | Không xa, đi bộ mười mấy phút. | Ước lượng thời gian. | 十来分钟 | 有点儿远，打车吧。 = Hơi xa, gọi xe đi. ; 坐两站地铁就到。 = Đi hai ga tàu điện là đến. | 十来 = khoảng mười, có thể hơn một chút.
+太谢谢您了，要不是您，我还在这儿转圈呢。 | Cảm ơn bác nhiều, không có bác chắc cháu còn đi lòng vòng ở đây. | Cảm ơn người chỉ đường. | Câu cố định | 麻烦您了，我明白了。 = Phiền bác quá, cháu hiểu rồi. ; 您慢点儿。 = Bác đi thong thả ạ. | 转圈 = đi vòng tròn. Thêm chi tiết làm lời cảm ơn chân thật.
+@hoithoai 胡同里的大爷 | Ông cụ trong ngõ | A Linh lạc trong ngõ Bắc Kinh, điện thoại sắp hết pin. | 阿玲, đang lạc | 大爷, ông cụ ngồi trước cửa
+A: 大爷您好，请问去后海怎么走？ | Chào ông ạ, xin hỏi đi Hậu Hải thế nào?
+B: 后海啊？你走反了，姑娘。 | Hậu Hải à? Cháu đi ngược rồi.
+A: 啊？可是导航让我往这边走。 | Ơ? Nhưng chỉ đường bảo cháu đi hướng này.
+B: 导航哪有我清楚？我在这儿住了七十年了。你往回走，出了胡同往东。 | Chỉ đường sao rõ bằng ông? Ông ở đây bảy mươi năm rồi. Cháu quay lại, ra khỏi ngõ đi về phía đông.
+A: 大爷，往东是……左还是右？我方向感特别差。 | Ông ơi, phía đông là... trái hay phải ạ? Cháu mù đường lắm.
+B: 哈哈，南方来的吧？出去往右拐，一直走，过一个红绿灯，看见一座小石桥就到了。 | Ha ha, từ miền Nam đến phải không? Ra ngoài rẽ phải, đi thẳng, qua một đèn đỏ, thấy cây cầu đá nhỏ là đến.
+A: 出胡同右拐，直走，过红绿灯，看见石桥。对吗？ | Ra ngõ rẽ phải, đi thẳng, qua đèn đỏ, thấy cầu đá. Đúng không ạ?
+B: 对喽！也就十来分钟。拐角有家卖糖葫芦的，闻着香味儿走都丢不了。 | Đúng rồi! Cũng chỉ mười mấy phút. Góc phố có hàng bán kẹo hồ lô, cứ theo mùi thơm mà đi cũng không lạc được.
+A: 太谢谢您了，要不是您，我还在这儿转圈呢。 | Cảm ơn ông nhiều ạ, không có ông cháu còn đi lòng vòng ở đây.
+B: 没事儿，慢点儿走，别光看手机。 | Không có gì, đi từ từ, đừng chỉ nhìn điện thoại.
+* 左还是右 | Người phương Bắc chỉ đường bằng đông tây nam bắc. Hỏi lại trái hay phải là chuyện bình thường.
+* 对喽 | = 对了, giọng thân mật của người lớn tuổi, nhất là ở Bắc Kinh.
+* 丢不了 | 丢 = lạc mất. V不了 = không thể xảy ra. "Không lạc được đâu."
+@hoithoai 你到底在哪儿 | Rốt cuộc bạn đang ở đâu | A Minh lái xe đến đón, A Linh đứng ở một ngã tư không biết tên. Hai người nói qua điện thoại. | 阿明, đang lái xe | 阿玲, đang đợi
+A: 我到地铁站B口了，没看见你啊。 | Anh đến cửa B ga tàu rồi, không thấy em.
+B: 我也在地铁站啊！不过是……D口。 | Em cũng ở ga tàu mà! Nhưng là... cửa D.
+A: D口在马路对面。你周围有什么明显的标志？ | Cửa D ở bên kia đường. Quanh em có mốc gì dễ thấy?
+B: 有一家便利店，旁边是一棵大树。 | Có một cửa hàng tiện lợi, bên cạnh là một cái cây to.
+A: 姐姐，北京有一万家便利店，十万棵大树。 | Cô ơi, Bắc Kinh có một vạn cửa hàng tiện lợi, mười vạn cây to.
+B: 哈哈，等一下，我看看……斜对面有个大楼，上面写着"人民医院"。 | Ha ha, đợi chút, để em xem... chếch đối diện có tòa nhà lớn, trên ghi "Bệnh viện Nhân dân".
+A: 知道了！你站着别动，我这儿不能掉头，得到前面路口绕一下，五分钟。 | Biết rồi! Em đứng yên đấy, chỗ anh không quay đầu được, phải vòng ở ngã tư trước, năm phút.
+B: 要不我过马路去找你？ | Hay em qua đường tìm anh?
+A: 别别别！上次你说过来找我，结果走到了下一站。 | Đừng đừng đừng! Lần trước em bảo sang tìm anh, rốt cuộc đi đến tận ga sau.
+B: 那次是导航的错！ | Lần đó là lỗi của chỉ đường!
+A: 对，都是导航的错。发个定位给我，然后数到三百，我就到了。 | Đúng, toàn lỗi của chỉ đường. Gửi định vị cho anh, rồi đếm đến ba trăm là anh tới.
+B: 一、二……哎，那辆白色的车是不是你？你走过头了！ | Một, hai... Ơ, cái xe trắng kia có phải anh không? Anh đi quá rồi!
+* 姐姐，北京有一万家便利店 | 姐姐 gọi vui khi "bó tay" với đối phương. Mốc phải là thứ duy nhất.
+* 你站着别动 | Câu quan trọng nhất khi tìm người lạc: một người đứng yên.
+* 都是导航的错 | Đùa: nhường nhau bằng cách đổ lỗi cho máy.
+@khaungu
+? Mở lời hỏi đường
+- lichsu | 您好，打扰一下，请问…… | Chào anh chị, xin làm phiền một chút, cho hỏi... | Người lạ, người lớn tuổi.
+- thuong | 你好，问一下路。 | Chào bạn, cho mình hỏi đường. | Người cùng tuổi.
+- khau | 师傅，去火车站走哪边？ | Bác tài ơi, đi ga tàu đi hướng nào? | Tài xế, người bán hàng.
+? Nói mình không biết đường
+- lichsu | 抱歉，这边我也不熟。 | Xin lỗi, khu này tôi cũng không rành. | Người lạ hỏi.
+- thuong | 我也不知道，你查查地图？ | Tôi cũng không biết, bạn tra bản đồ xem? | Trung tính.
+- khau | 别问我，我是路痴。 | Đừng hỏi mình, mình mù đường. | Bạn bè.
+? Báo sắp đến nơi
+- thuong | 我还有五分钟就到。 | Còn năm phút nữa mình đến. | Hằng ngày.
+- congso | 路上有点儿堵，预计晚十分钟，抱歉。 | Đường hơi tắc, dự kiến muộn mười phút, xin lỗi. | Hẹn công việc.
+- thanmat | 快了快了，都看见你家楼了！ | Sắp rồi sắp rồi, thấy nhà bạn rồi! | Nói với bạn thân, đôi khi vẫn còn ở nhà.
+@nguphap
+= 往 + 方向 + V | Đi về hướng nào | 往左拐, 往前走, 往回走, 往东开. 往 dẫn hướng, đứng trước động từ.
++ 往前走五十米。 | Đi về phía trước năm mươi mét.
++ 你往窗外看。 | Bạn nhìn ra ngoài cửa sổ.
+x 你走往前。 | 你往前走。 | 往 + hướng luôn đứng trước động từ, ngược với trật tự "đi về phía trước".
+= 过了 + 地点 + 就 / 再… | Qua… là / rồi… | Lấy mốc đã đi qua để nói bước tiếp. 就 nhấn "là tới ngay", 再 nêu bước kế.
++ 过了桥就是我家。 | Qua cầu là nhà tôi.
++ 过了红绿灯再往右拐。 | Qua đèn đỏ rồi mới rẽ phải.
+x 过桥了后你右拐。 | 过了桥右拐。 | 了 đứng ngay sau 过; thêm 后 là thừa.
+= 要不是…（，）就 / 还… | Nếu không nhờ… thì đã… | Giả định ngược với thực tế, thường để cảm ơn hoặc thở phào.
++ 要不是你提醒，我就坐过站了。 | Không có bạn nhắc là mình đi quá bến rồi.
++ 要不是导航没电，我早就到了。 | Nếu không phải chỉ đường hết pin thì tôi đến từ lâu rồi.
+x 要不是你不帮我，我就迷路了。 | 要不是你帮我，我就迷路了。 | 要不是 đã phủ định, vế sau nó nêu việc có thật, không thêm 不.
+@baitap
+chon | 你走___了，往回走一百米。 | 过头 / 附近 / 对面 / 顺路 | 走过头 = đi quá.
+dien | 一直走，过两个红绿___就到了。 | 灯 | đèn | 红绿灯 = đèn giao thông.
+xep | 到 / 第二个 / 路口 / 往 / 左 / 拐 | Đến ngã tư thứ hai rẽ trái. | Đến đâu, rồi 往 + hướng + động từ.
+sua | 请问，有附近银行吗？ | 请问，附近有银行吗？ / 请问，附近有没有银行？ | 附近 là nơi chốn, đứng trước 有.
+vt | Đừng cúp máy, nói xem quanh bạn có gì. | 别挂电话，告诉我你周围有什么。 / 你别挂电话，告诉我你周围有什么。 / 别挂，告诉我你周围有什么。 | 挂电话 = cúp máy; 周围 = xung quanh.
+tv | 要不是您，我还在这儿转圈呢。 | Không có bác thì cháu còn đi lòng vòng ở đây. | 要不是 = nếu không nhờ.
+tunhien | Người lạ hỏi đường, bạn cũng không biết. | 抱歉，我也不熟，您问问那边的保安吧。 / 不知道。 / 这个路我没有认识。 | Xin lỗi và gợi ý người khác có thể giúp.
+ht | A: 出胡同右拐，直走就到。 ## B: ___ ## A: 对，没错。 | 出了胡同往右，然后一直走，对吗？ / 我不喜欢右边。 / 胡同是什么颜色？ | Nhắc lại để xác nhận.
+tl | Một khách du lịch Trung Quốc ở Hà Nội hỏi bạn đường ra hồ Hoàn Kiếm (还剑湖). Từ chỗ bạn đi bộ khoảng 10 phút. | 不远，走路十分钟。您一直往前走，过两个红绿灯，看见一家很大的书店往左拐，再走两百米就能看见湖了。过马路的时候慢慢走，别突然停，摩托车会绕开您的。 | Có hướng, mốc và thời gian ; Dùng 往, 过, 再 ; Thêm lời dặn hữu ích
+viet | Viết tin nhắn 5–7 câu chỉ đường cho bạn đến nhà bạn từ ga tàu gần nhất. | 你从地铁A口出来，别过马路，往右走。大概走三百米，看见一家花店，在那个拐角左拐。一直走，过一个红绿灯，对面有个老小区，门口有两棵大树。进门以后走到头，三号楼，五层，没有电梯，辛苦你爬一下。要是找不到，就站在花店门口别动，给我打电话，我下去接你。 | Theo đúng thứ tự đường đi ; Có ít nhất 3 mốc ; Có phương án khi lạc
+@thucchien 迷路的孩子 | Trong công viên, một bé trai sáu tuổi đứng khóc một mình. Bé nói không thấy mẹ đâu. | Bạn, người đi đường | 小男孩, sợ người lạ | Giúp bé gặp lại mẹ an toàn
+= n1 | 呜呜……我找不到妈妈了…… | Hu hu... con không thấy mẹ đâu...
+> + | （蹲下来）别怕，阿姨就在这儿陪你。妈妈刚才跟你在哪儿玩儿的？ | (Ngồi xuống) Đừng sợ, cô ở đây với con. Lúc nãy mẹ chơi với con ở đâu? | Hạ thấp ngang tầm bé, trấn an rồi hỏi câu dễ trả lời. | n2
+> = | 你叫什么名字？几岁了？ | Con tên gì? Mấy tuổi? | Cần hỏi, nhưng bé đang sợ, hỏi dồn sẽ khóc to hơn. | n3
+> - | 走，跟我走，我带你去找。 | Đi, đi theo cô, cô dẫn đi tìm. | Dẫn trẻ đi khỏi chỗ lạc vừa làm bé sợ vừa khiến mẹ khó tìm. | k3
+= n2 | 在……在有大马的地方。 | Ở... ở chỗ có con ngựa to.
+> + | 旋转木马对不对？就在那边，从这儿能看见。咱们先不动，妈妈一定会回来找你。你记得妈妈的电话吗？ | Đu quay ngựa gỗ đúng không? Ngay kia, đứng đây nhìn thấy mà. Mình khoan đi đâu, mẹ nhất định quay lại tìm. Con nhớ số điện thoại của mẹ không? | Xác định mốc, đứng yên, tìm cách liên lạc. | n4
+> = | 那我们去大马那儿看看。 | Vậy mình ra chỗ ngựa xem nhé. | Hợp lý vì gần, nhưng nên báo bảo vệ trước. | n4
+= n3 | 妈妈说……不能跟陌生人说话…… | Mẹ bảo... không được nói chuyện với người lạ...
+> + | 妈妈说得对！那你不用跟我说话，我们一起等穿制服的保安叔叔来，好不好？ | Mẹ nói đúng! Vậy con không cần nói với cô, mình cùng đợi chú bảo vệ mặc đồng phục đến nhé? | Tôn trọng lời mẹ dạy, bé thấy an toàn. | n4
+> - | 阿姨不是坏人！ | Cô không phải người xấu! | Người xấu cũng nói vậy. Bé sẽ lùi lại. | k3
+= n4 | （广播响起来）"有一位妈妈在找她的儿子，穿蓝色衣服……" | (Loa vang lên) "Có một người mẹ đang tìm con trai, mặc áo xanh..."
+> + | 听见了吗？妈妈在找你呢！我给广播站打电话，告诉妈妈我们在大树下面等她。 | Nghe thấy không? Mẹ đang tìm con đấy! Cô gọi phòng phát thanh, báo mẹ là mình đợi dưới gốc cây to. | Đứng yên tại một mốc rõ, để mẹ đến. | k1
+> = | 走，咱们去广播站。 | Đi, mình đến phòng phát thanh. | Được, chỉ là mẹ có thể đang chạy về phía này. | k2
+! k1 | tot | Hai mẹ con ôm nhau | Mẹ bé chạy đến, cảm ơn mãi. Đứng yên, nêu mốc, gọi người có trách nhiệm: ba bước đúng cho mọi lần lạc.
+! k2 | vua | Tìm thấy sau nửa tiếng | Hai bên đi lướt qua nhau hai lần rồi mới gặp. Lần sau hãy để một bên đứng yên.
+! k3 | xau | Bé chạy mất | Bé hoảng và chạy đi, may mà bảo vệ giữ được. Với trẻ lạc, sự bình tĩnh và đứng yên quan trọng hơn sự nhiệt tình.

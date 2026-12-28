@@ -1,0 +1,124 @@
+@muctieu
+- Mở tài khoản, rút, gửi, chuyển, đổi tiền
+- Hỏi phí, hạn mức, giấy tờ cần mang
+- Xử lý thẻ bị nuốt, chuyển nhầm, cuộc gọi lừa đảo
+@tinhhuong
+Bạn vừa đi làm ở Trung Quốc, công ty cần số tài khoản để trả lương. Ra ngân hàng, bạn được đưa một tập giấy phải điền, còn máy ATM bên cạnh vừa nuốt thẻ của ai đó.
+@ketqua
+- Mở được tài khoản và bật ngân hàng trên điện thoại
+- Hỏi rõ phí và thời gian tiền về
+- Nhận ra và từ chối cuộc gọi lừa đảo
+@tuvung
+开户 | động từ | mở tài khoản | 办理开户 = làm thủ tục mở tài khoản ; 开一个账户 = mở một tài khoản | 外国人开户需要护照和工作证明。 | Người nước ngoài mở tài khoản cần hộ chiếu và giấy xác nhận làm việc. | 办一张银行卡 = làm một thẻ, cách nói thường. | thuong
+账户 | danh từ | tài khoản | 银行账户 = tài khoản ngân hàng ; 账户余额 = số dư | 工资直接打到我的账户里。 | Lương chuyển thẳng vào tài khoản của tôi. | Tài khoản mạng xã hội là 账号. | thuong
+取钱 | động từ | rút tiền | 去银行取钱 = ra ngân hàng rút tiền ; 取两千 = rút hai nghìn | 楼下就有取款机，取钱很方便。 | Ngay dưới nhà có máy ATM, rút tiền rất tiện. | Trang trọng: 取款. Máy ATM: 取款机. | thuong
+存钱 | động từ | gửi tiền, để dành | 把钱存起来 = để dành tiền ; 存定期 = gửi có kỳ hạn | 我每个月存一千块钱。 | Mỗi tháng tôi để dành một nghìn tệ. | 活期 = không kỳ hạn, 定期 = có kỳ hạn. | thuong
+转账 | động từ | chuyển khoản | 手机转账 = chuyển khoản qua điện thoại ; 转给他五百 = chuyển cho anh ấy năm trăm | 钱我转给你了，你看看到了没有。 | Tiền mình chuyển cho bạn rồi, xem đến chưa. | Nói gọn: 转我, 转给你. | thuong
+汇款 | động từ / danh từ | gửi tiền đi xa, kiều hối | 往国外汇款 = gửi tiền ra nước ngoài ; 汇款单 = phiếu chuyển tiền | 往越南汇款要几天才能到？ | Gửi tiền về Việt Nam mấy ngày mới đến? | 转账 thường trong nước, 汇款 hay dùng cho quốc tế. | thuong
+汇率 | danh từ | tỷ giá | 今天的汇率 = tỷ giá hôm nay ; 汇率变化 = biến động tỷ giá | 今天的汇率不错，换一点儿吧。 | Tỷ giá hôm nay được, đổi ít đi. | 率 ở đây đọc lǜ. | thuong
+外币 | danh từ | ngoại tệ | 兑换外币 = đổi ngoại tệ | 不是每个网点都能换外币。 | Không phải điểm giao dịch nào cũng đổi được ngoại tệ. | 人民币 = nhân dân tệ, 越南盾 = đồng Việt Nam. | thuong
+利息 | danh từ | tiền lãi | 存款利息 = lãi tiền gửi ; 利息很低 = lãi rất thấp | 存一年，利息才一百多块。 | Gửi một năm lãi có hơn một trăm tệ. | 利率 = lãi suất. | thuong
+信用卡 | danh từ | thẻ tín dụng | 刷信用卡 = quẹt thẻ tín dụng ; 还信用卡 = trả nợ thẻ | 信用卡用着方便，还钱的时候难受。 | Thẻ tín dụng dùng thì tiện, lúc trả tiền thì đau. | Thẻ ghi nợ: 储蓄卡, 借记卡. | thuong
+密码 | danh từ | mật khẩu | 输入密码 = nhập mật khẩu ; 改密码 = đổi mật khẩu | 密码输错三次，卡就被锁了。 | Nhập sai mật khẩu ba lần là thẻ bị khóa. | 验证码 = mã xác nhận, không đưa cho ai. | thuong
+验证码 | danh từ | mã xác nhận (OTP) | 收到验证码 = nhận mã ; 别告诉别人验证码 = đừng cho ai biết mã | 谁问你要验证码，谁就是骗子。 | Ai đòi mã xác nhận của bạn, người đó là kẻ lừa đảo. | Ngân hàng không bao giờ gọi hỏi mã này. | thuong
+取号 | động từ | lấy số thứ tự | 先取号，再等着叫号 = lấy số rồi đợi gọi | 您先取号，坐那边等一会儿。 | Anh chị lấy số trước, ngồi bên kia đợi chút. | 叫号 = gọi số: 请A三十六号到二号窗口. | thuong
+挂失 | động từ | báo mất (thẻ, giấy tờ) | 卡丢了要挂失 = mất thẻ phải báo mất ; 电话挂失 = báo mất qua điện thoại | 卡丢了先打电话挂失，再去补办。 | Mất thẻ thì gọi báo mất trước, rồi đi làm lại. | 补办 = làm lại giấy tờ. | thuong
+诈骗 | động từ / danh từ | lừa đảo | 电信诈骗 = lừa đảo qua điện thoại ; 防止诈骗 = phòng lừa đảo | 这种电话都是诈骗，直接挂掉。 | Loại điện thoại này toàn lừa đảo, cứ cúp máy. | Kẻ lừa đảo: 骗子. Bị lừa: 被骗. | thuong
+@maucau
+您好，我想办一张银行卡。 | Chào chị, tôi muốn làm một thẻ ngân hàng. | Vào ngân hàng. | 银行卡 | 需要带什么材料？ = Cần mang giấy tờ gì? ; 今天能拿到卡吗？ = Hôm nay lấy được thẻ không? | 办 = làm (thủ tục, thẻ). 材料 = hồ sơ giấy tờ.
+这个表怎么填？能给我一个样本吗？ | Tờ này điền thế nào? Cho tôi một mẫu được không? | Điền biểu mẫu. | 表 | 这一栏写什么？ = Ô này viết gì? ; 名字用拼音还是汉字？ = Tên dùng pinyin hay chữ Hán? | 栏 = ô, cột trong biểu mẫu.
+我想换两千块人民币，今天汇率多少？ | Tôi muốn đổi hai nghìn tệ, tỷ giá hôm nay bao nhiêu? | Đổi tiền. | 两千 | 要收手续费吗？ = Có thu phí không? ; 要小一点儿的钱，方便用。 = Cho tôi tiền mệnh giá nhỏ, dễ dùng. | 小一点儿的钱 = tiền lẻ, 零钱.
+转到这个账户，几天能到？ | Chuyển vào tài khoản này mấy ngày đến? | Chuyển tiền. | Câu cố định | 我转错人了，能追回来吗？ = Tôi chuyển nhầm người, lấy lại được không? ; 到账了会有短信吗？ = Tiền về có tin nhắn không? | 到账 = tiền vào tài khoản.
+机器把我的卡吞了，怎么办？ | Máy nuốt thẻ của tôi rồi, làm sao? | ATM gặp sự cố. | 卡 | 钱没出来，可是短信说扣了。 = Tiền không ra mà tin nhắn báo đã trừ. ; 里面有工作人员吗？ = Bên trong có nhân viên không? | 吞 = nuốt. Đứng yên tại máy và gọi số ghi trên máy.
+密码忘了，可以重新设置吗？ | Tôi quên mật khẩu, đặt lại được không? | Quên mật khẩu. | 密码 | 要本人来吗？ = Có phải chính chủ đến không? ; 我把手机号换了，要改一下。 = Tôi đổi số điện thoại, cần cập nhật. | 本人 = chính người đó.
+晚上转你，我现在没带卡。 | Tối mình chuyển, giờ không mang thẻ. | Trả tiền bạn bè. | 晚上 | 多少钱？我直接转给你。 = Bao nhiêu? Mình chuyển luôn. ; 收到了，不用再转了。 = Nhận rồi, đừng chuyển nữa. | Giữa bạn bè, nói rõ lúc nào trả và trả đúng hẹn là giữ tình.
+我没申请过，请不要再打了。 | Tôi chưa từng đăng ký, đừng gọi nữa. | Cuộc gọi quảng cáo, lừa đảo. | Câu cố định | 您是哪个银行的？我自己打过去核实。 = Anh ở ngân hàng nào? Tôi tự gọi lại xác minh. ; 我不会告诉你验证码的。 = Tôi sẽ không cho anh mã xác nhận. | Tự gọi số chính thức là cách an toàn nhất.
+一个月最多能转多少？ | Một tháng tối đa chuyển bao nhiêu? | Hỏi hạn mức. | 转 đổi thành 取 | 怎么提高额度？ = Làm sao tăng hạn mức? ; 每天取两万够了。 = Mỗi ngày rút hai vạn là đủ. | 额度 = hạn mức.
+麻烦打一份流水。 | Phiền in cho tôi sao kê. | Xin giấy tờ ngân hàng. | 流水 | 要最近六个月的。 = Cần sáu tháng gần nhất. ; 办签证要用。 = Để làm visa. | 流水 = sao kê tài khoản, nghĩa gốc là nước chảy.
+@hoithoai 办第一张银行卡 | Làm thẻ ngân hàng đầu tiên | A Linh mang hộ chiếu đến ngân hàng gần công ty. | 阿玲, khách hàng | 柜员, giao dịch viên
+B: 您好，请问办什么业务？ | Chào chị, chị làm dịch vụ gì ạ?
+A: 您好，我想开户，公司发工资要用。 | Chào chị, tôi muốn mở tài khoản, công ty trả lương cần dùng.
+B: 护照、工作证明带了吗？ | Hộ chiếu, giấy xác nhận làm việc mang chưa ạ?
+A: 都带了。这个表我不太会填，"职业"这一栏写什么？ | Mang đủ rồi. Tờ này tôi không biết điền lắm, ô "nghề nghiệp" viết gì ạ?
+B: 写"公司职员"就行。手机号要写您自己的，以后验证码都发到这个号码。 | Viết "nhân viên công ty" là được. Số điện thoại phải là của chị, sau này mã xác nhận đều gửi vào số này.
+A: 好的。这张卡能往越南汇款吗？ | Vâng. Thẻ này gửi tiền về Việt Nam được không ạ?
+B: 可以，不过要带工资证明来柜台办，三到五天到账。 | Được, nhưng phải mang giấy chứng minh lương đến quầy làm, ba đến năm ngày tiền về.
+A: 明白了。手机银行也帮我开一下吧。 | Tôi hiểu rồi. Mở giúp tôi cả ngân hàng trên điện thoại nhé.
+B: 好，请设一个六位数的密码，别用生日，也别告诉别人。 | Vâng, xin đặt mật khẩu sáu số, đừng dùng ngày sinh, cũng đừng cho ai biết.
+A: 连您都不能告诉？ | Đến chị cũng không được cho biết ạ?
+B: 对，特别是我！银行的人永远不会问您密码。 | Đúng, nhất là tôi! Người của ngân hàng không bao giờ hỏi mật khẩu của chị.
+A: 哈哈，记住了，这句话我得告诉我妈。 | Ha ha, tôi nhớ rồi, câu này tôi phải bảo mẹ tôi.
+* 办什么业务 | Câu mở đầu của giao dịch viên: "chị làm nghiệp vụ gì". Trả lời bằng 我想….
+* 特别是我 | Đùa mà đúng: nhân viên ngân hàng thật sẽ không hỏi mật khẩu.
+* 永远不会 | 永远不 = không bao giờ (về sau). Việc đã qua thì nói 从来没.
+@hoithoai 这个电话不对劲 | Cuộc gọi này không ổn | Bà hàng xóm (đại nương) cầm điện thoại chạy sang, nói ngân hàng vừa gọi bảo tài khoản của bà "có vấn đề". | 大妈, bà hàng xóm đang hoảng | 阿玲, hàng xóm
+A: 小阮，快帮我看看！银行打电话说我的账户有危险，让我把钱转到一个"安全账户"。 | Tiểu Nguyễn, mau xem giúp cô! Ngân hàng gọi bảo tài khoản cô nguy hiểm, bảo cô chuyển tiền vào một "tài khoản an toàn".
+B: 阿姨，您先别转！这是诈骗，银行根本没有什么"安全账户"。 | Cô ơi, cô khoan chuyển! Đây là lừa đảo, ngân hàng làm gì có "tài khoản an toàn" nào.
+A: 可是他知道我的名字，还知道我的身份证号！ | Nhưng nó biết tên cô, còn biết cả số chứng minh của cô!
+B: 这些信息在网上都能买到。他是不是还问您要验证码了？ | Mấy thông tin đó trên mạng mua được hết. Nó có hỏi cô mã xác nhận không?
+A: 问了……我正要告诉他呢，手机没电了。 | Hỏi rồi... cô đang định nói thì điện thoại hết pin.
+B: 太险了！幸亏没电了！咱们现在就给银行打电话，打卡背面的号码。 | Suýt nữa! May mà hết pin! Mình gọi ngân hàng ngay, gọi số ở mặt sau thẻ.
+A: 要是他再打过来呢？ | Nếu nó gọi lại thì sao?
+B: 直接挂，不用跟他吵。有事儿您去柜台，或者来敲我的门。 | Cúp luôn, khỏi cãi với nó. Có việc cô ra quầy, hoặc sang gõ cửa nhà cháu.
+A: 他还说不能告诉家里人，我就觉得有点儿不对劲。 | Nó còn bảo không được nói với người nhà, cô đã thấy hơi không ổn.
+B: 您的感觉特别准！越是让您保密的，越有问题。 | Cảm giác của cô rất đúng! Càng bảo cô giữ kín thì càng có vấn đề.
+A: 唉，那是我存了八年的钱，想给孙子上大学用的。 | Ài, đó là tiền cô để dành tám năm, định cho cháu nội đi học đại học.
+B: 没事儿了，一分都没少。我帮您把密码也改了，咱们再去社区说一声，提醒大家。 | Ổn rồi, không mất đồng nào. Cháu đổi luôn mật khẩu giúp cô, rồi mình ra tổ dân phố báo một tiếng, nhắc mọi người.
+* 银行根本没有什么"安全账户" | 根本没有 = hoàn toàn không hề có. Nói chắc để cắt cơn hoảng.
+* 幸亏没电了 | 幸亏 = may mà. Nêu điều may mắn tránh được chuyện xấu.
+* 越是让您保密的，越有问题 | Dấu hiệu nhận ra lừa đảo: giục gấp và bắt giữ bí mật với gia đình.
+@khaungu
+? Nhờ bạn trả tiền
+- lichsu | 那天吃饭的钱，你方便的时候转我就行，不着急。 | Tiền ăn hôm đó, lúc nào tiện chuyển mình là được, không vội. | Bạn mới, đồng nghiệp.
+- thuong | 一共八十，你转我四十吧。 | Tổng tám mươi, chuyển mình bốn mươi nhé. | Chia tiền ngay.
+- thanmat | 欠我的奶茶钱，利息都够再买一杯了。 | Tiền trà sữa bạn nợ, lãi đủ mua thêm cốc nữa rồi đấy. | Bạn thân, nhắc mà vui.
+? Nói mình hết tiền
+- sach | 本人目前资金紧张。 | Hiện tôi đang eo hẹp tài chính. | Thư từ, xin gia hạn.
+- thuong | 这个月手头有点儿紧。 | Tháng này hơi kẹt tiền. | Lịch sự, không mất mặt.
+- khau | 月底了，吃土中。 | Cuối tháng rồi, đang "ăn đất". | Người trẻ tự trào khi hết tiền.
+? Từ chối cuộc gọi lạ
+- lichsu | 谢谢，我不需要，再见。 | Cảm ơn, tôi không cần, chào anh. | Quảng cáo thông thường.
+- thuong | 我没办过，您打错了。 | Tôi chưa làm bao giờ, anh gọi nhầm rồi. | Nghi ngờ.
+- khau | 骗子，拜拜！ | Lừa đảo, bye! | Chắc chắn là lừa đảo thì cúp luôn, khỏi nói.
+@nguphap
+= 幸亏… | May mà… | Nêu điều kiện may mắn đã giúp tránh chuyện xấu. Vế sau có thể thêm 不然, 要不.
++ 幸亏你提醒我，不然我就转了。 | May mà bạn nhắc, không thì mình chuyển mất rồi.
++ 幸亏卡里没多少钱。 | May mà trong thẻ không có nhiều tiền.
+x 幸亏我得了第一名。 | 太好了，我得了第一名。 | 幸亏 chỉ dùng khi thoát được chuyện không hay, không dùng cho niềm vui đơn thuần.
+= 根本 + 不 / 没 | Hoàn toàn không | Nhấn phủ định triệt để, mạnh hơn 完全不 trong khẩu ngữ.
++ 我根本不认识他。 | Tôi hoàn toàn không quen anh ta.
++ 他根本没听我说。 | Anh ấy chẳng nghe tôi nói gì cả.
+x 我根本很忙。 | 我真的很忙。 | 根本 hầu như chỉ đi với phủ định.
+= 从来没 / 永远不 | Chưa bao giờ / sẽ không bao giờ | 从来没 + V过: quá khứ đến nay. 永远不(会) + V: về sau. Tiếng Việt đều là "không bao giờ".
++ 我从来没借过钱。 | Tôi chưa bao giờ vay tiền.
++ 银行永远不会打电话问密码。 | Ngân hàng không bao giờ gọi hỏi mật khẩu.
+x 我永远没去过那个银行。 | 我从来没去过那个银行。 | Kể kinh nghiệm đến hiện tại phải dùng 从来没…过.
+@baitap
+chon | 卡丢了，先打电话___，再去补办。 | 挂失 / 开户 / 汇款 / 存钱 | 挂失 = báo mất.
+dien | 谁问你要验证___，谁就是骗子。 | 码 | mã | 验证码 = mã xác nhận (OTP).
+xep | 幸亏 / 你 / 提醒我 / ， / 不然 / 我就 / 转了 | May mà bạn nhắc, không thì mình chuyển mất rồi. | 幸亏…, 不然….
+sua | 我永远没借过钱。 | 我从来没借过钱。 / 我从来没有借过钱。 | Đến giờ chưa từng: 从来没…过.
+vt | Tiền mình chuyển cho bạn rồi, xem đến chưa. | 钱我转给你了，你看看到了没有。 / 钱转给你了，你看看到了没有。 / 钱我转给你了，看看到了没有。 | Đưa 钱 lên đầu làm chủ đề nghe tự nhiên.
+tv | 信用卡用着方便，还钱的时候难受。 | Thẻ tín dụng dùng thì tiện, lúc trả tiền thì đau. | V着 + tính từ; 还钱 đọc huán qián.
+tunhien | Người gọi tự xưng ngân hàng, đòi mã xác nhận. | 我自己给银行打电话核实，再见。 / 好的，验证码是…… / 你是坏人，你为什么这样做？ | Không cãi, không cung cấp, tự gọi số chính thức.
+ht | A: 您好，请问办什么业务？ ## B: ___ | 我想换点儿人民币，今天汇率是多少？ / 我的业务很好。 / 我来看看你。 | Nêu việc cần làm và câu hỏi kèm theo.
+tl | Bạn chuyển nhầm 2.000 tệ cho một người lạ. Nói với nhân viên ngân hàng. | 您好，我今天上午十点用手机转账，账号输错了一位，把两千块转给了一个不认识的人。这是转账记录和我的护照。请问能联系对方退回来吗？需要我填什么表，或者要不要报警？ | Nêu thời gian, số tiền, lỗi sai ; Có giấy tờ ; Hỏi rõ các bước
+viet | Viết 6–8 câu cảnh báo người lớn tuổi trong nhà về lừa đảo qua điện thoại. | 爸妈，最近骗子特别多，跟你们说几件事。第一，银行、警察都不会打电话让你们转账。第二，验证码谁都不能告诉，我也不行。第三，对方越着急，你们越要慢下来，先挂掉，再打给我。要是有人说"别告诉家里人"，那一定是骗子。幸亏上次隔壁阿姨手机没电了，不然八年的存款就没了。记不住没关系，我写了一张纸，就贴在电话旁边。 | Nêu 3 quy tắc rõ ; Có ví dụ thật ; Giọng ấm áp, không trách
+@thucchien 朋友借钱 | Một người bạn cũ lâu không liên lạc nhắn WeChat: "Đang gấp, cho mình vay 5.000, mai trả ngay". | Bạn, có tiền tiết kiệm vừa phải | 老同学, tài khoản của bạn học cũ | Vừa không bị lừa vừa không làm tổn thương bạn thật
+= n1 | 在吗？我有急事，能不能借我五千？明天就还你！ | Có đó không? Mình có việc gấp, cho mình vay năm nghìn được không? Mai trả ngay!
+> + | 出什么事儿了？你没事儿吧？我给你打个电话。 | Có chuyện gì thế? Bạn không sao chứ? Mình gọi cho bạn nhé. | Quan tâm trước, đồng thời xác minh bằng giọng nói. | n2
+> = | 怎么突然要这么多？ | Sao tự nhiên cần nhiều thế? | Hỏi được lý do nhưng chưa biết ai đang nhắn. | n3
+> - | 好，账号发我。 | Được, gửi số tài khoản đây. | Chưa xác minh gì đã chuyển, đúng điều kẻ lừa đảo mong. | k3
+= n2 | （电话接通了）喂？……是我。真不好意思，我爸住院，要先交押金。 | (Điện thoại kết nối) A lô?... Mình đây. Ngại quá, bố mình nhập viện, phải đóng tiền cọc trước.
+> + | 叔叔怎么样了？我手头能拿出三千，你先用着，不够我再帮你问问别人。 | Bác sao rồi? Mình có thể xoay được ba nghìn, bạn cứ dùng trước, thiếu mình hỏi thêm người khác giúp. | Hỏi thăm người trước, giúp trong khả năng của mình. | n4
+> = | 我最近也没什么钱…… | Dạo này mình cũng không có tiền... | Từ chối được, nhưng thiếu một lời hỏi thăm. | k2
+= n3 | 别问了，急！别打电话，我在开会，直接转这个账户。 | Đừng hỏi nữa, gấp! Đừng gọi, mình đang họp, chuyển thẳng vào tài khoản này.
+> + | 那我更得打一个，听见你的声音我才放心。 | Thế thì mình càng phải gọi, nghe giọng bạn mình mới yên tâm. | Càng giục, càng cấm gọi thì càng phải xác minh. | k4
+> - | 哦，那我转了啊。 | À, vậy mình chuyển nhé. | Ba dấu hiệu lừa đảo cùng lúc mà vẫn chuyển. | k3
+= n4 | 谢谢你……这么多年没联系，你还肯帮我。我给你写个借条吧。 | Cảm ơn bạn... bao nhiêu năm không liên lạc mà bạn vẫn chịu giúp. Để mình viết giấy vay nhé.
+> + | 好，写一个你心里也踏实。钱不急，先照顾叔叔，有事儿随时给我打电话。 | Ừ, viết ra bạn cũng yên lòng. Tiền không vội, lo cho bác trước, có gì cứ gọi mình bất cứ lúc nào. | Nhận giấy vay để rõ ràng mà vẫn giữ thể diện cho bạn. | k1
+> = | 不用写，都是朋友。 | Không cần viết, bạn bè cả. | Tình cảm, nhưng có giấy tờ thì sau này cả hai đỡ khó xử. | k2
+! k1 | tot | Nửa năm sau, bạn cũ mời cơm | Tiền trả đúng hẹn, tình bạn sống lại. Xác minh không phải là nghi ngờ, đó là cách bảo vệ cả hai.
+! k2 | vua | Giúp được phần nào | Bạn cũ hiểu cho bạn. Dù giúp hay không, một câu hỏi thăm và sự rõ ràng về tiền luôn nên có.
+! k3 | xau | Tài khoản kia không phải bạn cũ | Ba hôm sau bạn học nhắn vào nhóm: "Mình bị mất nick!". Nhớ ba dấu hiệu: giục gấp, không cho gọi, tài khoản lạ. Nếu lỡ chuyển, gọi ngân hàng và báo công an ngay.
+! k4 | tot | Kẻ kia biến mất | Bạn vừa gọi thì đầu bên kia chặn bạn luôn. Bạn báo cho bạn cũ biết nick bị chiếm, và cứu được cả những người khác trong nhóm lớp.

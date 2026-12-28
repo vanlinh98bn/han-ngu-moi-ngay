@@ -1,0 +1,121 @@
+@muctieu
+- Giải thích vì sao một việc xảy ra, theo chuỗi nguyên nhân
+- Phân biệt nguyên nhân chính với nguyên nhân phụ
+- Nói về hậu quả và cách tránh lặp lại
+@tinhhuong
+Lô hàng đến muộn ba ngày. Khách hỏi, sếp hỏi, kho cũng hỏi. Ai cũng cần một lời giải thích, nhưng mỗi người cần một kiểu khác nhau.
+@ketqua
+- Giải thích ngắn: kết quả trước, nguyên nhân sau
+- Dùng 由于, 因此, 之所以 đúng văn cảnh
+- Nêu cách phòng tránh thay vì chỉ kể lỗi
+@tuvung
+原因 | danh từ | nguyên nhân | 主要原因 = nguyên nhân chính ; 找原因 = tìm nguyên nhân | 先别怪谁，咱们找找原因。 | Khoan trách ai, mình tìm nguyên nhân đã. | 原因是… hoặc …的原因是…, không nói 原因因为. | thuong
+结果 | danh từ / liên từ | kết quả; rốt cuộc | 检查结果 = kết quả kiểm tra | 结果还没出来，别自己吓自己。 | Kết quả chưa có, đừng tự dọa mình. | Đứng đầu câu kể: "rốt cuộc thì". | thuong
+导致 | động từ | dẫn đến (điều xấu) | 导致失败 = dẫn đến thất bại | 一个小数点导致了五万块的损失。 | Một dấu thập phân dẫn đến tổn thất năm vạn. | Chỉ dùng với kết quả xấu. | thuong
+造成 | động từ | gây ra | 造成影响 = gây ảnh hưởng ; 造成麻烦 = gây phiền | 给您造成不便，非常抱歉。 | Gây bất tiện cho anh, vô cùng xin lỗi. | 造成 + danh từ; 导致 đi được với cả câu. | thuong
+影响 | động từ / danh từ | ảnh hưởng | 影响睡眠 = ảnh hưởng giấc ngủ ; 对我影响很大 = ảnh hưởng lớn đến tôi | 楼上装修，影响我休息。 | Tầng trên sửa nhà, ảnh hưởng mình nghỉ ngơi. | Là động từ thì đi thẳng với tân ngữ: 影响我. | thuong
+由于 | giới từ / liên từ | do, bởi | 由于天气原因 = do thời tiết | 由于大雾，高速公路关闭了。 | Do sương mù dày, đường cao tốc đóng. | Trang trọng; khẩu ngữ dùng 因为. | trong
+因此 | liên từ | vì thế | 因此决定改期 = vì thế quyết định dời ngày | 他从不抱怨，因此大家都信任他。 | Anh ấy không bao giờ ca thán, vì thế ai cũng tin. | Trang trọng hơn 所以; đi được với 由于. | trong
+关键 | danh từ / tính từ | mấu chốt | 问题的关键 = mấu chốt vấn đề ; 关键时刻 = thời khắc then chốt | 关键不是谁错了，是怎么解决。 | Mấu chốt không phải ai sai, mà là giải quyết sao. | 关键是… = quan trọng nhất là…. | thuong
+避免 | động từ | tránh | 避免发生 = tránh xảy ra | 为了避免再出错，我们改了流程。 | Để tránh sai lần nữa, chúng tôi sửa quy trình. | Tránh việc xấu; tránh người thì dùng 躲. | thuong
+难怪 | phó từ | thảo nào | 难怪你不高兴 = thảo nào bạn không vui | 他昨晚没睡，难怪脸色这么差。 | Đêm qua anh ấy không ngủ, thảo nào sắc mặt kém thế. | Đồng nghĩa: 怪不得. | thuong
+故障 | danh từ | trục trặc, hỏng hóc | 出现故障 = xảy ra trục trặc | 系统出了故障，正在抢修。 | Hệ thống trục trặc, đang sửa gấp. | Máy móc, hệ thống; người thì không. | thuong
+后果 | danh từ | hậu quả | 后果严重 = hậu quả nghiêm trọng | 做之前先想想后果。 | Trước khi làm hãy nghĩ đến hậu quả. | Luôn là điều xấu; 结果 thì trung tính. | thuong
+归根到底 | cụm cố định | suy cho cùng | 归根到底是人的问题 = suy cho cùng là vấn đề con người | 归根到底，还是沟通不够。 | Suy cho cùng vẫn là trao đổi chưa đủ. | Cũng nói 归根结底. | thuong
+疏忽 | danh từ / động từ | sơ suất | 一时疏忽 = nhất thời sơ suất | 这是我的疏忽，我来负责改正。 | Đây là sơ suất của tôi, tôi chịu trách nhiệm sửa. | Nhận lỗi đàng hoàng trong công việc. | trong
+连锁反应 | danh từ | phản ứng dây chuyền | 引起连锁反应 = gây phản ứng dây chuyền | 一个人迟到，引起了一串连锁反应。 | Một người đến muộn gây ra cả chuỗi phản ứng dây chuyền. | 连锁店 = cửa hàng chuỗi. | thuong
+@maucau
+这是怎么回事？ | Chuyện này là sao? | Hỏi nguyên nhân. | Câu cố định | 问题出在哪儿？ = Vấn đề nằm ở đâu? ; 到底是什么原因？ = Rốt cuộc nguyên nhân gì? | Giọng bình tĩnh, kẻo thành chất vấn.
+主要是因为天气不好，船开不了。 | Chủ yếu là do thời tiết xấu, tàu không chạy được. | Giải thích đơn giản. | 天气不好，船开不了 | 一方面是天气，一方面是我们准备得晚。 = Một phần do thời tiết, một phần do ta chuẩn bị muộn. ; 不是一个原因，是好几个加在一起。 = Không phải một mà nhiều nguyên nhân cộng lại. | 主要是 chừa chỗ cho nguyên nhân phụ.
+由于系统故障，今天无法付款。 | Do hệ thống trục trặc, hôm nay không thanh toán được. | Thông báo trang trọng. | 系统故障, 无法付款 | 由于人数不够，活动取消。 = Do không đủ người, hoạt động bị hủy. ; 由于天气原因，航班延误。 = Do thời tiết, chuyến bay trễ. | 无法 = không thể, văn viết.
+我之所以没告诉你，是因为怕你担心。 | Sở dĩ mình không nói là vì sợ bạn lo. | Giải thích lý do của mình. | 没告诉你, 怕你担心 | 我来晚是因为地铁坏了。 = Mình đến muộn là vì tàu điện hỏng. ; 我这么做是有原因的。 = Mình làm vậy là có lý do. | Kết quả đứng trước, nguyên nhân được nhấn sau.
+难怪他没来，原来是病了。 | Thảo nào anh ấy không đến, thì ra ốm. | Vừa hiểu ra. | 没来, 病了 | 怪不得这么便宜，是昨天的。 = Hèn gì rẻ thế, đồ hôm qua. ; 我说呢！ = Bảo sao! | 我说呢 dùng một mình, rất khẩu ngữ.
+这件事影响了整个计划。 | Việc này ảnh hưởng cả kế hoạch. | Nói hậu quả. | 整个计划 | 如果不改，后果会更严重。 = Nếu không sửa, hậu quả sẽ nặng hơn. ; 对我们影响不大。 = Ảnh hưởng tới ta không lớn. | 影响 + tân ngữ, không cần 到 trong khẩu ngữ.
+关键是以后怎么避免。 | Mấu chốt là sau này tránh thế nào. | Chuyển từ lỗi sang cách. | 以后怎么避免 | 下次提前一天检查。 = Lần sau kiểm tra trước một ngày. ; 咱们列一张清单吧。 = Mình lập danh sách đi. | Câu này làm cuộc họp dễ thở hẳn.
+是我的疏忽，跟他没关系。 | Là sơ suất của tôi, không liên quan đến anh ấy. | Nhận trách nhiệm. | 他 | 我应该早点儿发现的。 = Đáng lẽ tôi phải phát hiện sớm hơn. ; 不能全怪他。 = Không thể đổ hết cho anh ấy. | Nhận phần mình trước, đồng nghiệp sẽ nhớ lâu.
+如果不是那场雨，我们也不会认识。 | Nếu không có trận mưa đó, mình cũng chẳng quen nhau. | Nhìn lại nguyên nhân thành duyên. | 那场雨 | 坏事有时候会变成好事。 = Chuyện xấu đôi khi thành chuyện tốt. ; 一切都是因为一杯咖啡。 = Tất cả là do một cốc cà phê. | Kể chuyện tình bạn, tình yêu rất hợp.
+你别管原因了，先把水关上！ | Đừng lo nguyên nhân nữa, khóa nước lại đã! | Việc khẩn cấp. | 把水关上 | 先解决，再讨论。 = Giải quyết trước, bàn sau. ; 人没事儿就好。 = Người không sao là tốt rồi. | Thứ tự: an toàn, xử lý, rồi mới nguyên nhân.
+@hoithoai 蛋糕为什么没熟？ | Vì sao bánh không chín? | Đại Vĩ nhìn chiếc bánh xẹp lép, Tiểu Vũ đứng bên cạnh rất vô tội. | 大伟 | 小雨
+A: 这是怎么回事？我走的时候好好的，回来就成这样了。 | Chuyện này là sao? Lúc anh đi còn ngon lành, về đã thành thế này.
+B: 可能是……烤箱出了故障？ | Có lẽ là... lò nướng trục trặc?
+A: 烤箱上个月才买的。你是不是开过门？ | Lò mới mua tháng trước. Em có mở cửa lò không?
+B: 就开了一下，想看看熟了没有。 | Em mở có tí thôi, muốn xem chín chưa.
+A: 难怪！一开门，里面温度就下来了，蛋糕当然起不来。 | Thảo nào! Mở cửa là nhiệt bên trong tụt xuống, bánh đương nhiên không nở.
+B: 啊？一下也会造成这么大的影响？ | Hả? Mở một tí mà cũng gây ảnh hưởng lớn thế?
+A: 关键是前二十分钟，一下都不能开。 | Mấu chốt là hai mươi phút đầu, một tí cũng không được mở.
+B: 对不起……我之所以打开，是因为太香了。 | Xin lỗi... sở dĩ em mở là vì thơm quá.
+A: ……这个原因，我接受。 | ... Nguyên nhân này anh chấp nhận.
+B: 那为了避免再发生，下次你把我也关在厨房外面吧。 | Vậy để tránh tái diễn, lần sau anh nhốt em ngoài bếp luôn đi.
+* 我走的时候好好的 | 好好的 = vẫn ổn, nguyên lành. Tả tình trạng trước khi có chuyện.
+* 一下都不能开 | 一 + lượng + 都不… = không được dù chỉ một.
+* 我之所以打开，是因为太香了 | Dùng cấu trúc trang trọng cho lý do dễ thương: gây cười.
+@hoithoai 一杯咖啡的连锁反应 | Phản ứng dây chuyền từ cốc cà phê | A Minh phải giải thích cho sếp Trần vì sao lô hàng trễ ba ngày. | 陈经理 | 阿明
+A: 阿明，客户刚才来电话，货晚了三天。原因是什么？ | A Minh, khách vừa gọi, hàng trễ ba ngày. Nguyên nhân gì?
+B: 经理，直接原因是标签贴错了，仓库只好全部重贴。 | Sếp, nguyên nhân trực tiếp là dán sai nhãn, kho đành phải dán lại hết.
+A: 标签为什么会错？ | Sao nhãn lại sai?
+B: 由于电脑坏了，那天用的是旧文件。 | Do máy tính hỏng nên hôm đó dùng tệp cũ ạ.
+A: 电脑怎么坏的？ | Máy tính sao lại hỏng?
+B: ……咖啡洒上去了。 | ... Cà phê đổ lên ạ.
+A: 谁的咖啡？ | Cà phê của ai?
+B: 经理，是我的疏忽，跟别人没关系。一杯咖啡，引起了一串连锁反应。 | Sếp, là sơ suất của em, không liên quan người khác. Một cốc cà phê gây ra cả chuỗi phản ứng dây chuyền.
+A: 难怪你这几天都喝白开水。客户那边怎么办？ | Thảo nào mấy hôm nay cậu toàn uống nước lọc. Bên khách tính sao?
+B: 我已经道过歉了，运费我们承担。为了避免再发生，文件都存在网上，仓库发货前再核对一次。 | Em xin lỗi khách rồi, phí vận chuyển mình chịu. Để tránh tái diễn, tệp đều lưu trên mạng, kho đối chiếu lần nữa trước khi gửi.
+A: 嗯，归根到底，不是咖啡的问题，是我们没有备份。这一条，算我的责任。 | Ừ, suy cho cùng không phải do cà phê, mà do ta không có bản sao lưu. Điểm này tính là trách nhiệm của tôi.
+B: 谢谢经理。那……我可以喝咖啡了吗？ | Cảm ơn sếp. Thế... em được uống cà phê lại chưa ạ?
+* 直接原因是标签贴错了 | Tách "nguyên nhân trực tiếp" với gốc rễ: người nghe theo được từng tầng.
+* 我已经道过歉了 | Báo việc đã làm trước khi bị hỏi. 道歉 là từ ly hợp: 道过歉.
+* 归根到底，不是咖啡的问题 | Hỏi "vì sao" nhiều lần để tới gốc, thay vì dừng ở người làm đổ cốc.
+@khaungu
+? Hỏi nguyên nhân
+- congso | 请说明一下具体原因。 | Xin trình bày nguyên nhân cụ thể. | Email, họp.
+- thuong | 怎么会这样呢？ | Sao lại thế này nhỉ? | Bạn bè, gia đình.
+- khau | 什么情况？ | Gì thế này? | Ngạc nhiên, nhanh gọn.
+? Vừa hiểu ra
+- lichsu | 原来如此，我明白了。 | Ra là vậy, tôi hiểu rồi. | Lịch sự, dùng rộng.
+- thuong | 怪不得！ | Hèn gì! | Trò chuyện.
+- khau | 破案了！ | Phá án xong! | Người trẻ, tìm ra thủ phạm chuyện nhỏ.
+? Nói không rõ nguyên nhân
+- congso | 具体原因还在调查中。 | Nguyên nhân cụ thể vẫn đang điều tra. | Thông báo.
+- thuong | 我也说不清楚。 | Mình cũng không nói rõ được. | Trung thực.
+- khau | 鬼知道！ | Có trời mới biết! | Bạn thân; hơi thô, tránh nơi trang trọng.
+@nguphap
+= 由于…，(因此 / 所以)… | Do…, vì thế… | Văn viết, thông báo. 由于 đi được với cụm danh từ: 由于天气原因.
++ 由于下雨，比赛推迟了。 | Do mưa, trận đấu bị hoãn.
++ 由于大家的努力，因此提前完成了。 | Nhờ mọi người cố gắng nên hoàn thành sớm.
+x 我没去，由于我累。 | 我没去，因为我累。 | 由于 đứng ở vế đầu; giải thích thêm phía sau dùng 因为.
+= 之所以…，是因为… | Sở dĩ…, là vì… | Kết quả trước, nguyên nhân sau, nhấn vào nguyên nhân. 之所以 đứng sau chủ ngữ.
++ 我之所以学中文，是因为喜欢看电影。 | Sở dĩ mình học tiếng Trung là vì thích xem phim.
++ 他之所以成功，是因为从来没放弃。 | Sở dĩ anh ấy thành công là vì chưa từng bỏ cuộc.
+x 之所以我学中文，因为喜欢。 | 我之所以学中文，是因为喜欢。 | Chủ ngữ đứng trước 之所以, vế sau cần 是因为.
+= 难怪 / 怪不得… | Thảo nào, hèn gì | Vừa biết nguyên nhân nên hết lạ. Thường kèm 原来.
++ 原来你是重庆人，难怪这么能吃辣。 | Thì ra bạn người Trùng Khánh, thảo nào ăn cay giỏi thế.
++ 怪不得没人接电话，今天放假。 | Hèn gì không ai nghe máy, hôm nay nghỉ.
+x 难怪你为什么不高兴？ | 难怪你不高兴。 | 难怪 là lời kết luận, không dùng để hỏi.
+@baitap
+chon | 一个小错误___了严重的后果。 | 造成 / 避免 / 难怪 / 归根到底 | 造成 + hậu quả.
+dien | 为了___再出错，我们改了流程。 | 避免 | tránh | 避免 + việc xấu.
+xep | 我 / 之所以 / 没告诉你 / ， / 是因为 / 怕你担心 | Sở dĩ mình không nói là vì sợ bạn lo. | 之所以…, 是因为….
+sua | 之所以我学中文，因为喜欢。 | 我之所以学中文，是因为喜欢。 / 我学中文是因为喜欢。 | Chủ ngữ trước 之所以, vế sau 是因为.
+vt | Thảo nào anh ấy không đến, thì ra ốm. | 难怪他没来，原来是病了。 / 怪不得他没来，原来是病了。 / 难怪他没来，原来他病了。 / 怪不得他没来，原来他病了。 | 难怪…, 原来….
+tv | 关键不是谁错了，是怎么解决。 | Mấu chốt không phải ai sai, mà là giải quyết thế nào. | 不是A，是B.
+tunhien | Khách hàng hỏi vì sao giao hàng muộn. | 非常抱歉，由于仓库故障晚了两天，明天一定送到。 / 不是我的错，是仓库的错。 / 鬼知道！ | Xin lỗi, nguyên nhân ngắn, mốc mới.
+ht | A: 我昨晚三点才睡。 ## B: ___ | 难怪你今天一直打哈欠！ / 由于你三点睡。 / 三点很好。 | 难怪 nối nguyên nhân vừa biết với điều đang thấy.
+tl | Bạn nộp báo cáo sai số liệu. Giải thích với sếp 4–5 câu. | 经理，昨天的报告里有一个数字是错的，是我的疏忽。原因是我用了上个月的表，交之前没有核对。影响不大，客户还没看到，正确的我已经发给您了。为了避免再发生，以后我会请小周帮我看一遍再交。 | Nhận lỗi và nêu nguyên nhân ; Nói mức ảnh hưởng ; Nêu cách phòng tránh
+viet | Viết 6–8 câu về một chuyện nhỏ dẫn tới một kết quả lớn. | 三年前的一天，我忘了带伞。由于雨太大，我只好跑进一家小书店。店里只剩一个座位，旁边坐着小鹿。她之所以跟我说话，是因为我的水滴在了她的书上。我道了歉，请她喝了一杯热茶。结果我们聊了三个小时，后来还成了室友。难怪人们说，坏事有时候会变成好事。归根到底，我得谢谢那场雨。 | Có chuỗi nguyên nhân ; Dùng 3 cấu trúc của bài ; Có câu kết
+@thucchien 楼下漏水了 | Mười giờ tối, hàng xóm tầng dưới gõ cửa: trần nhà họ đang nhỏ nước. Bạn nhớ ra vừa giặt chăn. | Bạn, tầng trên | 楼下的赵先生, bực bội | Xử lý, giải thích và giữ hòa khí
+= n1 | 你们家是不是漏水？我家天花板都湿了！ | Nhà bạn có bị rò nước không? Trần nhà tôi ướt hết rồi!
+> + | 真对不起！您稍等，我先把水关上，马上下去看看。 | Thật xin lỗi anh! Anh đợi chút, tôi khóa nước đã, xuống xem ngay. | Xử lý trước, nguyên nhân sau: đúng thứ tự. | n2
+> = | 啊？怎么会呢？我没用很多水啊。 | Hả? Sao lại thế? Tôi có dùng nhiều nước đâu. | Phản ứng tự nhiên, nhưng nước vẫn đang nhỏ. | n3
+> - | 不可能是我们家，您问问别人吧。 | Không thể là nhà tôi, anh hỏi nhà khác đi. | Chối khi chưa kiểm tra, dễ thành cãi nhau. | k3
+= n2 | （十分钟以后）现在不滴了。到底是什么原因？ | (Mười phút sau) Giờ hết nhỏ rồi. Rốt cuộc là do gì?
+> + | 是洗衣机的水管松了，是我的疏忽。明天我请师傅来修，您家的天花板我也负责。 | Là ống nước máy giặt bị lỏng, do tôi sơ suất. Mai tôi mời thợ đến sửa, trần nhà anh tôi cũng chịu trách nhiệm. | Nguyên nhân rõ, nhận trách nhiệm, có ngày cụ thể. | n4
+> = | 可能是房子太老了吧。 | Chắc tại nhà cũ quá. | Có thể đúng một phần, nhưng nghe như đổ cho cái nhà. | k2
+= n3 | 你自己下来看看！都滴到我床上了！ | Bạn tự xuống mà xem! Nhỏ cả lên giường tôi rồi!
+> + | 天啊，对不起！我马上关水，拿毛巾下去帮您。 | Trời, xin lỗi anh! Tôi khóa nước ngay rồi mang khăn xuống giúp anh. | Kịp chuyển sang hành động. | n2
+> - | 您先别喊，说清楚再说。 | Anh đừng quát đã, nói cho rõ đi. | Lý lẽ không át được tiếng nước nhỏ xuống giường. | k3
+= n4 | 唉，算了，谁家没出过问题。我刚才态度也急了点儿。 | Ài, thôi, nhà ai chẳng có lúc trục trặc. Ban nãy tôi cũng hơi nóng.
+> + | 换了谁都会急的。为了避免再漏，我把洗衣机也换个位置。这是我的电话，有事儿您随时打。 | Ai gặp cũng nóng thôi ạ. Để khỏi rò nữa tôi sẽ đổi chỗ máy giặt. Đây là số tôi, có gì anh cứ gọi. | Thông cảm, phòng tránh, để lại liên lạc: hàng xóm yên tâm. | k1
+> = | 没事儿就好，那您早点儿休息。 | Không sao là tốt rồi, vậy anh nghỉ sớm ạ. | Êm đẹp, chỉ thiếu lời hứa phòng tránh. | k2
+! k1 | tot | Tết, anh Triệu mang lên một túi cam | Khóa nước, xin lỗi, tìm nguyên nhân, phòng tránh: đủ bốn bước thì sự cố thành tình làng nghĩa xóm.
+! k2 | vua | Trần nhà khô, quan hệ bình thường | Bạn xử lý ổn. Nói rõ nguyên nhân và cách tránh lặp lại, người dưới lầu mới ngủ ngon.
+! k3 | xau | Ban quản lý phải lên hòa giải | Lúc nước đang chảy, câu "không phải tại tôi" đắt nhất. Xử lý trước, nguyên nhân tính sau.
