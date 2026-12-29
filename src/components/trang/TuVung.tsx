@@ -35,7 +35,7 @@ export function TrangTuVung() {
   const doi = <T,>(f: (x: T) => void) => (x: T) => (f(x), setSoHien(MOT_LAN), setXoa(false));
   return (
     <>
-      <DauTrang ten="Từ vựng" trung="词汇" moTa={`${tu.length} từ và cụm từ của 80 chủ đề, mỗi mục có cụm đi kèm và câu ví dụ. Tìm được bằng chữ Hán, pinyin không dấu hoặc nghĩa tiếng Việt.`}>
+      <DauTrang ten="Từ vựng" trung="词汇" hinh="🔤" mau="cam" moTa={`${tu.length} từ. Tìm bằng chữ Hán, pinyin hoặc nghĩa tiếng Việt.`}>
         <CongTacHien />
       </DauTrang>
       <div className="mb-5 flex flex-col gap-3">
@@ -48,8 +48,8 @@ export function TrangTuVung() {
             ))}
           </select>
         </div>
-        <ChonMot nhan="Lọc theo dấu" gia={loc} dat={doi(setLoc)} muc={[{ gia: "het" as Loc, ten: "Tất cả" }, { gia: "hoc", ten: "Đã học" }, { gia: "thich", ten: "Yêu thích" }, { gia: "canOn", ten: "Cần ôn" }, { gia: "thuoc", ten: "Đã thuộc" }, ...ds.map((x) => ({ gia: `ds:${x.id}` as Loc, ten: `${x.ten} (${x.tu.length})` }))]} />
-        <ChonMot nhan="Sắc thái" gia={sac} dat={doi(setSac)} muc={[{ gia: "het" as const, ten: "Mọi sắc thái" }, ...(["than", "thuong", "trong"] as const).map((g) => ({ gia: g, ten: TEN_SAC_THAI[g] }))]} />
+        <ChonMot keo nhan="Lọc theo dấu" gia={loc} dat={doi(setLoc)} muc={[{ gia: "het" as Loc, ten: "Tất cả" }, { gia: "hoc", ten: "Đã học" }, { gia: "thich", ten: "Yêu thích" }, { gia: "canOn", ten: "Cần ôn" }, { gia: "thuoc", ten: "Đã thuộc" }, ...ds.map((x) => ({ gia: `ds:${x.id}` as Loc, ten: `${x.ten} (${x.tu.length})` }))]} />
+        <ChonMot keo nhan="Sắc thái" gia={sac} dat={doi(setSac)} muc={[{ gia: "het" as const, ten: "Mọi sắc thái" }, ...(["than", "thuong", "trong"] as const).map((g) => ({ gia: g, ten: TEN_SAC_THAI[g] }))]} />
         <details className="text-[0.95rem]">
           <summary className="min-h-8 text-lam">Tạo danh sách từ của riêng bạn</summary>
           <form className="mt-2 flex max-w-md gap-2" onSubmit={(e) => { e.preventDefault(); if (tenMoi.trim()) { setLoc(`ds:${taoDanhSach(tenMoi.trim())}`); setTenMoi(""); } }}>

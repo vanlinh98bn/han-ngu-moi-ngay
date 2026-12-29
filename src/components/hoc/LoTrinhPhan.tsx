@@ -1,9 +1,10 @@
 "use client";
-import { Check, Headphones, Play } from "lucide-react";
+import { Check, Headphones, Play, RotateCcw } from "lucide-react";
 import { useState } from "react";
 import { soanChang, soChang, theCuaChang, type Buoc } from "@/lib/bai-hoc";
 import { ghiLanLam, useDaMo, useTienDo, xongChang } from "@/lib/kho";
 import type { ChuDe } from "@/lib/kieu";
+import { mauPhan } from "@/lib/mau";
 import { NutLink, Nut } from "../ui";
 import { BaiHoc } from "./BaiHoc";
 
@@ -25,17 +26,18 @@ export function DuongHoc({ cd, phan, sangPhan }: { cd: ChuDe; phan: number; sang
   const ke = Array.from({ length: tong }, (_, i) => i + 1).find((k) => !xong[`${phan}-${k}`]) ?? 1;
   const mo = (k: number) => setChay({ k, lan: (chay?.lan ?? 0) + 1, buoc: soanChang(cd, phan, k) });
   return (
-    <section aria-label="Các chặng học" className="mx-auto max-w-xl py-4">
-      <ol className="flex flex-col items-center gap-7">
+    <section aria-label="Các chặng học" className={`${mauPhan(phan)} mx-auto max-w-xl pt-8 pb-4`}>
+      <ol className="flex flex-col items-center gap-8">
         {Array.from({ length: tong }, (_, i) => i + 1).map((k) => {
           const ok = xong[`${phan}-${k}`] || caPhan;
           const nay = k === ke && !ok;
           return (
             <li key={k} className={`flex w-72 flex-col items-center gap-2 text-center ${k % 2 ? "sm:-translate-x-14" : "sm:translate-x-14"}`}>
-              <button type="button" disabled={!daMo} onClick={() => mo(k)} aria-label={`${ok ? "Học lại" : "Bắt đầu"} chặng ${k}`} className={`grid size-24 place-items-center rounded-full border-b-8 text-white transition hover:brightness-110 active:translate-y-1 active:border-b-4 ${ok ? "border-[#1f5a3c] bg-xanh" : nay ? "border-lam-dam bg-lam ring-8 ring-lam-nhat" : "border-[#7f9fc6] bg-[#9bb9de]"}`}>
-                {ok ? <Check size={40} aria-hidden strokeWidth={3} /> : phan === 3 ? <Headphones size={38} aria-hidden /> : <Play size={38} aria-hidden fill="currentColor" />}
+              {nay && <span aria-hidden className="nhun mb-2 rounded-2xl bg-nang px-4 py-1.5 font-bold">Bắt đầu ở đây 👇</span>}
+              <button type="button" disabled={!daMo} onClick={() => mo(k)} aria-label={`${ok ? "Học lại" : "Bắt đầu"} chặng ${k}`} className={`grid size-28 place-items-center rounded-full border-b-10 transition hover:brightness-105 active:translate-y-1 active:border-b-4 ${ok ? "border-xanh-dam bg-xanh text-white" : nay ? "border-(--d) bg-(--m) text-white ring-8 ring-nang" : "border-(--m)/40 bg-(--n) text-(--m)"}`}>
+                {ok ? <Check size={46} aria-hidden strokeWidth={3} /> : phan === 3 ? <Headphones size={46} aria-hidden /> : <Play size={46} aria-hidden fill="currentColor" />}
               </button>
-              <p className="font-bold">Chặng {k}</p>
+              <p className="mt-1 flex items-center gap-1.5 text-lg font-bold">Chặng {k}{ok && <span className="inline-flex items-center gap-1 rounded-full bg-xanh-nhat px-2 text-[0.8rem] text-xanh-dam"><RotateCcw size={13} aria-hidden /> học lại được</span>}</p>
               <p className="-mt-1.5 text-[0.95rem] text-nhat">{MO_TA[phan - 1](k)}</p>
             </li>
           );

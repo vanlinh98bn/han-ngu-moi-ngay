@@ -3,7 +3,7 @@ import { Gauge, Volume2 } from "lucide-react";
 import { doc, dungDoc, useAm } from "@/lib/am";
 import { suaHoSo, useTienDo } from "@/lib/kho";
 
-const CO = { nho: "size-9", vua: "size-11", lon: "size-20 bg-lam text-white shadow-lg shadow-lam/25 hover:bg-lam-dam" } as const;
+const CO = { nho: "size-9", vua: "size-11", lon: "size-24 border-b-8 border-lam-dam bg-lam text-white hover:brightness-110" } as const;
 /** Nút loa: bấm để nghe, bấm lần nữa để dừng. */
 export function Loa({ zh, khoa = zh, co = "nho", className = "" }: { zh: string; khoa?: string; co?: keyof typeof CO; className?: string }) {
   const am = useAm();
@@ -14,7 +14,7 @@ export function Loa({ zh, khoa = zh, co = "nho", className = "" }: { zh: string;
       onClick={(e) => { e.stopPropagation(); if (dang) dungDoc(); else void doc(zh, khoa); }}
       className={`inline-grid shrink-0 place-items-center rounded-full transition ${CO[co]} ${co === "lon" ? "" : dang ? "bg-lam text-white" : "bg-lam-nhat text-lam hover:bg-[#d3e4fb]"} ${dang ? "loa-dang" : ""} ${className}`}
     >
-      <Volume2 size={co === "lon" ? 38 : co === "vua" ? 22 : 18} aria-hidden />
+      <Volume2 size={co === "lon" ? 46 : co === "vua" ? 22 : 18} aria-hidden />
     </button>
   );
 }

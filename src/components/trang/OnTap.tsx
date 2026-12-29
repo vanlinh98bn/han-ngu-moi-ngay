@@ -6,6 +6,7 @@ import { CHU_DE, maTuId, taiChuDe, taiMauCau, taiTuVung, timChuDe } from "@/lib/
 import { tron } from "@/lib/cham";
 import { ghiLanLam, onThe, useTienDo } from "@/lib/kho";
 import type { BaiTap, ChuDe } from "@/lib/kieu";
+import { lopMau, mauCap, type Mau } from "@/lib/mau";
 import { homNay } from "@/lib/ngay";
 import type { MucNho } from "@/lib/on-tap";
 import { canHocLai, cauSaiConLai, denHan } from "@/lib/tien-do";
@@ -25,18 +26,18 @@ export function TrangOnTap() {
   const tu = han.filter((x) => x[0] === "v").length;
   if (che === "the") return <OnThe dong={() => setChe("")} />;
   if (che === "sai") return <LamLaiSai dong={() => setChe("")} />;
-  const the = (ten: string, so: number, moTa: string, nut: React.ReactNode) => (
-    <section className="the flex flex-col gap-2 p-5">
-      <h2 className="font-semibold">{ten}</h2><p className="text-3xl font-bold tabular-nums">{so}</p><p className="mb-2 text-[0.95rem] text-nhat">{moTa}</p><div className="mt-auto">{nut}</div>
+  const the = (hinh: string, mau: Mau, ten: string, so: number, moTa: string, nut: React.ReactNode) => (
+    <section className={`the ${lopMau(mau)} flex flex-col gap-2 overflow-hidden p-5`}>
+      <div className="-mx-5 -mt-5 mb-1 flex items-center gap-3 bg-(--m) px-5 py-4 text-white"><span aria-hidden className="text-4xl">{hinh}</span><h2 className="flex-1 text-lg leading-snug font-bold">{ten}</h2><p className="text-4xl font-bold tabular-nums">{so}</p></div><p className="mb-2 text-[0.95rem] text-nhat">{moTa}</p><div className="mt-auto">{nut}</div>
     </section>
   );
   return (
     <>
-      <DauTrang ten="Ôn tập" trung="复习" moTa="Thẻ nào nhớ chắc sẽ hẹn lại xa dần: 2, 4, 7, 15, 30 ngày. Thẻ nào quên sẽ gặp lại ngay trong buổi." />
+      <DauTrang ten="Ôn tập" trung="复习" hinh="🔁" mau="la" moTa="Thẻ nhớ chắc thì lâu mới gặp lại, thẻ quên gặp lại ngay." />
       <div className="grid gap-4 md:grid-cols-3">
-        {the("Từ và mẫu câu đến hạn", han.length, `${tu} từ và cụm từ, ${han.length - tu} mẫu câu.`, <Nut disabled={!han.length} onClick={() => setChe("the")}>{han.length > TOI_DA ? `Ôn ${TOI_DA} thẻ đầu` : "Ôn thẻ"}</Nut>)}
-        {the("Câu từng làm sai", sai.length, "Làm đúng lại thì câu rời khỏi danh sách.", <Nut disabled={!sai.length} onClick={() => setChe("sai")}>Làm lại câu sai</Nut>)}
-        {the("Chủ đề nên học lại", lai.length, "Điểm bài tập cao nhất còn dưới 60.", lai.length ? <ul className="flex flex-col gap-1">{lai.slice(0, 5).map((m) => <li key={m}><Link className="text-lam underline underline-offset-4" href={`/chu-de/${m}/5`}>{m}. {timChuDe(m)?.tenViet}</Link></li>)}</ul> : <span className="text-nhat">Chưa có chủ đề nào.</span>)}
+        {the("🃏", "la", "Từ và mẫu câu đến hạn", han.length, `${tu} từ và cụm từ, ${han.length - tu} mẫu câu.`, <Nut disabled={!han.length} onClick={() => setChe("the")}>{han.length > TOI_DA ? `Ôn ${TOI_DA} thẻ đầu` : "Ôn thẻ"}</Nut>)}
+        {the("✏️", "cam", "Câu từng làm sai", sai.length, "Làm đúng lại thì câu rời khỏi danh sách.", <Nut disabled={!sai.length} onClick={() => setChe("sai")}>Làm lại câu sai</Nut>)}
+        {the("📌", "tim", "Chủ đề nên học lại", lai.length, "Điểm bài tập cao nhất còn dưới 60.", lai.length ? <ul className="flex flex-col gap-1">{lai.slice(0, 5).map((m) => <li key={m}><Link className="text-lam underline underline-offset-4" href={`/chu-de/${m}/5`}>{m}. {timChuDe(m)?.tenViet}</Link></li>)}</ul> : <span className="text-nhat">Chưa có chủ đề nào.</span>)}
       </div>
       {!Object.keys(d.the).length && <p className="mt-5 rounded-xl bg-kem p-4">Lịch ôn đang trống. Học xong phần Từ vựng hoặc Mẫu câu của một chủ đề, thẻ sẽ tự vào đây từ hôm sau. <Link href="/chu-de" className="text-lam underline">Chọn chủ đề</Link></p>}
       <h2 className="mt-10 mb-1 text-lg font-bold">Ôn tổng hợp sau mỗi 5 chủ đề</h2>
@@ -44,7 +45,7 @@ export function TrangOnTap() {
       <ul className="grid grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-8">
         {Array.from({ length: Math.ceil(CHU_DE.length / 5) }, (_, i) => {
           const tot = Math.max(-1, ...d.lichSu.filter((l) => l.loai === "tonghop" && l.ma === String(i + 1)).map((l) => Math.round((l.dung / l.tong) * 100)));
-          return <li key={i}><Link href={`/on-tap/tong-hop/${i + 1}`} className="the block px-3 py-2.5 hover:border-[#8fb3de]"><span className="block font-semibold tabular-nums">{CHU_DE[i * 5].ma}–{CHU_DE[Math.min(i * 5 + 4, CHU_DE.length - 1)].ma}</span><span className="text-[0.85rem] text-nhat">{tot < 0 ? "Chưa làm" : `Cao nhất ${tot}`}</span></Link></li>;
+          return <li key={i}><Link href={`/on-tap/tong-hop/${i + 1}`} className={`khoi ${mauCap(Math.floor(i / 2) + 1)} block px-3.5 py-3`}><span className="block text-xl font-bold tabular-nums">{CHU_DE[i * 5].ma}–{CHU_DE[Math.min(i * 5 + 4, CHU_DE.length - 1)].ma}</span><span className="text-[0.9rem] font-medium">{tot < 0 ? "Chưa làm" : `Cao nhất ${tot}`}</span></Link></li>;
         })}
       </ul>
     </>
@@ -92,9 +93,9 @@ function OnThe({ dong }: { dong: () => void }) {
       </section>
       {lat ? (
         <div className="mt-4 grid grid-cols-3 gap-2">
-          <Nut kieu="phu" onClick={() => cham("chua")}>Chưa nhớ</Nut><Nut kieu="phu" onClick={() => cham("motphan")}>Nhớ một phần</Nut><Nut onClick={() => cham("roi")}>Đã nhớ</Nut>
+          {([["chua", "😵", "Chưa nhớ", "do"], ["motphan", "🤔", "Nhớ một phần", "cam"], ["roi", "😄", "Đã nhớ", "la"]] as [MucNho, string, string, Mau][]).map(([n, mat, ten, mau]) => <button key={n} type="button" onClick={() => cham(n)} className={`khoi ${lopMau(mau)} px-1 py-3 font-bold`}><span aria-hidden className="block text-3xl">{mat}</span>{ten}</button>)}
         </div>
-      ) : <Nut className="mt-4 w-full" onClick={() => setLat(true)}>Lật thẻ</Nut>}
+      ) : <Nut className="mt-4 min-h-14 w-full text-lg" onClick={() => setLat(true)}>Lật thẻ</Nut>}
     </div>
   );
 }
@@ -139,7 +140,7 @@ export function TrangTongHop({ so }: { so: number }) {
   useEffect(() => void Promise.all(ds.map((c) => taiChuDe(c.ma))).then((cd) => setCau(soanTongHop(cd))), [ds]);
   return (
     <>
-      <DauTrang ten={`Ôn tổng hợp ${ds[0].ma}–${ds.at(-1)!.ma}`} trung="综合复习" moTa={ds.map((c) => c.tenViet).join(" · ")} />
+      <DauTrang ten={`Ôn tổng hợp ${ds[0].ma}–${ds.at(-1)!.ma}`} trung="综合复习" hinh="🎁" mau="tim" moTa={ds.map((c) => c.tenViet).join(" · ")} />
       {cau ? <BoBaiTap cau={cau} khiXong={(dung, tong) => ghiLanLam({ loai: "tonghop", ma: String(so), dung, tong })} sauKhiXong={<NutLink href="/on-tap">Về trang ôn tập</NutLink>} /> : <DangTai />}
     </>
   );

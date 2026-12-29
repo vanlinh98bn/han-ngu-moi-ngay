@@ -9,6 +9,7 @@ import { CAP, CHU_DE, taiChuDe, taiTuVung, timChuDe, type TuCoBai } from "@/lib/
 import { hinhBai } from "@/lib/hinh";
 import { congXp, ghiKyLuc, ghiLanLam, useDaMo, useTienDo } from "@/lib/kho";
 import type { ChuDe } from "@/lib/kieu";
+import { lopMau } from "@/lib/mau";
 import { Loa } from "../Loa";
 import { DangTai, DauTrang, Nut } from "../ui";
 import { BaiHoc } from "./BaiHoc";
@@ -16,10 +17,10 @@ import { HoiGhep } from "./Buoc";
 
 type Tro = "nghe" | "xep" | "chop" | "ghep";
 const TRO = [
-  { ma: "nghe", ten: "Luyện tai", mo: "12 câu chỉ nghe, không nhìn chữ: chọn nghĩa, xếp lại, gõ lại.", Icon: Ear, mau: "bg-[#e7f0fc] text-lam" },
-  { ma: "chop", ten: "Chớp tai", mo: "60 giây, nghe từ nào bấm nghĩa từ đó. Càng đúng liền càng nhiều điểm.", Icon: Timer, mau: "bg-[#fdf0dc] text-[#a35a06]" },
-  { ma: "ghep", ten: "Ghép cặp tốc độ", mo: "60 giây ghép chữ với nghĩa, hết bảng này sang bảng khác.", Icon: Zap, mau: "bg-[#e6f4ec] text-xanh" },
-  { ma: "xep", ten: "Nghe rồi xếp câu", mo: "Nghe cả câu, xếp các mảnh lại cho đúng.", Icon: Shuffle, mau: "bg-[#efeafb] text-[#5a3fb0]" },
+  { ma: "nghe", ten: "Luyện tai", mo: "12 câu chỉ nghe, không nhìn chữ.", Icon: Ear, mau: "cam" },
+  { ma: "chop", ten: "Chớp tai", mo: "60 giây, nghe từ nào bấm nghĩa từ đó. Đúng liền càng nhiều điểm.", Icon: Timer, mau: "hong" },
+  { ma: "ghep", ten: "Ghép cặp tốc độ", mo: "60 giây ghép chữ với nghĩa, hết bảng này sang bảng khác.", Icon: Zap, mau: "la" },
+  { ma: "xep", ten: "Nghe rồi xếp câu", mo: "Nghe cả câu, xếp các mảnh lại cho đúng.", Icon: Shuffle, mau: "tim" },
 ] as const;
 const GIAY = 60;
 
@@ -46,7 +47,7 @@ export function TrangTroChoi() {
   }
   return (
     <>
-      <DauTrang ten="Trò chơi" trung="玩着学" moTa="Vài phút một ván, chơi bằng chính từ và câu của bài bạn chọn." />
+      <DauTrang ten="Trò chơi" trung="玩着学" hinh="🎮" mau="hong" moTa="Vài phút một ván, chơi bằng chính từ và câu của bài bạn chọn." />
       <label className="mb-6 flex max-w-xl flex-col gap-1.5"><span className="font-medium">Chơi với chủ đề</span>
         <select className="o-nhap" value={bai} onChange={(e) => setBai(e.target.value)}>
           {CAP.map((c) => <optgroup key={c.so} label={`Cấp ${c.so}`}>{CHU_DE.filter((x) => x.cap === c.so).map((x) => <option key={x.ma} value={x.ma}>{hinhBai(x.ma)} {x.ma}. {x.tenViet}</option>)}</optgroup>)}
@@ -55,9 +56,9 @@ export function TrangTroChoi() {
       <ul className="grid gap-4 sm:grid-cols-2">
         {TRO.map(({ ma, ten, mo: moTa, Icon, mau }) => (
           <li key={ma}>
-            <button type="button" onClick={() => void mo(ma)} className="the flex h-full w-full items-start gap-4 border-b-4 p-5 text-left transition hover:-translate-y-0.5 hover:border-lam">
-              <span className={`grid size-16 shrink-0 place-items-center rounded-2xl ${mau}`}><Icon size={32} aria-hidden /></span>
-              <span><span className="block text-lg font-bold">{ten}</span><span className="text-nhat">{moTa}</span>{d.kyLuc[ma] > 0 && <span className="mt-1 flex items-center gap-1 font-semibold text-[#a35a06]"><Trophy size={16} aria-hidden /> Kỷ lục {d.kyLuc[ma]}</span>}</span>
+            <button type="button" onClick={() => void mo(ma)} className={`khoi ${lopMau(mau)} flex h-full w-full items-center gap-4 p-5 text-left`}>
+              <span className="grid size-20 shrink-0 place-items-center rounded-2xl bg-white/20"><Icon size={42} aria-hidden /></span>
+              <span><span className="block text-xl font-bold">{ten}</span><span>{moTa}</span>{d.kyLuc[ma] > 0 && <span className="mt-1.5 flex w-fit items-center gap-1 rounded-full bg-nang px-3 py-0.5 font-bold text-muc"><Trophy size={16} aria-hidden /> Kỷ lục {d.kyLuc[ma]}</span>}</span>
             </button>
           </li>
         ))}
@@ -112,7 +113,7 @@ function TinhGio({ tro, tu, dong, lai }: { tro: "chop" | "ghep"; tu: T[]; dong: 
     );
   return (
     <section className="mx-auto max-w-2xl">
-      <div className="mb-5 flex items-center justify-between gap-3 text-lg font-bold tabular-nums"><span className={con <= 10 ? "text-do" : ""}>{con} giây</span><span className="text-[#d9730d]">{lien > 1 ? `Liền ${lien}` : ""}</span><span className="text-lam">{diem} điểm</span><Nut kieu="chu" onClick={dong}>Thoát</Nut></div>
+      <div className="mb-5 flex items-center justify-between gap-2 text-lg font-bold tabular-nums"><span className={`rounded-full px-4 py-1 text-white ${con <= 10 ? "bg-do" : "bg-lam"}`}>{con} giây</span><span className="text-[#cf4a00]">{lien > 1 ? `Liền ${lien}` : ""}</span><span className="rounded-full bg-nang px-4 py-1">{diem} điểm</span><Nut kieu="chu" onClick={dong}>Thoát</Nut></div>
       {tro === "chop" ? <ChopTai tu={tu} lien={lien} cong={cong} /> : <GhepNhanh tu={tu} cong={cong} />}
     </section>
   );

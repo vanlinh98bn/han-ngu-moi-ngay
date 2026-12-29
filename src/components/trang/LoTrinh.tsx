@@ -1,45 +1,53 @@
 "use client";
+import { Check } from "lucide-react";
 import Link from "next/link";
-import { CAP, CHU_SO, timChuDe } from "@/lib/du-lieu";
-import { useTienDo } from "@/lib/kho";
-import { phanKeTiep, soPhanXong, trangThai } from "@/lib/tien-do";
+import { CAP, CHU_DE, timChuDe } from "@/lib/du-lieu";
 import { hinhBai } from "@/lib/hinh";
-import { AnChuong, DauTrang, NutLink } from "../ui";
+import { useDaMo, useTienDo } from "@/lib/kho";
+import { HINH_CAP, mauCap } from "@/lib/mau";
+import { phanKeTiep, soPhanXong, trangThai } from "@/lib/tien-do";
+import { DauTrang } from "../ui";
 
 export function TrangLoTrinh() {
   const d = useTienDo();
+  const daMo = useDaMo();
+  const nay = daMo ? CHU_DE.filter((c) => trangThai(d, c.ma) === "dang").sort((a, b) => d.bai[b.ma].t - d.bai[a.ma].t)[0]?.ma ?? CHU_DE.find((c) => trangThai(d, c.ma) === "chua")?.ma : undefined;
   return (
     <>
-      <DauTrang ten="Lộ trình" trung="学习路线" moTa="Tám cấp, đi từ câu chào tới tranh luận. Không khóa chủ đề nào: bạn có thể nhảy tới bài mình cần, còn học theo thứ tự thì cấu trúc và từ vựng tăng dần độ khó." />
-      <ol className="flex flex-col">
+      <DauTrang ten="Lộ trình" trung="学习路线" hinh="🗺️" mau="ngoc" moTa="Tám cấp, từ câu chào tới tranh luận. Không khóa bài nào, muốn học đâu cũng được." />
+      <ol className="flex flex-col gap-10">
         {CAP.map((c) => {
           const xong = c.ma.filter((m) => trangThai(d, m) === "xong").length;
           return (
-            <li key={c.so} className="grid grid-cols-[3.5rem_1fr] gap-x-4 sm:gap-x-6">
-              <div className="flex flex-col items-center"><AnChuong chu={CHU_SO[c.so]} dam={xong === c.ma.length} lon />{c.so < 8 && <span className="w-px flex-1 bg-[#bcd0e8]" />}</div>
-              <section className="pb-10">
-                <h2 className="text-lg font-bold">Cấp {c.so}. {c.tenViet}</h2>
-                <p lang="zh-Hans" className="khai text-lg text-lam">{c.tenTrung}</p>
-                <p className="mt-1 max-w-[64ch]">{c.moTa} <span className="text-nhat">Đã xong {xong}/{c.ma.length} chủ đề.</span></p>
-                <ul className="mt-5 grid grid-cols-2 gap-x-3 gap-y-5 sm:grid-cols-3 lg:grid-cols-5">
-                  {c.ma.map((m, i) => {
-                    const t = timChuDe(m);
-                    const n = soPhanXong(d, m);
-                    return t && (
-                      <li key={m} className={i % 2 ? "lg:translate-y-6" : ""}>
-                        <Link href={`/chu-de/${m}/${phanKeTiep(d, m)}`} className="group flex flex-col items-center gap-1.5 text-center hover:text-lam">
-                          <span aria-hidden className={`grid size-20 place-items-center rounded-full border-b-6 text-4xl transition group-hover:-translate-y-1 ${n === 6 ? "border-[#1f5a3c] bg-xanh" : n ? "border-lam-dam bg-lam" : "border-vien bg-white ring-1 ring-vien"}`}>{hinhBai(m)}</span>
-                          <span className="text-[0.92rem] leading-snug font-medium">{m}. {t.tenViet}</span>
-                          <span className="text-[0.85rem] text-nhat tabular-nums">{n}/6</span>
-                        </Link>
-                      </li>
-                    );
-                  })}
-                </ul>
-                <div className="mt-8 flex flex-wrap gap-2 lg:mt-12">
-                  {[0, 1].map((k) => c.ma.slice(k * 5, k * 5 + 5).every((m) => timChuDe(m)) && <NutLink key={k} kieu="phu" href={`/on-tap/tong-hop/${(c.so - 1) * 2 + k + 1}`}>Ôn tổng hợp {c.ma[k * 5]}–{c.ma[k * 5 + 4]}</NutLink>)}
-                </div>
-              </section>
+            <li key={c.so} id={`cap-${c.so}`} className={mauCap(c.so)}>
+              <div className="khoi flex items-center gap-4 px-4 py-3.5 sm:px-6">
+                <span aria-hidden className="text-5xl">{HINH_CAP[c.so - 1]}</span>
+                <div className="min-w-0 flex-1"><h2 className="text-xl leading-snug font-bold">Cấp {c.so}. {c.tenViet}</h2><p lang="zh-Hans" className="khai text-lg">{c.tenTrung}</p></div>
+                <p className="text-2xl font-bold tabular-nums" aria-label={`Đã xong ${xong} trên ${c.ma.length} chủ đề`}>{xong}/{c.ma.length}</p>
+              </div>
+              <p className="mt-3 max-w-[64ch]">{c.moTa}</p>
+              <ul className="mt-6 grid grid-cols-2 gap-x-3 gap-y-6 sm:grid-cols-3 lg:grid-cols-5">
+                {c.ma.map((m, i) => {
+                  const t = timChuDe(m);
+                  const n = soPhanXong(d, m);
+                  return t && (
+                    <li key={m} className={i % 2 ? "translate-y-5" : ""}>
+                      <Link href={`/chu-de/${m}/${phanKeTiep(d, m)}`} className="group flex flex-col items-center gap-1.5 text-center">
+                        {m === nay && <span className="nhun rounded-full bg-nang px-3 py-1 text-[0.85rem] font-bold">Học ở đây</span>}
+                        <span aria-hidden className={`relative grid size-24 place-items-center rounded-full border-b-8 text-5xl transition group-hover:-translate-y-1 ${n ? "border-(--d) bg-(--m)" : "border-(--m)/35 bg-(--n)"} ${m === nay ? "ring-6 ring-nang" : ""}`}>
+                          {hinhBai(m)}
+                          {n === 6 && <span className="absolute -right-1 -bottom-1 grid size-8 place-items-center rounded-full border-3 border-nen bg-xanh text-white"><Check size={18} strokeWidth={4} /></span>}
+                        </span>
+                        <span className="text-[0.95rem] leading-snug font-bold">{m}. {t.tenViet}</span>
+                        <span className="rounded-full bg-(--n) px-2.5 text-[0.85rem] font-bold text-(--d) tabular-nums">{n}/6</span>
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+              <div className="mt-11 grid gap-3 sm:grid-cols-2">
+                {[0, 1].map((k) => c.ma.slice(k * 5, k * 5 + 5).every((m) => timChuDe(m)) && <Link key={k} href={`/on-tap/tong-hop/${(c.so - 1) * 2 + k + 1}`} className="flex min-h-14 items-center gap-3 rounded-2xl border-2 border-dashed border-(--m) bg-(--n) px-4 font-bold text-(--d) hover:brightness-95"><span aria-hidden className="text-2xl">🎁</span>Ôn tổng hợp {c.ma[k * 5]}–{c.ma[k * 5 + 4]}</Link>)}
+              </div>
             </li>
           );
         })}

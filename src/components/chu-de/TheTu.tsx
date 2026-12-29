@@ -3,6 +3,7 @@ import { BookmarkPlus, Check, Heart, RotateCcw } from "lucide-react";
 import { useState } from "react";
 import { danhDau, suaDanhSach, taoDanhSach, useTienDo } from "@/lib/kho";
 import { TEN_SAC_THAI, type TuVung } from "@/lib/kieu";
+import { mauVong } from "@/lib/mau";
 import { CauHan } from "../Han";
 import { Loa } from "../Loa";
 import { Nhan, Nut } from "../ui";
@@ -16,25 +17,25 @@ export function TheTu({ tu, nguon }: { tu: TuVung; nguon?: React.ReactNode }) {
   const nut = (bat: boolean | undefined, ten: string, Icon: typeof Heart, bam: () => void) => (
     <button
       type="button" aria-pressed={Boolean(bat)} onClick={bam}
-      className={`inline-flex min-h-10 items-center gap-1.5 rounded-lg px-2.5 text-[0.875rem] transition-colors ${bat ? "bg-lam-nhat font-medium text-lam-dam" : "text-nhat hover:bg-kem"}`}
+      className={`inline-flex min-h-10 items-center gap-1.5 rounded-xl px-2.5 text-[0.875rem] transition-colors ${bat ? "bg-(--m) font-semibold text-white" : "text-nhat hover:bg-kem"}`}
     >
       <Icon size={16} aria-hidden fill={bat && Icon === Heart ? "currentColor" : "none"} /> {ten}
     </button>
   );
   return (
-    <article id={tu.id} className="the flex flex-col gap-3 p-4 sm:p-5">
-      <div className="flex flex-wrap items-start justify-between gap-2">
+    <article id={tu.id} className={`the ${mauVong(Number(tu.id.slice(-2)) - 1)} flex flex-col gap-3 overflow-hidden p-4 sm:p-5`}>
+      <div className="-mx-4 -mt-4 flex flex-wrap items-start justify-between gap-2 bg-(--n) px-4 py-3.5 sm:-mx-5 sm:-mt-5 sm:px-5">
         <div className="flex items-start gap-3">
-          <Loa zh={tu.zh} co="vua" />
-          <div><h3 lang="zh-Hans" className="text-2xl font-semibold">{tu.zh}</h3>
-          <p className="text-[#1d5a86]">{tu.py}</p></div>
+          <Loa zh={tu.zh} co="vua" className="!bg-(--m) !text-white" />
+          <div><h3 lang="zh-Hans" className="text-3xl font-bold text-(--d)">{tu.zh}</h3>
+          <p className="font-medium text-(--d)">{tu.py}</p></div>
         </div>
         <div className="flex flex-wrap items-center gap-1.5">
           <Nhan mau={MAU_SAC[tu.sacThai]}>{TEN_SAC_THAI[tu.sacThai]}</Nhan>
           {nguon}
         </div>
       </div>
-      <p><span className="font-medium">{tu.vi}</span> <span className="text-[0.9rem] text-nhat">({tu.loai})</span></p>
+      <p><span className="text-lg font-bold">{tu.vi}</span> <span className="text-[0.9rem] text-nhat">({tu.loai})</span></p>
       <ul className="flex flex-col gap-1 text-[0.95rem]">
         {tu.cum.map((c) => <li key={c.zh}><span lang="zh-Hans" className="font-medium">{c.zh}</span> <span className="text-nhat">{c.vi}</span></li>)}
       </ul>

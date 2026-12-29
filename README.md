@@ -58,7 +58,19 @@ npm run lint
 npm test
 ```
 
-## Đăng nhập và đồng bộ (không bắt buộc)
+## Đồng bộ điện thoại và máy tính bằng mã
+
+Trang Hồ sơ, mục "Đồng bộ điện thoại và máy tính". Bật trên máy đang có tiến độ, rồi mở link (hoặc nhập mã 16 ký tự) trên máy kia một lần. Không cần tài khoản.
+
+- Phần chạy trên máy: `src/lib/dong-bo/ma.ts`. Hai máy cùng học lúc mất mạng thì tiến độ được gộp (`tronTienDo`).
+- Máy chủ: hàm `/api/dong-bo-han-ngu` của app HSK 4 trên Netlify, kho lưu riêng, chỉ nhận trang GitHub Pages này và `localhost:3080`. Đổi địa chỉ web thì phải thêm địa chỉ mới ở hàm đó.
+- Ai có mã hoặc link đều đọc và sửa được tiến độ, nên phải giữ kín.
+
+## Màu giao diện
+
+Bảng 8 màu nằm trong `src/app/globals.css` (lớp `mau-…`: `--m` chính, `--d` đậm, `--n` nhạt) và `src/lib/mau.ts`. Mỗi cấp và mỗi phần của chủ đề có một màu cố định; xanh dương là màu chủ đạo.
+
+## Đăng nhập bằng email (không bắt buộc)
 
 1. Tạo một dự án Supabase (có gói miễn phí).
 2. Mở SQL Editor, chạy toàn bộ `supabase/thiet-lap.sql`.

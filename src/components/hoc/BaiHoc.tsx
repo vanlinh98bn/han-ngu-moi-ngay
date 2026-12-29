@@ -79,8 +79,8 @@ export function BaiHoc({ ten, buoc, tuDien, dong, khiXong, cuoi }: { ten: string
     <div role="dialog" aria-modal aria-label={ten} className="fixed inset-0 z-40 flex flex-col bg-nen">
       <header className="mx-auto flex w-full max-w-3xl items-center gap-3 px-4 py-3">
         <button type="button" aria-label="Thoát bài học" onClick={() => (het || i === 0 ? dong() : setHoi(true))} className="grid size-11 place-items-center rounded-full hover:bg-kem"><X aria-hidden /></button>
-        <div role="progressbar" aria-label="Tiến độ bài học" aria-valuemin={0} aria-valuemax={hang.length} aria-valuenow={i} className="h-4 flex-1 overflow-hidden rounded-full bg-[#d5e3f4]"><div className="h-full rounded-full bg-lam transition-[width] duration-500" style={{ width: `${(i / hang.length) * 100}%` }} /></div>
-        <span className={`flex items-center gap-1 font-bold tabular-nums ${lien > 1 ? "text-[#d9730d]" : "text-nhat"}`} aria-label={`Đúng liên tiếp ${lien} câu`}><Flame key={lien} size={22} aria-hidden className={lien > 1 ? "nay" : ""} fill={lien > 1 ? "currentColor" : "none"} />{lien}</span>
+        <div role="progressbar" aria-label="Tiến độ bài học" aria-valuemin={0} aria-valuemax={hang.length} aria-valuenow={i} className="h-5 flex-1 overflow-hidden rounded-full bg-[#c9dcf7]"><div className="h-full rounded-full bg-[#1fae65] transition-[width] duration-500" style={{ width: `${(i / hang.length) * 100}%` }} /></div>
+        <span className={`flex items-center gap-1 rounded-full px-3 py-1 font-bold tabular-nums ${lien > 1 ? "bg-[#cf4a00] text-white" : "bg-white text-nhat"}`} aria-label={`Đúng liên tiếp ${lien} câu`}><Flame key={lien} size={22} aria-hidden className={lien > 1 ? "nay" : ""} fill={lien > 1 ? "currentColor" : "none"} />{lien}</span>
         <span className="hidden sm:block"><NutCham /></span>
       </header>
       {!b && <div aria-hidden className="pointer-events-none fixed inset-0 overflow-hidden">{Array.from({ length: 36 }, (_, k) => <span key={k} className="giay-mau" style={{ left: `${(k * 37) % 100}%`, background: MAU_GIAY[k % 5], animationDelay: `${(k % 9) * 0.12}s` }} />)}</div>}
@@ -104,7 +104,7 @@ export function BaiHoc({ ten, buoc, tuDien, dong, khiXong, cuoi }: { ten: string
               {da !== null && <p className={`text-lg font-bold ${da ? "text-xanh" : "text-do"}`}>{da ? (lien >= 3 ? `${KHEN[i % KHEN.length]} Đúng ${lien} câu liền` : KHEN[i % KHEN.length]) : "Chưa đúng, lát nữa gặp lại"}</p>}
               {da !== null && laCauHoi(b) && b.k !== "ghep" && <><p lang="zh-Hans" className="text-lg">{b.zh}</p>{b.py && <p className="text-[0.95rem] text-[#1d5a86]">{b.py}</p>}<p className="text-[0.95rem]">{b.vi}</p>{b.k === "chon" && b.giai && <p className="mt-1 text-[0.95rem]">{b.giai}</p>}</>}
             </div>
-            <button type="button" disabled={!duocTiep} onClick={tiep} className="min-h-13 w-full rounded-2xl border-b-4 border-lam-dam bg-lam px-8 text-lg font-bold text-white hover:brightness-110 active:translate-y-0.5 active:border-b-2 disabled:border-transparent disabled:bg-[#c9d6e6] sm:w-auto">Tiếp tục</button>
+            <button type="button" disabled={!duocTiep} onClick={tiep} className="min-h-14 w-full rounded-2xl border-b-6 border-lam-dam bg-lam px-8 text-lg font-bold text-white hover:brightness-110 active:translate-y-0.5 active:border-b-2 disabled:border-transparent disabled:bg-[#c9d6e6] sm:w-auto">Tiếp tục</button>
           </div>
         </footer>
       )}
@@ -115,16 +115,17 @@ export function BaiHoc({ ten, buoc, tuDien, dong, khiXong, cuoi }: { ten: string
 function KetThuc({ dung, tong, xp, chuoi, cuoi }: { dung: number; tong: number; xp: number; chuoi: number; cuoi: ReactNode }) {
   const ty = tong ? dung / tong : 1;
   const sao = ty >= 0.9 ? 3 : ty >= 0.6 ? 2 : 1;
-  const O = ({ gia, ten, children }: { gia: string; ten: string; children: ReactNode }) => <div className="the flex-1 p-4"><p className="flex items-center justify-center gap-1.5 text-2xl font-bold tabular-nums">{children}{gia}</p><p className="text-[0.9rem] text-nhat">{ten}</p></div>;
+  const O = ({ gia, ten, mau, children }: { gia: string; ten: string; mau: string; children: ReactNode }) => <div className={`khoi ${mau} flex-1 px-2 py-4`}><p className="flex items-center justify-center gap-1.5 text-2xl font-bold tabular-nums">{children}{gia}</p><p className="text-[0.9rem] font-medium">{ten}</p></div>;
   return (
     <div className="pt-6 text-center">
       <p className="flex justify-center gap-2" aria-label={`${sao} trên 3 sao`}>{[1, 2, 3].map((s) => <Star key={s} size={s === 2 ? 72 : 56} aria-hidden className={s <= sao ? "nay text-[#f2b705]" : "text-[#c9d6e6]"} fill="currentColor" />)}</p>
+      <p aria-hidden className="nhun mt-4 text-7xl">🐼</p>
       <h2 className="mt-4 text-3xl font-bold">{sao === 3 ? "Xuất sắc!" : sao === 2 ? "Xong rồi, khá lắm!" : "Xong một chặng!"}</h2>
       <p className="mt-1 text-nhat">{sao === 1 ? "Những câu sai đã được đưa vào phần ôn tập. Học lại lần nữa sẽ dễ hơn nhiều." : "Giữ nhịp này nhé."}</p>
       <div className="mt-6 flex gap-3">
-        <O gia={`+${xp}`} ten="điểm"><Zap size={24} aria-hidden className="text-lam" fill="currentColor" /></O>
-        <O gia={`${dung}/${tong}`} ten="đúng ngay lần đầu">{null}</O>
-        <O gia={String(chuoi)} ten="ngày liên tiếp"><Flame size={24} aria-hidden className="text-[#d9730d]" fill="currentColor" /></O>
+        <O gia={`+${xp}`} ten="điểm" mau="mau-tim"><Zap size={24} aria-hidden fill="currentColor" /></O>
+        <O gia={`${dung}/${tong}`} ten="đúng ngay lần đầu" mau="mau-la">{null}</O>
+        <O gia={String(chuoi)} ten="ngày liên tiếp" mau="mau-cam"><Flame size={24} aria-hidden fill="currentColor" /></O>
       </div>
       <div className="mt-8 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center">{cuoi}</div>
     </div>

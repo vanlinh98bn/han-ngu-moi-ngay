@@ -14,9 +14,10 @@ export function TrangDangNhap() {
   if (!COI_SUPABASE)
     return (
       <>
-        <DauTrang ten="Tài khoản" moTa="Bản này chưa nối Supabase nên chưa có đăng ký và đăng nhập. App vẫn dùng đủ, tiến độ lưu trên trình duyệt này." />
-        <section className="the max-w-3xl p-5 sm:p-6">
-          <h2 className="font-semibold">Bật tài khoản và đồng bộ (dành cho người quản lý app)</h2>
+        <DauTrang ten="Tài khoản" hinh="👤" moTa="Không cần tài khoản. Muốn học trên cả điện thoại và máy tính, bật đồng bộ bằng mã ở Hồ sơ." />
+        <div className="mb-5 flex flex-wrap gap-2"><NutLink href="/ho-so">Mở đồng bộ bằng mã</NutLink><NutLink href="/" kieu="phu">Về trang chủ</NutLink></div>
+        <details className="the max-w-3xl p-5 sm:p-6">
+          <summary className="font-semibold">Dành cho người quản lý app: bật đăng nhập bằng email</summary>
           <ol className="mt-2 list-decimal space-y-1.5 pl-5">
             <li>Tạo một dự án ở supabase.com, gói miễn phí là đủ.</li>
             <li>Mở SQL Editor, dán và chạy nội dung file <code>supabase/thiet-lap.sql</code>.</li>
@@ -24,8 +25,7 @@ export function TrangDangNhap() {
             <li>Đặt vào <code>.env.local</code> (hoặc biến môi trường của Vercel): <code>NEXT_PUBLIC_SUPABASE_URL</code> và <code>NEXT_PUBLIC_SUPABASE_ANON_KEY</code>.</li>
             <li>Khởi động lại app. Trang này sẽ thành biểu mẫu đăng nhập.</li>
           </ol>
-          <div className="mt-4 flex flex-wrap gap-2"><NutLink href="/">Học ngay không cần tài khoản</NutLink><NutLink href="/ho-so" kieu="phu">Chuyển máy bằng file sao lưu</NutLink></div>
-        </section>
+        </details>
       </>
     );
   const gui = async () => {

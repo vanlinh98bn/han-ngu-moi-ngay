@@ -28,7 +28,16 @@ function nap() {
     }
   });
 }
+// Chỉ báo khi chính thẻ này sửa tiến độ, không báo khi nhận từ thẻ khác hay từ máy chủ đồng bộ.
+const ngheSua = new Set<() => void>();
+export const khiSua = (f: () => void) => void ngheSua.add(f);
 function dat(moi: TienDo) {
+  thayTienDo(moi);
+  ngheSua.forEach((f) => f());
+}
+/** Thay cả bản tiến độ mà không tính là người học vừa sửa. */
+export function thayTienDo(moi: TienDo) {
+  nap();
   duLieu = moi;
   try {
     localStorage.setItem(KHOA, JSON.stringify(moi));

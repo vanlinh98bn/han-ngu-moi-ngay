@@ -29,8 +29,8 @@ export function CauHan({ zh, py, vi, to = "text-lg", anDich = false, khoa, che =
 }
 export function CongTac({ bat, dat, children }: { bat: boolean; dat: (b: boolean) => void; children: string }) {
   return (
-    <button type="button" role="switch" aria-checked={bat} onClick={() => dat(!bat)} className="inline-flex min-h-11 items-center gap-2 text-[0.9rem]">
-      <span className={`relative h-5 w-9 rounded-full transition-colors ${bat ? "bg-lam" : "bg-[#9fb0c4]"}`}>
+    <button type="button" role="switch" aria-checked={bat} onClick={() => dat(!bat)} className="inline-flex min-h-11 items-center gap-2 text-left text-[0.9rem]">
+      <span className={`relative h-5 w-9 shrink-0 rounded-full transition-colors ${bat ? "bg-lam" : "bg-[#9fb0c4]"}`}>
         <span className={`absolute top-0.5 left-0.5 size-4 rounded-full bg-white transition-transform ${bat ? "translate-x-4" : ""}`} />
       </span>
       {children}

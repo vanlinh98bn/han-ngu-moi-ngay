@@ -1,53 +1,74 @@
 "use client";
+import { ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { CAP, CHU_DE, khop } from "@/lib/du-lieu";
-import { useTienDo } from "@/lib/kho";
-import type { ChuDeGon } from "@/lib/kieu";
-import { phanKeTiep, soPhanXong, TEN_TRANG_THAI, trangThai, type TrangThai } from "@/lib/tien-do";
 import { hinhBai } from "@/lib/hinh";
-import { ChonMot, DauTrang, Nhan, Thanh, Trong } from "../ui";
+import { useDaMo, useTienDo } from "@/lib/kho";
+import type { ChuDeGon } from "@/lib/kieu";
+import { HINH_CAP, mauCap } from "@/lib/mau";
+import { phanKeTiep, soPhanXong, TEN_TRANG_THAI, trangThai, type TrangThai } from "@/lib/tien-do";
+import { ChonMot, DangTai, DauTrang, Trong } from "../ui";
 
-const MAU = { chua: "xam", dang: "vang", xong: "xanh" } as const;
 export function TrangDanhSach() {
   const d = useTienDo();
-  const [cap, setCap] = useState(0);
+  const daMo = useDaMo();
   const [tt, setTt] = useState<TrangThai | "het">("het");
   const [tim, setTim] = useState("");
-  const loc = CHU_DE.filter((c) => (!cap || c.cap === cap) && (tt === "het" || trangThai(d, c.ma) === tt) && khop(tim, c.tenViet, c.tenTrung, c.ma));
+  // Mở sẵn cấp đang học; các cấp khác chỉ hiện một dòng cho khỏi phải kéo dài.
+  const [bam, setBam] = useState<Record<number, boolean>>({});
+  if (!daMo) return <DangTai />;
+  const dangLoc = Boolean(tim.trim()) || tt !== "het";
+  const loc = CHU_DE.filter((c) => (tt === "het" || trangThai(d, c.ma) === tt) && khop(tim, c.tenViet, c.tenTrung, c.ma));
+  const ganNhat = CHU_DE.filter((c) => trangThai(d, c.ma) === "dang").sort((a, b) => d.bai[b.ma].t - d.bai[a.ma].t)[0] ?? CHU_DE.find((c) => trangThai(d, c.ma) === "chua");
+  const capNay = ganNhat?.cap ?? 1;
   return (
     <>
-      <DauTrang ten="80 chủ đề" trung="八十个话题" moTa="Mỗi chủ đề là một khóa nhỏ 6 bài: từ vựng, mẫu câu, hội thoại, khẩu ngữ, ngữ pháp và thực hành." />
-      <div className="mb-6 flex flex-col gap-3">
-        <input type="search" className="o-nhap max-w-xl" aria-label="Tìm chủ đề" placeholder="Tìm theo tên tiếng Việt hoặc tiếng Trung" value={tim} onChange={(e) => setTim(e.target.value)} />
-        <ChonMot nhan="Cấp độ" gia={cap} dat={setCap} muc={[{ gia: 0, ten: "Tất cả cấp" }, ...CAP.map((c) => ({ gia: c.so, ten: `Cấp ${c.so}` }))]} />
-        <ChonMot nhan="Trạng thái" gia={tt} dat={setTt} muc={[{ gia: "het" as const, ten: "Mọi trạng thái" }, ...(["chua", "dang", "xong"] as const).map((g) => ({ gia: g, ten: TEN_TRANG_THAI[g] }))]} />
+      <DauTrang ten="80 chủ đề" trung="八十个话题" hinh="🗂️" moTa="Bấm vào một cấp để mở 10 chủ đề của cấp đó." />
+      <div className="mb-5 flex flex-col gap-3">
+        <input type="search" className="o-nhap max-w-xl" aria-label="Tìm chủ đề" placeholder="Tìm chủ đề: mặc cả, khách sạn, 点菜…" value={tim} onChange={(e) => setTim(e.target.value)} />
+        <ChonMot keo nhan="Trạng thái" gia={tt} dat={setTt} muc={[{ gia: "het" as const, ten: "Tất cả" }, ...(["dang", "xong", "chua"] as const).map((g) => ({ gia: g, ten: TEN_TRANG_THAI[g] }))]} />
       </div>
       {!loc.length && <Trong tieuDe="Không có chủ đề nào khớp">Thử bỏ bớt bộ lọc hoặc gõ từ ngắn hơn.</Trong>}
-      {CAP.map((c) => {
-        const ds = loc.filter((x) => x.cap === c.so);
-        return ds.length > 0 && (
-          <section key={c.so} className="mb-9">
-            <h2 className="mb-3 text-lg font-bold">Cấp {c.so}. {c.tenViet} <span lang="zh-Hans" className="khai font-normal text-lam">{c.tenTrung}</span></h2>
-            <ul className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3">{ds.map((x) => <li key={x.ma}><TheChuDe c={x} /></li>)}</ul>
-          </section>
-        );
-      })}
+      <div className="flex flex-col gap-4">
+        {CAP.map((c) => {
+          const ds = loc.filter((x) => x.cap === c.so);
+          if (!ds.length) return null;
+          const mo = dangLoc || (bam[c.so] ?? c.so === capNay);
+          const xong = c.ma.filter((m) => trangThai(d, m) === "xong").length;
+          return (
+            <section key={c.so} className={mauCap(c.so)}>
+              <h2>
+                <button type="button" aria-expanded={mo} disabled={dangLoc} onClick={() => setBam({ ...bam, [c.so]: !mo })} className="khoi flex w-full items-center gap-3 px-3.5 py-3 text-left disabled:cursor-default sm:px-5">
+                  <span aria-hidden className="grid size-13 shrink-0 place-items-center rounded-2xl bg-white/20 text-3xl">{HINH_CAP[c.so - 1]}</span>
+                  <span className="min-w-0 flex-1"><span className="block text-lg leading-snug font-bold">Cấp {c.so}. {c.tenViet}</span><span className="text-[0.92rem] font-medium">{dangLoc ? `${ds.length} chủ đề khớp` : `${xong}/${c.ma.length} chủ đề xong`}</span></span>
+                  {!dangLoc && <ChevronDown aria-hidden className={`shrink-0 transition-transform ${mo ? "rotate-180" : ""}`} />}
+                </button>
+              </h2>
+              {mo && <ul className="mt-3 mb-3 grid gap-3 sm:grid-cols-2 xl:grid-cols-3">{ds.map((x) => <li key={x.ma}><TheChuDe c={x} /></li>)}</ul>}
+            </section>
+          );
+        })}
+      </div>
     </>
   );
 }
-function TheChuDe({ c }: { c: ChuDeGon }) {
+export function TheChuDe({ c }: { c: ChuDeGon }) {
   const d = useTienDo();
   const tt = trangThai(d, c.ma);
   const n = soPhanXong(d, c.ma);
+  const diem = d.bai[c.ma]?.diem;
   return (
-    <Link href={`/chu-de/${c.ma}/${phanKeTiep(d, c.ma)}`} className="the flex h-full flex-col gap-3 p-4 transition-colors hover:border-[#8fb3de] hover:bg-[#f9fcff]">
-      <span className="flex items-start gap-3">
-        <span aria-hidden className="grid size-12 shrink-0 place-items-center rounded-xl bg-lam-nhat text-2xl">{hinhBai(c.ma)}</span>
-        <span className="min-w-0"><span className="block font-semibold">{c.ma}. {c.tenViet}</span><span lang="zh-Hans" className="block text-nhat">{c.tenTrung}</span></span>
+    <Link href={`/chu-de/${c.ma}/${phanKeTiep(d, c.ma)}`} className={`the ${mauCap(c.cap)} flex h-full items-center gap-3.5 !border-b-6 p-3.5 transition hover:-translate-y-0.5 hover:border-(--m)`}>
+      <span aria-hidden className={`grid size-16 shrink-0 place-items-center rounded-2xl text-4xl ${tt === "chua" ? "bg-(--n)" : "bg-(--m)"}`}>{hinhBai(c.ma)}</span>
+      <span className="min-w-0 flex-1">
+        <span className="block leading-snug font-bold">{c.ma}. {c.tenViet}</span>
+        <span lang="zh-Hans" className="block text-[0.95rem] text-(--d)">{c.tenTrung}</span>
+        <span className="mt-1.5 flex items-center gap-1" role="img" aria-label={`${TEN_TRANG_THAI[tt]}, xong ${n} trên 6 bài`}>
+          {[1, 2, 3, 4, 5, 6].map((k) => <span key={k} className={`h-2.5 max-w-7 flex-1 rounded-full ${k <= n ? "bg-(--m)" : "bg-(--n)"}`} />)}
+          {diem !== undefined && <span className="ml-1.5 text-[0.85rem] font-bold whitespace-nowrap text-(--d)">{diem} điểm</span>}
+        </span>
       </span>
-      <span className="mt-auto flex items-center justify-between text-[0.875rem] text-nhat"><Nhan mau={MAU[tt]}>{TEN_TRANG_THAI[tt]}</Nhan><span className="tabular-nums">{n}/6 bài học{d.bai[c.ma]?.diem !== undefined && ` · ${d.bai[c.ma].diem} điểm`}</span></span>
-      <Thanh co={n} tong={6} nhan={`Tiến độ chủ đề ${c.ma}`} />
     </Link>
   );
 }

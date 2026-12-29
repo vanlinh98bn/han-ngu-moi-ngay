@@ -14,8 +14,9 @@ export function BoBaiTap({ cau, khiXong, sauKhiXong }: { cau: BaiTap[]; khiXong:
     const dung = kq.filter(Boolean).length;
     return (
       <section className="the p-5 sm:p-7" role="status">
-        <p className="text-[0.95rem] text-nhat">Kết quả</p>
-        <p className="text-4xl font-bold text-lam tabular-nums">{dung}<span className="text-2xl text-nhat">/{cau.length}</span></p>
+        <p aria-hidden className="text-6xl">{dung * 10 >= cau.length * 6 ? "🎉" : "💪"}</p>
+        <p className="mt-2 font-bold">Kết quả</p>
+        <p className="text-5xl font-bold text-lam tabular-nums">{dung}<span className="text-2xl text-nhat">/{cau.length}</span></p>
         <p className="mt-1">{dung === cau.length ? "Trọn vẹn. Giờ thử đem vào hội thoại thực chiến." : dung * 10 >= cau.length * 6 ? "Đạt. Xem lại những câu chưa đúng bên dưới." : "Nên đọc lại phần ngữ pháp và mẫu câu rồi làm lại."}</p>
         <ol className="mt-4 divide-y divide-vien border-y border-vien">
           {cau.map((c, k) => <li key={c.id} className="flex justify-between gap-3 py-2"><span>{k + 1}. {TEN_LOAI[c.loai]}</span><span className={`font-medium ${kq[k] ? "text-xanh" : "text-do"}`}>{kq[k] ? "Đạt" : "Cần ôn"}</span></li>)}

@@ -4,6 +4,8 @@ import { useState } from "react";
 import { heThongDongVai, type BoiCanhVai } from "@/lib/ai/loi-nhac";
 import { useTienDo } from "@/lib/kho";
 import type { ChuDe } from "@/lib/kieu";
+import { hinhBai } from "@/lib/hinh";
+import { mauCap } from "@/lib/mau";
 import { ChatAI, ChuaCoAI, useTinhTrangAI } from "../ai/ChatAI";
 import { CongTac, CongTacHien } from "../Han";
 import { ChonMot, DangTai } from "../ui";
@@ -27,7 +29,10 @@ export function TrangThucChien({ cd }: { cd: ChuDe }) {
   return (
     <>
       <p className="mb-3 text-[0.925rem]"><Link href="/hoi-thoai" className="text-lam hover:underline">Thực chiến giao tiếp</Link> <span className="text-nhat">/ Chủ đề {cd.ma}</span></p>
-      <h1 className="text-2xl font-bold sm:text-[1.75rem]">{cd.tenViet} <span lang="zh-Hans" className="khai text-xl font-normal text-lam">{cd.tenTrung}</span></h1>
+      <header className={`khoi ${mauCap(cd.cap)} flex items-center gap-4 p-4 sm:p-5`}>
+        <span aria-hidden className="grid size-20 shrink-0 place-items-center rounded-2xl bg-white/20 text-5xl">{hinhBai(cd.ma)}</span>
+        <h1 className="text-2xl leading-tight font-bold sm:text-3xl">{cd.tenViet} <span lang="zh-Hans" className="khai block text-xl font-normal">{cd.tenTrung}</span></h1>
+      </header>
       <div className="mt-5"><ChonMot nhan="Chế độ" gia={cheDo} dat={setCheDo} muc={[...CHE_DO]} /></div>
       <div className="mt-3 mb-4 flex flex-wrap items-center justify-between gap-3"><p className="max-w-[60ch] text-nhat">{MO_TA[cheDo]}</p>{cheDo !== "ai" && <CongTacHien />}</div>
       {cheDo === "kichban" ? <KichBan cd={cd} /> : cheDo === "nhanh" ? <PhanNhanh cd={cd} /> : <TuDo cd={cd} />}

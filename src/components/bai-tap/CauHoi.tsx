@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { coChuHan, dungTrung, soSanh } from "@/lib/cham";
 import { TEN_LOAI, type BaiTap } from "@/lib/kieu";
+import { mauVong } from "@/lib/mau";
 import { keu } from "@/lib/am";
 import { Nut } from "../ui";
 
@@ -34,7 +35,7 @@ export function CauHoi({ bt, so, tong, xong, tiep, cuoi }: { bt: BaiTap; so: num
   );
 }
 type P<K extends BaiTap["loai"]> = { bt: Extract<BaiTap, { loai: K }>; kq: boolean | null; bao: Xong };
-const Giai = ({ children }: { children: React.ReactNode }) => <div className="mt-4 rounded-lg bg-nen p-3.5 text-[0.95rem]">{children}</div>;
+const Giai = ({ children }: { children: React.ReactNode }) => <div className="mt-4 rounded-2xl bg-vang-nhat p-4 text-[0.95rem]">{children}</div>;
 const De = ({ chu, trung }: { chu: string; trung: boolean }) => (
   <p lang={trung ? "zh-Hans" : undefined} className={trung ? "text-xl leading-relaxed" : "text-[1.05rem]"}>
     {chu.split("___").map((x, i) => <span key={i}>{i > 0 && <span aria-label="chỗ trống" className="mx-1 inline-block w-16 border-b-2 border-lam align-baseline" />}{x}</span>)}
@@ -46,12 +47,13 @@ function TracNghiem({ bt, kq, bao }: P<"chon" | "tunhien" | "ht">) {
   return (
     <>
       {bt.loai === "ht" ? <div className="flex flex-col gap-1.5">{bt.de.map((x, i) => <De key={i} chu={x} trung />)}</div> : <De chu={bt.de} trung={bt.loai === "chon"} />}
-      <div className="mt-4 grid gap-2">
+      <div className="mt-4 grid gap-3">
         {bt.luaChon.map((l, i) => {
-          const mau = kq === null ? "border-vien hover:border-lam hover:bg-lam-nhat" : i === bt.dapAn ? "border-xanh bg-xanh-nhat font-medium" : i === chon ? "border-do bg-do-nhat" : "border-vien opacity-70";
+          const mau = kq === null ? "!border-(--m)/45" : i === bt.dapAn ? "nay !border-xanh !bg-xanh-nhat font-bold" : i === chon ? "rung !border-do !bg-do-nhat" : "opacity-50";
           return (
-            <button key={l} type="button" lang="zh-Hans" disabled={kq !== null} onClick={() => (setChon(i), bao(i === bt.dapAn, l))} className={`min-h-12 rounded-lg border px-4 py-2 text-left text-lg transition-colors ${mau}`}>
-              {l}
+            <button key={l} type="button" lang="zh-Hans" disabled={kq !== null} onClick={() => (setChon(i), bao(i === bt.dapAn, l))} className={`lua-chon ${mauVong(i)} flex items-center gap-3 ${mau}`}>
+              <span aria-hidden className="grid size-9 shrink-0 place-items-center rounded-xl bg-(--m) text-base font-bold text-white">{i + 1}</span>
+              <span>{l}</span>
               {kq !== null && i === bt.dapAn && <span className="ml-2 text-[0.85rem] text-xanh">đáp án</span>}
               {kq !== null && i === chon && i !== bt.dapAn && <span className="ml-2 text-[0.85rem] text-do">bạn chọn</span>}
             </button>
@@ -66,7 +68,7 @@ function TracNghiem({ bt, kq, bao }: P<"chon" | "tunhien" | "ht">) {
 function SapXep({ bt, kq, bao }: P<"xep">) {
   const [xep, setXep] = useState<number[]>([]);
   const manh = (i: number, bam: () => void, mo: boolean) => (
-    <button key={i} type="button" lang="zh-Hans" disabled={kq !== null || mo} onClick={bam} className={`min-h-11 rounded-lg border px-3.5 text-lg ${mo ? "border-dashed border-vien text-transparent" : "border-[#b4c8e0] bg-giay hover:border-lam"}`}>{bt.manh[i]}</button>
+    <button key={i} type="button" lang="zh-Hans" disabled={kq !== null || mo} onClick={bam} className={`${mauVong(i)} min-h-12 rounded-xl border-2 border-b-4 px-3.5 text-lg font-bold ${mo ? "border-transparent bg-kem text-transparent" : "border-(--m)/45 bg-(--n) text-(--d) hover:border-(--m)"}`}>{bt.manh[i]}</button>
   );
   return (
     <>

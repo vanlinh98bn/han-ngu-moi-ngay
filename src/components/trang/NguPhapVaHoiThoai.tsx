@@ -1,13 +1,13 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { CAP, CHU_DE, khop, taiNguPhap, timChuDe, type NguPhapCoBai } from "@/lib/du-lieu";
+import { CHU_DE, khop, taiNguPhap, timChuDe, type NguPhapCoBai } from "@/lib/du-lieu";
+import { hinhBai } from "@/lib/hinh";
 import { useTienDo } from "@/lib/kho";
+import { mauCap } from "@/lib/mau";
 import { DiemNguPhap } from "../chu-de/CacPhan";
 import { CongTacHien } from "../Han";
-import { ChonMot, DangTai, DauTrang, Nut, Trong } from "../ui";
-
-const mucCap = [{ gia: 0, ten: "Tất cả cấp" }, ...CAP.map((c) => ({ gia: c.so, ten: `Cấp ${c.so}` }))];
+import { ChonCap, DangTai, DauTrang, Nut, Trong } from "../ui";
 
 export function TrangNguPhap() {
   const [ds, setDs] = useState<NguPhapCoBai[] | null>(null);
@@ -19,10 +19,10 @@ export function TrangNguPhap() {
   const kq = ds.filter((g) => (!cap || timChuDe(g.cd)?.cap === cap) && khop(tim, g.cauTruc, g.yNghia, g.cachDung, ...g.viDu.map((v) => v.zh)));
   return (
     <>
-      <DauTrang ten="Ngữ pháp" trung="语法" moTa={`${ds.length} cấu trúc từ 80 chủ đề, mỗi điểm có lỗi người Việt hay mắc và cách sửa.`}><CongTacHien /></DauTrang>
+      <DauTrang ten="Ngữ pháp" trung="语法" hinh="🧩" mau="ngoc" moTa={`${ds.length} cấu trúc, kèm lỗi người Việt hay mắc.`}><CongTacHien /></DauTrang>
       <div className="mb-5 flex flex-col gap-3">
         <input type="search" className="o-nhap max-w-xl" aria-label="Tìm ngữ pháp" placeholder="Tìm: 来着, nhượng bộ, so sánh…" value={tim} onChange={(e) => (setTim(e.target.value), setSo(15))} />
-        <ChonMot nhan="Cấp độ" gia={cap} dat={(x) => (setCap(x), setSo(15))} muc={mucCap} />
+        <ChonCap gia={cap} dat={(x) => (setCap(x), setSo(15))} />
       </div>
       <p role="status" className="mb-3 text-nhat">{kq.length} cấu trúc</p>
       {!kq.length && <Trong tieuDe="Không tìm thấy cấu trúc nào">Thử tìm bằng một chữ Hán trong cấu trúc, hoặc nghĩa tiếng Việt ngắn hơn.</Trong>}
@@ -39,21 +39,25 @@ export function TrangHoiThoai() {
   const kq = CHU_DE.filter((c) => (!cap || c.cap === cap) && khop(tim, c.tenViet, c.tenTrung, c.thucChien.ten, c.thucChien.boiCanh));
   return (
     <>
-      <DauTrang ten="Thực chiến giao tiếp" trung="实战对话" moTa="Chọn một trong 80 tình huống, vào vai và trả lời bằng chữ. Có ba chế độ: theo kịch bản, phân nhánh nhiều kết thúc, và tự do với AI khi đã cấu hình." />
+      <DauTrang ten="Thực chiến giao tiếp" trung="实战对话" hinh="🎭" mau="tim" moTa="Chọn một tình huống, vào vai và trả lời bằng chữ." />
       <div className="mb-5 flex flex-col gap-3">
         <input type="search" className="o-nhap max-w-xl" aria-label="Tìm tình huống" placeholder="Tìm tình huống: mặc cả, khách sạn, xin lỗi…" value={tim} onChange={(e) => setTim(e.target.value)} />
-        <ChonMot nhan="Cấp độ" gia={cap} dat={setCap} muc={mucCap} />
+        <ChonCap gia={cap} dat={setCap} />
       </div>
       {!kq.length && <Trong tieuDe="Không có tình huống nào khớp">Thử từ khóa khác hoặc chọn tất cả cấp.</Trong>}
-      <ul className="the divide-y divide-vien">
+      <ul className="grid gap-3 md:grid-cols-2">
         {kq.map((c) => {
           const lan = d.lichSu.filter((l) => l.ma === c.ma && (l.loai === "kichban" || l.loai === "nhanh")).length;
           return (
             <li key={c.ma}>
-              <Link href={`/hoi-thoai/${c.ma}`} className="grid gap-x-6 gap-y-1 px-4 py-4 hover:bg-nen sm:grid-cols-[16rem_1fr_auto] sm:px-5">
-                <span><span className="font-semibold">{c.ma}. {c.tenViet}</span><span lang="zh-Hans" className="block text-lam">{c.thucChien.ten}</span></span>
-                <span className="text-[0.95rem] text-[#33475f]">{c.thucChien.boiCanh}</span>
-                <span className="text-[0.875rem] whitespace-nowrap text-nhat">{lan ? `Đã diễn ${lan} lần` : "Chưa diễn"}</span>
+              <Link href={`/hoi-thoai/${c.ma}`} className={`the ${mauCap(c.cap)} flex h-full items-start gap-3.5 !border-b-6 p-3.5 transition hover:-translate-y-0.5 hover:border-(--m)`}>
+                <span aria-hidden className="grid size-16 shrink-0 place-items-center rounded-2xl bg-(--m) text-4xl">{hinhBai(c.ma)}</span>
+                <span className="min-w-0 flex-1">
+                  <span className="block leading-snug font-bold">{c.ma}. {c.tenViet}</span>
+                  <span lang="zh-Hans" className="block font-medium text-(--d)">{c.thucChien.ten}</span>
+                  <span className="mt-1 line-clamp-3 text-[0.92rem] text-[#33475f]">{c.thucChien.boiCanh}</span>
+                  {lan > 0 && <span className="mt-1.5 inline-block rounded-full bg-xanh-nhat px-2.5 py-0.5 text-[0.85rem] font-bold text-xanh-dam">Đã diễn {lan} lần</span>}
+                </span>
               </Link>
             </li>
           );

@@ -89,7 +89,7 @@ function Dien({ cd, h, vai, cach, che, lai, doi }: { cd: ChuDe; h: HoiThoai; vai
       <p className="text-nhat">{h.boiCanh}</p>
       <ol className="mt-5 flex flex-col gap-4">
         {h.luot.slice(0, hien).map((l, i) => (
-          <li key={i} className={`max-w-[40rem] rounded-xl px-4 py-3 ${l.vai === vai ? "self-end border border-lam/30 bg-lam-nhat" : "self-start bg-kem"}`}>
+          <li key={i} className={`max-w-[40rem] rounded-xl px-4 py-3 ${l.vai === vai ? "self-end border-2 border-[#9fd9b8] bg-xanh-nhat" : "self-start border-2 border-[#ffd3b3] bg-white"}`}>
             <p className="text-[0.85rem] font-medium text-nhat"><span aria-hidden className="mr-1.5 text-xl">{matNguoi(h.nhanVat[l.vai])}</span>{l.vai === vai ? "Bạn" : h.nhanVat[l.vai]}</p>
             {loi[i] ? (
               <>

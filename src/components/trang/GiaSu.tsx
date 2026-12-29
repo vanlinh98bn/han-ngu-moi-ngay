@@ -6,7 +6,7 @@ import { coChuHan } from "@/lib/cham";
 import { khop, taiNguPhap, taiPhanXa, timChuDe, type NguPhapCoBai, type PhanXa } from "@/lib/du-lieu";
 import { useTienDo } from "@/lib/kho";
 import { ChatAI, ChuaCoAI, useTinhTrangAI } from "../ai/ChatAI";
-import { AnChuong, ChonMot, DangTai, DauTrang, Nut } from "../ui";
+import { ChonMot, DangTai, DauTrang, Nut } from "../ui";
 
 export function TrangGiaSu() {
   const tt = useTinhTrangAI();
@@ -16,7 +16,7 @@ export function TrangGiaSu() {
   const c = CONG_CU.find((x) => x.ma === ma)!;
   return (
     <>
-      <DauTrang ten="Linh – 老师" trung="中文家教" moTa="Gia sư tiếng Trung bằng chữ: sửa câu, giải thích, luyện phản xạ. Giải thích bằng tiếng Việt, trò chuyện bằng tiếng Trung." />
+      <DauTrang ten="Linh – 老师" trung="中文家教" hinh="👩🏻‍🏫" mau="man" moTa="Sửa câu, giải thích, luyện phản xạ bằng chữ." />
       <div className="mb-3"><ChonMot nhan="Việc cần giúp" gia={ma} dat={setMa} muc={CONG_CU.map((x) => ({ gia: x.ma, ten: x.ten }))} /></div>
       <p className="mb-4 text-nhat">{c.moTa}.</p>
       {!tt ? <DangTai /> : tt.bat && !hoSo.tatAI ? <ChatAI key={ma} tt={tt} yeuCau={{ congCu: ma }} goiY={c.mau} /> : (
@@ -47,7 +47,7 @@ function PhanXaNgauNhien() {
   const c = ds?.[i];
   return (
     <section className="the flex flex-col gap-3 p-5">
-      <h2 className="flex items-center gap-3 text-lg font-bold"><AnChuong chu="问" /> Câu hỏi ngẫu nhiên</h2>
+      <h2 className="flex items-center gap-3 text-lg font-bold"><span aria-hidden className="text-3xl">🎲</span> Câu hỏi ngẫu nhiên</h2>
       <p className="text-nhat">Lấy từ ngân hàng tình huống của app, không dùng AI. Bạn trả lời rồi so với bài mẫu.</p>
       {c && (
         <>
@@ -70,7 +70,7 @@ function TraLoi() {
   const kq = tim.trim() && ds ? ds.filter((g) => khop(tim, g.cauTruc, g.yNghia, ...g.loiSai.flatMap((l) => [l.sai, l.dung, l.giai]))).slice(0, 5) : [];
   return (
     <section className="the flex flex-col gap-3 p-5">
-      <h2 className="flex items-center gap-3 text-lg font-bold"><AnChuong chu="改" /> Tra lỗi thường gặp</h2>
+      <h2 className="flex items-center gap-3 text-lg font-bold"><span aria-hidden className="text-3xl">🔍</span> Tra lỗi thường gặp</h2>
       <p className="text-nhat">Tìm trong các lỗi người Việt hay mắc đã có sẵn trong app.</p>
       <input type="search" className="o-nhap" aria-label="Tìm lỗi" placeholder="Gõ một từ hay cấu trúc: 了, 跟, 是…的" value={tim} onChange={(e) => setTim(e.target.value)} />
       {tim.trim() && !kq.length && <p>Chưa có lỗi nào khớp. Thử một chữ Hán ngắn hơn.</p>}

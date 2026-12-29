@@ -6,13 +6,21 @@ import { coChuHan, tron } from "@/lib/cham";
 import { matNguoi } from "@/lib/hinh";
 import { useTienDo } from "@/lib/kho";
 import { TEN_NHAN, type TuVung } from "@/lib/kieu";
+import { mauVong } from "@/lib/mau";
 import { Loa } from "../Loa";
 import { Nhan, Nut } from "../ui";
 
 export type Tra = (dung: boolean, traLoi: string) => void;
 type P<T> = { b: T; da: boolean | null; tra: Tra };
 
-const LoiNhac = ({ children }: { children: React.ReactNode }) => <h2 className="mb-6 text-xl font-bold sm:text-2xl">{children}</h2>;
+/** Gấu trúc ra đề: lời nhắc nằm trong bong bóng nói. */
+const LoiNhac = ({ children }: { children: React.ReactNode }) => (
+  <div className="mb-6 flex items-center gap-3">
+    <span aria-hidden className="grid size-14 shrink-0 place-items-center rounded-full bg-nang text-4xl">🐼</span>
+    <h2 className="rounded-2xl rounded-bl-sm bg-lam px-4 py-2.5 text-lg font-bold text-white sm:text-xl">{children}</h2>
+  </div>
+);
+const Moi = ({ children }: { children: string }) => <p className="mb-5"><span className="inline-block rounded-full bg-nang px-5 py-1.5 font-bold">{children}</span></p>;
 const Py = ({ children }: { children: string }) => <p className="text-[1.05rem] text-[#1d5a86]">{children}</p>;
 
 /** Câu tiếng Trung trong truyện: chạm vào từ của bài để nghe và xem nghĩa. */
@@ -47,7 +55,7 @@ export function GioiThieu({ b }: { b: Extract<Buoc, { k: "tu" | "mau" | "np" | "
   if (b.k === "tu")
     return (
       <div className="text-center">
-        <p className="mb-5 font-semibold text-lam">Từ mới</p>
+        <Moi>Từ mới</Moi>
         <Loa zh={b.tu.zh} khoa="chinh" co="lon" />
         <p lang="zh-Hans" className="mt-5 text-5xl font-bold sm:text-6xl">{b.tu.zh}</p>
         <Py>{b.tu.py}</Py>
@@ -62,7 +70,7 @@ export function GioiThieu({ b }: { b: Extract<Buoc, { k: "tu" | "mau" | "np" | "
   if (b.k === "mau")
     return (
       <div className="text-center">
-        <p className="mb-5 font-semibold text-lam">Mẫu câu mới</p>
+        <Moi>Mẫu câu mới</Moi>
         <Loa zh={b.m.zh} khoa="chinh" co="lon" />
         <p lang="zh-Hans" className="mt-5 text-3xl leading-snug font-bold">{b.m.zh}</p>
         <Py>{b.m.py}</Py>
@@ -73,7 +81,7 @@ export function GioiThieu({ b }: { b: Extract<Buoc, { k: "tu" | "mau" | "np" | "
   if (b.k === "np")
     return (
       <>
-        <LoiNhac>Cấu trúc: <span lang="zh-Hans" className="text-lam">{b.g.cauTruc}</span></LoiNhac>
+        <LoiNhac>Cấu trúc: <span lang="zh-Hans">{b.g.cauTruc}</span></LoiNhac>
         <p className="text-xl font-semibold">{b.g.yNghia}</p>
         <p className="mt-2 text-nhat">{b.g.cachDung}</p>
         <ul className="mt-5 flex flex-col gap-3">{b.g.viDu.map((v) => <li key={v.zh} className="the flex items-start gap-3 p-4"><Loa zh={v.zh} /><div><p lang="zh-Hans" className="text-xl">{v.zh}</p>{hoSo.pinyin && <Py>{v.py}</Py>}<p className="text-nhat">{v.vi}</p></div></li>)}</ul>
@@ -108,8 +116,8 @@ export function HoiChon({ b, da, tra }: P<BuocChon>) {
       <div className="grid gap-3">
         {b.luaChon.map((l, i) => (
           <button key={l} type="button" lang={b.trung ? "zh-Hans" : undefined} disabled={da !== null} onClick={() => bam(i)}
-            className={`lua-chon ${b.trung ? "text-xl" : ""} ${da === null ? "" : i === b.dapAn ? "nay !border-xanh !bg-xanh-nhat font-semibold" : i === chon ? "rung !border-do !bg-do-nhat" : "opacity-50"}`}
-          ><span className="mr-3 hidden text-[0.85rem] text-nhat sm:inline">{i + 1}</span>{l}</button>
+            className={`lua-chon ${mauVong(i)} flex items-center gap-3 !border-(--m)/45 font-medium ${b.trung ? "text-xl" : ""} ${da === null ? "" : i === b.dapAn ? "nay !border-xanh !bg-xanh-nhat font-semibold" : i === chon ? "rung !border-do !bg-do-nhat" : "opacity-50"}`}
+          ><span aria-hidden className="grid size-9 shrink-0 place-items-center rounded-xl bg-(--m) text-base font-bold text-white">{i + 1}</span><span>{l}</span></button>
         ))}
       </div>
     </>
@@ -131,10 +139,10 @@ export function HoiXep({ b, da, tra }: P<BuocXep>) {
       <LoiNhac>{b.nghe ? "Nghe rồi xếp lại câu" : "Xếp thành câu"}</LoiNhac>
       {b.nghe ? <div className="mb-6 text-center"><Loa zh={b.zh} khoa="chinh" co="lon" /></div> : <p className="the mb-6 p-4 text-xl font-medium">{b.vi}</p>}
       <div aria-label="Câu đang xếp" className={`flex min-h-20 flex-wrap items-center gap-2 border-y-2 py-3 ${da === null ? "border-vien" : da ? "border-xanh" : "rung border-do"}`}>
-        {xep.map((i) => <button key={i} type="button" lang="zh-Hans" disabled={da !== null} onClick={() => setXep(xep.filter((x) => x !== i))} className={`${O} hien-len border-lam bg-lam-nhat`}>{b.manh[i]}</button>)}
+        {xep.map((i) => <button key={i} type="button" lang="zh-Hans" disabled={da !== null} onClick={() => setXep(xep.filter((x) => x !== i))} className={`${O} ${mauVong(i)} hien-len border-(--d) bg-(--m) font-bold text-white`}>{b.manh[i]}</button>)}
       </div>
       <div className="mt-6 flex flex-wrap justify-center gap-2.5">
-        {b.manh.map((m, i) => <button key={i} type="button" lang="zh-Hans" disabled={da !== null || xep.includes(i)} onClick={() => them(i)} className={`${O} ${xep.includes(i) ? "border-transparent bg-kem text-transparent" : "border-vien bg-white hover:border-lam"}`}>{m}</button>)}
+        {b.manh.map((m, i) => <button key={i} type="button" lang="zh-Hans" disabled={da !== null || xep.includes(i)} onClick={() => them(i)} className={`${O} ${mauVong(i)} font-bold ${xep.includes(i) ? "border-transparent bg-kem text-transparent" : "border-(--m)/45 bg-(--n) text-(--d) hover:border-(--m)"}`}>{m}</button>)}
       </div>
     </>
   );
@@ -146,7 +154,7 @@ export function HoiDungSai({ b, da, tra }: P<BuocDungSai>) {
       <div className="mb-6 text-center"><Loa zh={b.zh} khoa="chinh" co="lon" />{da !== null && <p lang="zh-Hans" className="hien-len mt-3 text-2xl">{b.zh}</p>}</div>
       <p className="the mb-6 p-5 text-center text-xl font-medium">{b.hien}</p>
       <div className="grid grid-cols-2 gap-3">
-        {[true, false].map((x) => <button key={String(x)} type="button" disabled={da !== null} onClick={() => tra(x === b.dung, x ? "Đúng" : "Sai")} className={`lua-chon !text-center font-semibold ${da !== null && x === b.dung ? "!border-xanh !bg-xanh-nhat" : ""}`}>{x ? "Đúng" : "Sai"}</button>)}
+        {[true, false].map((x) => <button key={String(x)} type="button" disabled={da !== null} onClick={() => tra(x === b.dung, x ? "Đúng" : "Sai")} className={`khoi ${x ? "mau-la" : "mau-do"} min-h-20 text-xl font-bold ${da !== null && x !== b.dung ? "opacity-40" : ""}`}><span aria-hidden>{x ? "👍 " : "👎 "}</span>{x ? "Đúng" : "Sai"}</button>)}
       </div>
     </>
   );
@@ -187,8 +195,8 @@ export function HoiGhep({ b, da, tra }: P<BuocGhep>) {
     <>
       <LoiNhac>Ghép chữ với nghĩa</LoiNhac>
       <div className="grid grid-cols-2 gap-3">
-        <div className="grid content-start gap-3">{b.cap.map((c) => <button key={c.id} type="button" lang="zh-Hans" disabled={da !== null || xong.includes(c.id)} aria-pressed={chon === c.id} onClick={() => { setChon(c.id); void doc(c.zh); }} className={`lua-chon !text-center text-xl ${xong.includes(c.id) ? "!border-xanh !bg-xanh-nhat opacity-60" : chon === c.id ? "!border-lam !bg-lam-nhat" : ""}`}>{c.zh}</button>)}</div>
-        <div className="grid content-start gap-3">{phai.map((c) => <button key={c.id} type="button" disabled={da !== null || xong.includes(c.id)} onClick={() => ghep(c.id)} className={`lua-chon !text-center !text-[1rem] ${xong.includes(c.id) ? "!border-xanh !bg-xanh-nhat opacity-60" : sai === c.id ? "rung !border-do !bg-do-nhat" : ""}`}>{c.vi}</button>)}</div>
+        <div className="grid content-start gap-3">{b.cap.map((c) => <button key={c.id} type="button" lang="zh-Hans" disabled={da !== null || xong.includes(c.id)} aria-pressed={chon === c.id} onClick={() => { setChon(c.id); void doc(c.zh); }} className={`lua-chon !text-center text-xl ${xong.includes(c.id) ? "!border-xanh !bg-xanh-nhat opacity-60" : chon === c.id ? "!border-lam-dam !bg-lam !text-white" : "!border-lam/40 !bg-lam-nhat font-bold"}`}>{c.zh}</button>)}</div>
+        <div className="grid content-start gap-3">{phai.map((c) => <button key={c.id} type="button" disabled={da !== null || xong.includes(c.id)} onClick={() => ghep(c.id)} className={`lua-chon !text-center !text-[1rem] ${xong.includes(c.id) ? "!border-xanh !bg-xanh-nhat opacity-60" : sai === c.id ? "rung !border-do !bg-do-nhat" : "!border-[#cf4a00]/40 !bg-[#fff3ea]"}`}>{c.vi}</button>)}</div>
       </div>
       <p className="mt-4 text-center text-nhat">Bấm chữ Hán trước, rồi bấm nghĩa.</p>
     </>
@@ -212,12 +220,12 @@ export function Truyen({ b, tuDien, xong }: { b: BuocThoai; tuDien: TuVung[]; xo
   useEffect(() => { if (het) xong(); }, [het, xong]);
   return (
     <>
-      {b.tu === 0 ? <div className="mb-5 rounded-2xl bg-lam-nhat p-4"><p lang="zh-Hans" className="text-xl font-bold">{b.h.tenTrung}</p><p>{b.h.boiCanh}</p></div> : <p className="mb-4 text-nhat">Câu chuyện tiếp tục…</p>}
+      {b.tu === 0 ? <div className="mb-5 rounded-2xl bg-[#7742dd] p-4 text-white"><p lang="zh-Hans" className="text-xl font-bold">🎧 {b.h.tenTrung}</p><p>{b.h.boiCanh}</p></div> : <p className="mb-4 text-nhat">Câu chuyện tiếp tục…</p>}
       <ol className="flex flex-col gap-5">
         {luot.slice(0, hien).map((l, i) => (
           <li key={i} ref={i === hien - 1 ? cuoi : undefined} className={`hien-len flex items-end gap-2.5 ${l.vai === "B" ? "flex-row-reverse" : ""}`}>
-            <span aria-hidden className="grid size-12 shrink-0 place-items-center rounded-full bg-kem text-3xl">{matNguoi(b.h.nhanVat[l.vai])}</span>
-            <div className={`max-w-[80%] rounded-2xl px-4 py-3 ${l.vai === "B" ? "rounded-br-sm bg-lam-nhat" : "rounded-bl-sm border border-vien bg-white"}`}>
+            <span aria-hidden className={`grid size-12 shrink-0 place-items-center rounded-full text-3xl ${l.vai === "B" ? "bg-[#9fd9b8]" : "bg-[#ffc59a]"}`}>{matNguoi(b.h.nhanVat[l.vai])}</span>
+            <div className={`max-w-[80%] rounded-2xl px-4 py-3 ${l.vai === "B" ? "rounded-br-sm border-2 border-[#9fd9b8] bg-xanh-nhat" : "rounded-bl-sm border-2 border-[#ffd3b3] bg-white"}`}>
               <p className="mb-1 flex items-center gap-2 text-[0.85rem] font-medium text-nhat"><span lang="zh-Hans">{b.h.nhanVat[l.vai].split(",")[0]}</span><Loa zh={l.zh} khoa={`t${i + 1}`} /></p>
               <ChuCham zh={l.zh} tuDien={tuDien} />
               {hoSo.pinyin && <Py>{l.py}</Py>}
