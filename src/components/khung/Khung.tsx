@@ -10,7 +10,9 @@ import { congGiay, useTienDo } from "@/lib/kho";
 import { chuoiLienTuc, homNay } from "@/lib/ngay";
 import { denHan, tongXp } from "@/lib/tien-do";
 import { dungDoc } from "@/lib/am";
+import { TEN_SU_KIEN, type LoiApp } from "@/lib/bao-loi";
 import { BaoLoiAm } from "../Loa";
+import { Nut } from "../ui";
 
 const MUC: { href: string; ten: string; Icon: typeof Home; mau: Mau }[] = [
   { href: "/", ten: "Trang chủ", Icon: Home, mau: "lam" },
@@ -43,6 +45,23 @@ function useDemGio() {
   }, []);
 }
 
+/** Lỗi cần người học biết: hiện tới khi họ bấm. */
+function BaoLoiApp() {
+  const [loi, setLoi] = useState<LoiApp | null>(null);
+  useEffect(() => {
+    const f = (e: Event) => setLoi((e as CustomEvent<LoiApp>).detail);
+    window.addEventListener(TEN_SU_KIEN, f);
+    return () => window.removeEventListener(TEN_SU_KIEN, f);
+  }, []);
+  if (!loi) return null;
+  return (
+    <div role="alert" className="fixed inset-x-4 bottom-24 z-50 mx-auto flex max-w-md flex-col gap-3 rounded-2xl border-2 border-do bg-giay p-4 shadow-lg lg:bottom-6">
+      <p>{loi === "tai" ? "Chưa tải được nội dung. Kiểm tra mạng rồi tải lại trang, tiến độ vẫn còn." : "Trình duyệt này không lưu được tiến độ (đang ở chế độ ẩn danh hoặc máy hết bộ nhớ). Vào Hồ sơ bật đồng bộ hoặc tải file sao lưu để khỏi mất."}</p>
+      <div className="flex gap-2">{loi === "tai" && <Nut onClick={() => location.reload()}>Tải lại trang</Nut>}<Nut kieu="phu" onClick={() => setLoi(null)}>Đóng</Nut></div>
+    </div>
+  );
+}
+
 export function Khung({ children }: { children: ReactNode }) {
   const duong = usePathname();
   const [mo, setMo] = useState(false);
@@ -54,6 +73,14 @@ export function Khung({ children }: { children: ReactNode }) {
   useEffect(() => khoiDongDongBo(), []);
   useEffect(() => ganMaVaoDiaChi(), [duong]);
   useEffect(() => dungDoc, [duong]);
+  useEffect(() => {
+    if (!mo) return;
+    const f = (e: KeyboardEvent) => e.key === "Escape" && setMo(false);
+    const cu = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", f);
+    return () => { document.body.style.overflow = cu; window.removeEventListener("keydown", f); };
+  }, [mo]);
   const chuoi = chuoiLienTuc((x) => (d.ngay[x] ?? 0) >= 60, homNay());
   const diem = (
     <p className="flex items-center gap-2 font-bold tabular-nums">
@@ -93,6 +120,7 @@ export function Khung({ children }: { children: ReactNode }) {
       )}
       <main id="noi-dung" className="mx-auto w-full max-w-6xl min-w-0 px-4 pt-6 pb-28 sm:px-6 lg:px-10 lg:pt-9 lg:pb-16">{children}</main>
       <BaoLoiAm />
+      <BaoLoiApp />
       {bao && <p role="status" className="fixed inset-x-4 bottom-24 z-50 mx-auto max-w-md rounded-2xl bg-muc px-5 py-3.5 text-center font-medium text-white shadow-lg lg:bottom-6">{bao}</p>}
       <nav aria-label="Điều hướng nhanh" className="fixed inset-x-0 bottom-0 z-10 grid grid-cols-5 border-t-2 border-vien bg-giay pb-[env(safe-area-inset-bottom)] lg:hidden">
         {MUC.filter((m) => CHAN_TRANG[m.href]).map(({ href, Icon, mau }) => (

@@ -108,13 +108,13 @@ viet | Viết 7–9 câu tả nơi bạn đang ở, có ưu điểm và nhược
 > = | 您家漏水了！ | Nhà ông bị rò nước! | Đúng việc nhưng ông cụ đang ngái ngủ, dễ hoảng. | n3
 > - | 您怎么搞的？我家都成游泳池了！ | Ông làm cái gì thế? Nhà cháu thành bể bơi rồi! | Trách trước khi biết nguyên nhân. | n3
 = n2 | 哎哟，我去看看……水管裂了！这可怎么办，我不会弄啊。 | Ối, để ông xem... ống nước nứt rồi! Làm sao bây giờ, ông không biết sửa.
-> + | 您别着急，先把总开关关上。开关一般在厨房下面，我帮您找。 | Ông đừng lo, mình khóa van tổng trước. Van thường ở dưới bếp, cháu tìm giúp ông. | Xử lý cái gấp nhất và làm cùng ông. | n4
+> + | 您别着急，先把总开关关上。开关一般在厨房水槽下面，我帮您找。 | Ông đừng lo, mình khóa van tổng trước. Van thường ở dưới bồn rửa bát, cháu tìm giúp ông. | Xử lý cái gấp nhất và làm cùng ông. | n4
 > = | 那您给物业打个电话吧。 | Vậy ông gọi ban quản lý đi ạ. | Đúng hướng, nhưng nước vẫn đang chảy. | k2
 = n3 | 你凶什么？我都八十了，大半夜的吓我一跳！ | Cháu quát gì thế? Ông tám mươi rồi, nửa đêm làm ông giật cả mình!
 > + | 对不起大爷，我一着急说话就冲。咱们先看看水管，行吗？ | Cháu xin lỗi ông, cháu cứ cuống là nói năng cộc. Mình xem ống nước trước được không ạ? | Nhận lỗi về giọng điệu, kéo về việc chính. | n2
 > - | 我不管，明天您赔钱！ | Cháu không cần biết, mai ông đền tiền! | Nước vẫn rơi mà tình hàng xóm đã đứt. | k3
 = n4 | 关上了关上了！小伙子，多亏你。你家天花板，明天我找人给你修。 | Khóa được rồi! Cậu trẻ, may có cháu. Trần nhà cháu mai ông gọi người sửa cho.
-> + | 不着急，明天我陪您一起找物业，有公共维修，可能不用您花钱。您早点儿休息。 | Không vội ạ, mai cháu cùng ông tìm ban quản lý, có quỹ sửa chung, có thể ông không phải trả tiền. Ông nghỉ sớm đi ạ. | Lo cả phần của ông, từ nay có một người hàng xóm quý bạn. | k1
+> + | 不着急，明天我陪您一起找物业，要是公共水管，有维修基金，可能不用您花钱。您早点儿休息。 | Không vội ạ, mai cháu cùng ông tìm ban quản lý, nếu là đường ống chung thì có quỹ bảo trì, có thể ông không phải trả tiền. Ông nghỉ sớm đi ạ. | Lo cả phần của ông, từ nay có một người hàng xóm quý bạn. | k1
 > = | 好，那明天见。 | Vâng, mai gặp ông ạ. | Ổn, nhưng ông cụ chắc sẽ thao thức cả đêm vì lo. | k2
 ! k1 | tot | Sáng hôm sau có bát mì trường thọ | Ông cụ mang xuống một bát mì cảm ơn. Hàng xóm gần hơn họ hàng xa, 远亲不如近邻, là vậy.
 ! k2 | vua | Nước ngừng, chuyện tạm xong | Việc gấp được xử lý. Giúp thêm một bước với người già sống một mình sẽ đổi cả mối quan hệ.

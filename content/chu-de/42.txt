@@ -12,7 +12,7 @@
 难忘 | tính từ | khó quên | 难忘的一天 = một ngày khó quên | 那是我最难忘的一个夏天。 | Đó là mùa hè khó quên nhất của tôi. | 忘不了 = không quên được, khẩu ngữ hơn. | thuong
 经历 | danh từ / động từ | trải nghiệm; trải qua | 特别的经历 = trải nghiệm đặc biệt ; 经历过战争 = trải qua chiến tranh | 这段经历改变了我的想法。 | Trải nghiệm này đã thay đổi suy nghĩ của tôi. | 经历 = điều đã trải; 经验 = kinh nghiệm rút ra. | thuong
 第一次 | cụm danh từ | lần đầu tiên | 第一次坐飞机 = lần đầu đi máy bay | 第一次看见雪，我像个孩子一样叫起来。 | Lần đầu thấy tuyết, mình reo lên như trẻ con. | Trải nghiệm đầu luôn là đề tài dễ kể. | thuong
-印象深刻 | cụm cố định | ấn tượng sâu sắc | 给我印象深刻 = để lại cho tôi ấn tượng sâu | 他说的那句话让我印象深刻。 | Câu nói ấy của anh để lại cho tôi ấn tượng sâu sắc. | 第一印象 = ấn tượng đầu tiên. | thuong
+印象深刻 | cụm cố định | ấn tượng sâu sắc | 让我印象深刻 = để lại cho tôi ấn tượng sâu | 他说的那句话让我印象深刻。 | Câu nói ấy của anh để lại cho tôi ấn tượng sâu sắc. | 第一印象 = ấn tượng đầu tiên. | thuong
 冒险 | động từ / danh từ | mạo hiểm | 喜欢冒险 = thích mạo hiểm ; 不值得冒险 = không đáng mạo hiểm | 天黑了还下山，太冒险了。 | Trời tối rồi còn xuống núi, mạo hiểm quá. | 风险 = rủi ro. | thuong
 挑战 | danh từ / động từ | thử thách | 接受挑战 = nhận thử thách ; 挑战自己 = thử thách bản thân | 用中文做报告，对我是个大挑战。 | Thuyết trình bằng tiếng Trung là thử thách lớn với tôi. | 挑 ở đây đọc tiǎo. | thuong
 紧张 | tính từ | hồi hộp, căng thẳng | 紧张得手心出汗 = hồi hộp đến toát mồ hôi tay | 上台以前，我紧张得说不出话来。 | Trước khi lên sân khấu mình hồi hộp đến không nói nên lời. | Cũng nói 时间紧张 = thời gian gấp. | thuong
@@ -56,7 +56,7 @@ A: 怕啊。那时候我刚辞职，也刚分手，觉得自己什么都做不�
 B: 所以想挑战一下自己？ | Nên muốn thử thách bản thân?
 A: 其实是想逃跑。第三天，我走到半山腰，喘不过气，坐在石头上哭。 | Thật ra là muốn trốn chạy. Ngày thứ ba, mình đến lưng chừng núi, thở không nổi, ngồi trên đá mà khóc.
 B: 旁边有人吗？ | Bên cạnh có ai không?
-A: 有一位老奶奶，八十多了，背着孙子的照片往上走。她不会说普通话，就拉着我的手，走一步，停一步。 | Có một bà cụ hơn tám mươi, mang theo ảnh cháu trai mà đi lên. Bà không biết tiếng phổ thông, chỉ nắm tay mình, đi một bước, nghỉ một bước.
+A: 有一位老奶奶，八十多了，带着孙子的照片往上走。她不会说普通话，就拉着我的手，走一步，停一步。 | Có một bà cụ hơn tám mươi, mang theo ảnh cháu trai mà đi lên. Bà không biết tiếng phổ thông, chỉ nắm tay mình, đi một bước, nghỉ một bước.
 B: 你们走到了吗？ | Hai người lên đến nơi không?
 A: 走到了，走了四个小时。我以为看到雪山我会很激动，没想到，我心里特别安静。 | Đến, đi mất bốn tiếng. Mình tưởng thấy núi tuyết sẽ xúc động lắm, không ngờ lòng lại rất yên.
 B: 那你最大的收获是什么？ | Thế điều lớn nhất bạn nhận được là gì?

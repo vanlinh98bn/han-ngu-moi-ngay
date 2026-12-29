@@ -29,5 +29,5 @@ export function NutCham() {
 }
 export function BaoLoiAm() {
   const am = useAm();
-  return am.loi ? <p role="status" className="fixed inset-x-4 bottom-20 z-50 mx-auto max-w-sm rounded-xl bg-muc px-4 py-3 text-center text-white lg:bottom-6">Câu này chưa có tiếng hoặc mạng đang chậm.</p> : null;
+  return am.loi ? <p role="status" className="fixed inset-x-4 bottom-20 z-50 mx-auto max-w-sm rounded-xl bg-muc px-4 py-3 text-center text-white lg:bottom-6">{navigator.onLine ? "Chưa tải được tiếng của câu này. Bấm loa để thử lại." : "Đang mất mạng nên chưa nghe được. Có mạng rồi bấm loa để nghe."}</p> : null;
 }

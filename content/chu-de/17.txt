@@ -102,7 +102,7 @@ tunhien | Bạn bưng đĩa thức ăn ra mời khách. | 第一次做，大家�
 ht | A: 你尝尝，咸淡怎么样？ ## B: ___ | 正好，就是可以再加一点点糖。 / 咸淡很好看。 / 我不认识咸淡。 | 咸淡 = độ mặn; trả lời bằng nhận xét kèm góp ý.
 tl | Bạn cùng phòng muốn học món cơm rang trứng. Hướng dẫn bạn ấy ngắn gọn. | 先把鸡蛋打散，放一点儿盐。锅热了放油，把鸡蛋炒好盛出来。再把剩米饭倒进去，用大火炒，把米饭炒散。最后把鸡蛋倒回去，放点儿葱和酱油，炒匀就能出锅了。记得用昨天的剩饭，新米饭太湿。 | Có trình tự 先/再/最后 ; Dùng đúng câu 把 ; Có một mẹo nhỏ
 viet | Viết 6–8 câu kể một lần nấu ăn thất bại hoặc thành công. | 上个月我第一次下厨请朋友吃饭，照着菜谱做糖醋排骨。看起来很简单，做起来手忙脚乱。我一边切菜一边看手机，结果糖炒糊了，厨房里全是烟。我赶紧关火，打电话问大伟怎么办。他教我换个锅重新炖，最后味道居然还不错。朋友们吃得一块都不剩，我说这是我的独家菜"黑椒排骨"。从那以后，我炒糖的时候再也不接电话了。 | Kể có đầu có cuối ; Dùng ít nhất 4 từ bếp núc của bài ; Có chi tiết vui
-@thucchien 岳母来了 | Mẹ của bạn gái đến chơi. Bạn xung phong nấu bữa trưa. Bà đứng ở cửa bếp, khoanh tay nhìn. | Bạn, người yêu của con gái bà | 阿姨, nấu ăn rất giỏi và hay góp ý | Có bữa cơm ngon và được bà quý
+@thucchien 准岳母来了 | Mẹ của bạn gái đến chơi. Bạn xung phong nấu bữa trưa. Bà đứng ở cửa bếp, khoanh tay nhìn. | Bạn, người yêu của con gái bà | 阿姨, nấu ăn rất giỏi và hay góp ý | Có bữa cơm ngon và được bà quý
 = n1 | 小伙子，你这个土豆丝，切得比筷子还粗啊。 | Cậu này, khoai tây thái sợi mà to hơn cả đũa thế.
 > + | 阿姨，我刀工不行，正想跟您请教呢，怎么才能切得又快又细？ | Cô ơi, tay dao cháu kém, đang muốn hỏi cô, làm sao thái vừa nhanh vừa nhỏ ạ? | Nhận điểm yếu và nhờ dạy, người giỏi nấu nào cũng thích. | n2
 > = | 哈哈，粗的好，有嚼劲。 | Ha ha, to cũng hay, nhai sướng ạ. | Vui, nhưng bà đang nói nghiêm túc một nửa. | n3

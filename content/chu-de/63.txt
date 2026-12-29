@@ -75,7 +75,7 @@ B: 记什么记，陪我下盘棋。旁观者清，下棋也一样。 | Ghi gì 
 - thuong | 你说得对，不过我想先自己试试。 | Bạn nói đúng, nhưng mình muốn tự thử trước. | Bạn bè.
 - thanmat | 知道啦，妈！ | Biết rồi mà, mẹ! | Trêu bạn hay khuyên.
 @nguphap
-= 不妨 + V | Thử V xem, V cũng không hại gì | Lời khuyên lịch sự. Đứng sau chủ ngữ; không dùng để nói về ý định của mình.
+= 不妨 + V | Thử V xem, V cũng không hại gì | Lời khuyên lịch sự. Đứng sau chủ ngữ, thường dùng để gợi ý cho người khác. Với 我 chỉ hay gặp trong cụm như 我不妨直说 (tôi cứ nói thẳng).
 + 你不妨换个角度想想。 | Bạn thử nghĩ từ góc khác xem.
 + 大家不妨先看看材料。 | Mọi người cứ xem tài liệu trước.
 x 我不妨吃饭了。 | 我去吃饭了。 | 不妨 dùng gợi ý cho người khác, không báo việc mình làm.
@@ -103,7 +103,7 @@ viet | Viết 6–8 câu về lời khuyên hay nhất bạn từng nhận. | �
 > + | 你先跟我说说，拍电影这件事，你是什么时候开始喜欢的？ | Kể chị nghe đã, chuyện làm phim em bắt đầu thích từ khi nào? | Nghe câu chuyện trước khi chọn phe. | n2
 > = | 我觉得应该听自己的。 | Chị nghĩ nên nghe mình. | Em mừng, nhưng đó là câu trả lời của bạn, không phải của em. | n3
 > - | 学电影能赚钱吗？ | Học làm phim kiếm được tiền không? | Em vừa có thêm một phụ huynh nữa. | k3
-= n2 | 初二，我用奶奶的手机拍了她包粽子，她去世以后，全家看了一百遍。 | Hồi lớp tám, em lấy điện thoại của bà quay bà gói bánh chưng, sau khi bà mất, cả nhà xem trăm lần.
+= n2 | 初二，我用奶奶的手机拍了她包粽子，她去世以后，全家看了一百遍。 | Hồi lớp tám, em lấy điện thoại của bà quay bà gói bánh ú, sau khi bà mất, cả nhà xem trăm lần.
 > + | 这个故事，你跟爸妈讲过吗？你不妨从这儿开始说。 | Chuyện này em kể với bố mẹ chưa? Em thử bắt đầu từ đây xem. | Cho em lời mở đầu mạnh nhất: của chính em. | n4
 > = | 真好，那你就学电影吧。 | Hay quá, thế em học làm phim đi. | Xúc động, nhưng em vẫn chưa biết nói sao với bố mẹ. | k2
 = n3 | 真的？那你帮我跟我爸说！ | Thật ạ? Thế chị nói với bố em giúp!

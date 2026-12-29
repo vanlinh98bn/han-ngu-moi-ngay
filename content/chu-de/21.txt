@@ -33,7 +33,7 @@
 你别挂电话，告诉我你周围有什么。 | Đừng cúp máy, nói xem quanh bạn có gì. | Đón bạn bị lạc. | Câu cố định | 你站着别动，我去找你。 = Đứng yên đấy, mình ra tìm bạn. ; 发个定位给我。 = Gửi định vị cho mình. | 发定位 = gửi vị trí. Bây giờ hầu như ai cũng dùng.
 我好像走反了。 | Hình như tôi đi ngược hướng rồi. | Nhận ra đi sai. | 走反 đổi thành 走错, 走过头 | 导航让我往河里走。 = Chỉ đường bảo tôi đi xuống sông. ; 刚才那个路口应该右拐。 = Ngã tư vừa nãy đáng ra phải rẽ phải. | V反, V错, V过头 là các bổ ngữ kết quả của việc lạc đường.
 就在前面，拐过去就是。 | Ngay phía trước, rẽ qua là tới. | Chỉ nơi gần. | Câu cố định | 过了马路就到。 = Qua đường là đến. ; 你都走到门口了！ = Bạn đi đến tận cửa rồi! | 就 cho thấy rất gần, người nghe yên tâm.
-不远，走路十来分钟。 | Không xa, đi bộ mười mấy phút. | Ước lượng thời gian. | 十来分钟 | 有点儿远，打车吧。 = Hơi xa, gọi xe đi. ; 坐两站地铁就到。 = Đi hai ga tàu điện là đến. | 十来 = khoảng mười, có thể hơn một chút.
+不远，走路十来分钟。 | Không xa, đi bộ khoảng mười phút. | Ước lượng thời gian. | 十来分钟 | 有点儿远，打车吧。 = Hơi xa, gọi xe đi. ; 坐两站地铁就到。 = Đi hai ga tàu điện là đến. | 十来 = khoảng mười, có thể hơn một chút.
 太谢谢您了，要不是您，我还在这儿转圈呢。 | Cảm ơn bác nhiều, không có bác chắc cháu còn đi lòng vòng ở đây. | Cảm ơn người chỉ đường. | Câu cố định | 麻烦您了，我明白了。 = Phiền bác quá, cháu hiểu rồi. ; 您慢点儿。 = Bác đi thong thả ạ. | 转圈 = đi vòng tròn. Thêm chi tiết làm lời cảm ơn chân thật.
 @hoithoai 胡同里的大爷 | Ông cụ trong ngõ | A Linh lạc trong ngõ Bắc Kinh, điện thoại sắp hết pin. | 阿玲, đang lạc | 大爷, ông cụ ngồi trước cửa
 A: 大爷您好，请问去后海怎么走？ | Chào ông ạ, xin hỏi đi Hậu Hải thế nào?
@@ -43,7 +43,7 @@ B: 导航哪有我清楚？我在这儿住了七十年了。你往回走，出�
 A: 大爷，往东是……左还是右？我方向感特别差。 | Ông ơi, phía đông là... trái hay phải ạ? Cháu mù đường lắm.
 B: 哈哈，南方来的吧？出去往右拐，一直走，过一个红绿灯，看见一座小石桥就到了。 | Ha ha, từ miền Nam đến phải không? Ra ngoài rẽ phải, đi thẳng, qua một đèn đỏ, thấy cây cầu đá nhỏ là đến.
 A: 出胡同右拐，直走，过红绿灯，看见石桥。对吗？ | Ra ngõ rẽ phải, đi thẳng, qua đèn đỏ, thấy cầu đá. Đúng không ạ?
-B: 对喽！也就十来分钟。拐角有家卖糖葫芦的，闻着香味儿走都丢不了。 | Đúng rồi! Cũng chỉ mười mấy phút. Góc phố có hàng bán kẹo hồ lô, cứ theo mùi thơm mà đi cũng không lạc được.
+B: 对喽！也就十来分钟。拐角有家卖糖葫芦的，闻着香味儿走都丢不了。 | Đúng rồi! Cũng chỉ khoảng mười phút. Góc phố có hàng bán kẹo hồ lô, cứ theo mùi thơm mà đi cũng không lạc được.
 A: 太谢谢您了，要不是您，我还在这儿转圈呢。 | Cảm ơn ông nhiều ạ, không có ông cháu còn đi lòng vòng ở đây.
 B: 没事儿，慢点儿走，别光看手机。 | Không có gì, đi từ từ, đừng chỉ nhìn điện thoại.
 * 左还是右 | Người phương Bắc chỉ đường bằng đông tây nam bắc. Hỏi lại trái hay phải là chuyện bình thường.
@@ -86,7 +86,7 @@ x 你走往前。 | 你往前走。 | 往 + hướng luôn đứng trước đ�
 = 过了 + 地点 + 就 / 再… | Qua… là / rồi… | Lấy mốc đã đi qua để nói bước tiếp. 就 nhấn "là tới ngay", 再 nêu bước kế.
 + 过了桥就是我家。 | Qua cầu là nhà tôi.
 + 过了红绿灯再往右拐。 | Qua đèn đỏ rồi mới rẽ phải.
-x 过桥了后你右拐。 | 过了桥右拐。 | 了 đứng ngay sau 过; thêm 后 là thừa.
+x 过桥了后你右拐。 | 过了桥右拐。 | 了 đứng ngay sau 过, không đứng sau 桥. Nói 过了桥 là đủ, không cần 后.
 = 要不是…（，）就 / 还… | Nếu không nhờ… thì đã… | Giả định ngược với thực tế, thường để cảm ơn hoặc thở phào.
 + 要不是你提醒，我就坐过站了。 | Không có bạn nhắc là mình đi quá bến rồi.
 + 要不是导航没电，我早就到了。 | Nếu không phải chỉ đường hết pin thì tôi đến từ lâu rồi.

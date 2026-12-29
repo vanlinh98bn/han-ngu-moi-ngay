@@ -90,7 +90,7 @@ x 不打电话吧，我想她又。 | 不打电话吧，又想她。 | 又 là p
 = 是 + 人 + V + 的 | Nhấn vào "ai" là người đã làm | Dùng cho việc đã xảy ra: 是外婆带大的, 是我哥拍的. Người làm đứng ngay trước động từ.
 + 这张照片是我哥拍的。 | Tấm ảnh này là anh tôi chụp.
 + 我是爷爷奶奶带大的。 | Tôi do ông bà nội nuôi lớn.
-x 我被外婆带大。 | 我是外婆带大的。 | Người Việt hay dịch "được bà nuôi" bằng 被, nhưng 被 thường gợi việc không may. Chuyện nuôi nấng dùng 是…的.
+x 我是外婆带大。 | 我是外婆带大的。 | Đã có 是 nhấn vào người làm thì cuối câu phải có 的. "Được bà nuôi lớn" thường nói 是…带大的; 被外婆带大 cũng gặp nhưng ít dùng trong lời nói.
 @baitap
 chon | 我爸生病以后，妈妈就成了家里的___。 | 顶梁柱 / 独生女 / 亲戚 / 老两口 | 顶梁柱 = trụ cột gia đình.
 chon | 我跟弟弟经常___，不过一会儿就好了。 | 闹别扭 / 团聚 / 退休 / 排行 | 闹别扭 = giận dỗi, hục hặc chuyện nhỏ.

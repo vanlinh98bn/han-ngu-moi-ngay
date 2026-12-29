@@ -83,10 +83,10 @@ B: 我又感动又生气……行吧，为了我，你也是操碎了心。 | M�
 + 现在改还来得及。 | Giờ sửa vẫn còn kịp.
 + 早上来不及吃饭，我就买个包子。 | Sáng không kịp ăn thì tôi mua cái bánh bao.
 x 我吃早饭来不及。 | 我来不及吃早饭。 | Động từ đứng sau 来不及, ngược với trật tự "ăn sáng không kịp" của tiếng Việt.
-= 动词 + 到 + 时间 | Dời, kéo dài đến lúc nào | 改到, 推迟到, 提前到, 等到, 忙到 + thời điểm. 到 là bắt buộc trước mốc thời gian mới.
+= 动词 + 到 + 时间 | Dời, kéo dài đến lúc nào | 改到, 推迟到, 提前到, 等到, 忙到 + thời điểm. 到 dẫn ra mốc thời gian mới.
 + 考试提前到这个星期五了。 | Kỳ thi đẩy sớm lên thứ Sáu tuần này.
 + 昨天我们聊到半夜。 | Hôm qua chúng tôi nói chuyện đến nửa đêm.
-x 会议改明天下午。 | 会议改到明天下午。 | Thiếu 到 thì câu nghe như "sửa buổi chiều mai".
+x 会议改明天下午。 | 会议改到明天下午。 | Báo giờ mới thì nên nói đủ 改到. Trong khẩu ngữ nhanh có khi nghe 改明天, nhưng người học cứ dùng 改到 là chắc chắn đúng.
 = 再不……就……(了) | Còn không… nữa là… | Cảnh báo, thúc giục: nếu tiếp tục không làm thì hậu quả xảy ra. Vế sau thường có 了.
 + 再不走就赶不上末班车了。 | Còn không đi là lỡ chuyến cuối đấy.
 + 你再不回信，客户就生气了。 | Bạn còn không trả lời là khách giận đấy.

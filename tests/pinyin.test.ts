@@ -27,3 +27,25 @@ const MAU: [string, string][] = [
   ["他是因为数据错了。", "wèi"], ["中文说得这么溜。", "liù"], ["加个微信呗。", "bei"], ["好嘞！", "lei"], ["来啦？", "la"],
 ];
 for (const [cau, doc] of MAU) test(`phiên âm: ${cau}`, () => assert.ok(phienAm(cau).split(/[\s，。？！]+/).includes(doc), phienAm(cau)));
+
+// Pinyin hiện ra phải ghi 不 và 一 đúng như giọng đọc.
+const BIEN_DIEU: [string, string][] = [
+  ["不是。", "bú shì"], ["不好。", "bù hǎo"], ["是不是？", "shì bu shì"], ["对不起。", "duì bu qǐ"], ["差不多。", "chà bu duō"], ["不！", "bù"],
+  ["等一下。", "děng yí xià"], ["一起走。", "yì qǐ zǒu"], ["看一看。", "kàn yi kàn"], ["第一次。", "dì yī cì"], ["星期一上午。", "xīng qī yī shàng wǔ"], ["一个人。", "yí ge rén"], ["万一下雨呢？", "wàn yī xià yǔ ne"], ["一月一号。", "yī yuè yī hào"],
+];
+for (const [cau, doc] of BIEN_DIEU) test(`biến điệu: ${cau}`, () => assert.equal(phienAm(cau).replace(/[。？！]/g, "").trim().replace("yí gè", "yí ge"), doc));
+
+// Rà lần hai: những chữ từng ghi sai âm hoặc sai thanh nhẹ.
+const RA_SOAT: [string, string][] = [
+  ["真舍不得。", "zhēn shě bu de"], ["待会儿见。", "dāi huì er jiàn"], ["心里踏实。", "xīn lǐ tā shi"], ["奔四的人。", "bèn sì de rén"], ["洗发水", "xǐ fà shuǐ"],
+  ["容易掉色。", "róng yì diào shǎi"], ["发生意外。", "fā shēng yì wài"], ["做生意。", "zuò shēng yi"], ["我朋友。", "wǒ péng you"], ["落", "là"],
+  ["很相似。", "hěn xiāng sì"], ["我再转转。", "wǒ zài zhuàn zhuan"], ["我想想。", "wǒ xiǎng xiang"], ["试试看。", "shì shi kàn"], ["他大学学的。", "tā dà xué xué de"], ["看一看。", "kàn yi kàn"],
+  // 过 đã từng trải qua đọc nhẹ, 过 nghĩa "qua, vượt" giữ thanh 4.
+  ["我去过越南。", "wǒ qù guo yuè nán"], ["没吃过。", "méi chī guo"], ["他准时过几次？", "tā zhǔn shí guo jǐ cì"], ["坐过站了。", "zuò guò zhàn le"], ["别难过。", "bié nán guò"], ["你过来。", "nǐ guò lái"], ["超过一百。", "chāo guò yì bǎi"],
+  // 个 sau động từ đọc nhẹ, sau số đếm giữ thanh 4.
+  ["加个微信。", "jiā ge wēi xìn"], ["雨下个不停。", "yǔ xià ge bù tíng"], ["找个人聊。", "zhǎo ge rén liáo"], ["下个月。", "xià gè yuè"], ["三个人。", "sān gè rén"], ["高个子。", "gāo gè zi"],
+  // Đối chiếu với CC-CEDICT và danh sách từ bắt buộc đọc nhẹ.
+  ["谢谢。", "xiè xie"], ["买东西。", "mǎi dōng xi"], ["什么地方。", "shén me dì fang"], ["喝茶还是喝咖啡？", "hē chá hái shi hē kā fēi"], ["一言为定。", "yì yán wéi dìng"], ["五脏俱全。", "wǔ zàng jù quán"], ["切莫放弃。", "qiè mò fàng qì"],
+  ["创可贴。", "chuāng kě tiē"], ["哪儿受得了？", "nǎ er shòu de liǎo"], ["回不了家。", "huí bù liǎo jiā"], ["高兴得不得了。", "gāo xìng de bù dé liǎo"], ["借过一下。", "jiè guò yí xià"], ["大方向。", "dà fāng xiàng"], ["他很大方。", "tā hěn dà fang"], ["不了不了。", "bù le bù le"],
+];
+for (const [cau, doc] of RA_SOAT) test(`rà soát: ${cau}`, () => assert.equal(phienAm(cau).replace(/[。？！]/g, "").trim(), doc));

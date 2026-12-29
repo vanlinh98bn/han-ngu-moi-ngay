@@ -11,7 +11,7 @@ Lô hàng đến muộn ba ngày. Khách hỏi, sếp hỏi, kho cũng hỏi. Ai
 @tuvung
 原因 | danh từ | nguyên nhân | 主要原因 = nguyên nhân chính ; 找原因 = tìm nguyên nhân | 先别怪谁，咱们找找原因。 | Khoan trách ai, mình tìm nguyên nhân đã. | 原因是… hoặc …的原因是…, không nói 原因因为. | thuong
 结果 | danh từ / liên từ | kết quả; rốt cuộc | 检查结果 = kết quả kiểm tra | 结果还没出来，别自己吓自己。 | Kết quả chưa có, đừng tự dọa mình. | Đứng đầu câu kể: "rốt cuộc thì". | thuong
-导致 | động từ | dẫn đến (điều xấu) | 导致失败 = dẫn đến thất bại | 一个小数点导致了五万块的损失。 | Một dấu thập phân dẫn đến tổn thất năm vạn. | Chỉ dùng với kết quả xấu. | thuong
+导致 | động từ | dẫn đến (điều xấu) | 导致失败 = dẫn đến thất bại | 一个小数点导致了五万块的损失。 | Một dấu thập phân dẫn đến tổn thất năm vạn. | Hầu như chỉ dùng với kết quả xấu. | thuong
 造成 | động từ | gây ra | 造成影响 = gây ảnh hưởng ; 造成麻烦 = gây phiền | 给您造成不便，非常抱歉。 | Gây bất tiện cho anh, vô cùng xin lỗi. | 造成 + danh từ; 导致 đi được với cả câu. | thuong
 影响 | động từ / danh từ | ảnh hưởng | 影响睡眠 = ảnh hưởng giấc ngủ ; 对我影响很大 = ảnh hưởng lớn đến tôi | 楼上装修，影响我休息。 | Tầng trên sửa nhà, ảnh hưởng mình nghỉ ngơi. | Là động từ thì đi thẳng với tân ngữ: 影响我. | thuong
 由于 | giới từ / liên từ | do, bởi | 由于天气原因 = do thời tiết | 由于大雾，高速公路关闭了。 | Do sương mù dày, đường cao tốc đóng. | Trang trọng; khẩu ngữ dùng 因为. | trong
@@ -40,7 +40,7 @@ A: 这是怎么回事？我走的时候好好的，回来就成这样了。 | Ch
 B: 可能是……烤箱出了故障？ | Có lẽ là... lò nướng trục trặc?
 A: 烤箱上个月才买的。你是不是开过门？ | Lò mới mua tháng trước. Em có mở cửa lò không?
 B: 就开了一下，想看看熟了没有。 | Em mở có tí thôi, muốn xem chín chưa.
-A: 难怪！一开门，里面温度就下来了，蛋糕当然起不来。 | Thảo nào! Mở cửa là nhiệt bên trong tụt xuống, bánh đương nhiên không nở.
+A: 难怪！一开门，里面温度就下来了，蛋糕当然发不起来。 | Thảo nào! Mở cửa là nhiệt bên trong tụt xuống, bánh đương nhiên không nở.
 B: 啊？一下也会造成这么大的影响？ | Hả? Mở một tí mà cũng gây ảnh hưởng lớn thế?
 A: 关键是前二十分钟，一下都不能开。 | Mấu chốt là hai mươi phút đầu, một tí cũng không được mở.
 B: 对不起……我之所以打开，是因为太香了。 | Xin lỗi... sở dĩ em mở là vì thơm quá.

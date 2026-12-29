@@ -84,7 +84,7 @@ B: 下次东西多，您就走收银台，比自助结账快。 | Lần sau nhi�
 + 趁超市还没关门，赶紧去买点儿牛奶。 | Tranh thủ siêu thị chưa đóng cửa, mau đi mua ít sữa.
 x 趁打折的时候了，我买两包。 | 趁打折，我买了两包。 | 趁 đã mang nghĩa "nhân lúc", không cần 的时候了 phía sau.
 = V + 不出来 / 得出来 | Làm (không) ra kết quả | Chỉ việc nhận ra, đưa ra được hay không: 扫不出来, 看不出来, 想不出来, 说不出来.
-+ 价格我看不出来，字太小了。 | Giá tôi không nhìn ra, chữ nhỏ quá.
++ 这是什么水果？我看不出来。 | Đây là quả gì? Tôi nhìn không ra.
 + 你尝得出来这是什么吗？ | Bạn nếm ra được đây là gì không?
 x 我不能扫出来这个。 | 这个我扫不出来。 | Nói thử mà không có kết quả thì dùng 扫不出来, không dùng 不能.
 = 一 + lượng từ + danh từ (đồ siêu thị) | Lượng từ theo cách đóng gói | 盒 hộp, 袋 túi, 瓶 chai, 包 gói, 箱 thùng, 桶 can, 块 bánh (xà phòng), 卷 cuộn, 把 bó.

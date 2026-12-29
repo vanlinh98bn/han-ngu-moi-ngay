@@ -38,17 +38,23 @@ Không sửa tay trong `src/data`, vì lần đóng gói sau sẽ ghi đè. Sau 
 
 ## Giọng đọc
 
-File tiếng nằm trong `public/am`, tên suy ra từ chính câu chữ. Sửa một câu tiếng Trung thì câu đó cần tạo tiếng lại:
+File tiếng nằm trong `public/am`, tên suy ra từ chính câu chữ. `scripts/giong/doc-theo.json` ghi mỗi file được đọc theo pinyin nào, và `npm test` báo lỗi nếu có câu thiếu tiếng hoặc tiếng đọc theo pinyin cũ.
+
+Sửa câu chữ hoặc pinyin xong thì tạo tiếng lại:
 
 ```
-npm run tieng              # tạo mọi file còn thiếu, dừng rồi chạy lại sẽ làm tiếp
-npm run tieng -- 1 10      # chỉ các bài 1 đến 10
-node scripts/giong/nghe-lai.mjs 40   # máy nghe lại 40 câu ngẫu nhiên, báo câu nghe lệch
+npm run noi-dung
+npm run tieng                          # xuất câu cần tạo ra .giong/kho/cau.json
+# đẩy .giong/kho lên kho tao-tieng, chạy "tao-tieng-2", tải kết quả về
+npm run tieng -- nhap <thư mục tải về>
 ```
 
-Bộ giọng đặt trong `.giong` (không đưa lên mạng), chạy ngay trên máy, không tốn tiền. Cách đọc lấy theo pinyin đã rà của app.
-Giọng nữ: mô hình Matcha học từ bộ ghi âm Baker, **chỉ được dùng phi thương mại**. Giọng nam: Piper "chaowen", CC0.
-Muốn bán app thì phải thay giọng nữ. Sau khi tạo tiếng, khởi động lại `npm run start` để máy chủ thấy file mới.
+Mỗi câu được đọc thử tối đa 10 lần, hai máy nghe (SenseVoice, Paraformer) chấm, giữ bản khớp pinyin nhất.
+
+- Khoảng 500 từ đơn do người Trung Quốc đọc: [Audio-CMN](https://github.com/hugolpz/audio-cmn), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez, CC BY-SA 4.0. Bản trong app đã cắt lặng và chỉnh độ to, giữ cùng giấy phép.
+- Còn lại: [Kokoro v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh), Apache 2.0.
+
+Cả hai đều cho dùng thương mại, miễn là giữ phần ghi tên ở trang Hồ sơ.
 
 ## Kiểm tra
 

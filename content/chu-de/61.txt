@@ -40,7 +40,7 @@ A: 这些碗放了两天了，你就看不见吗？ | Bát để hai ngày rồi
 B: 我这两天在改稿子！你上个月没倒垃圾，我说什么了吗？ | Hai hôm nay mình sửa bản thảo! Tháng trước bạn không đổ rác, mình có nói gì đâu?
 A: 你别翻旧账！说碗呢！ | Bạn đừng lôi chuyện cũ! Đang nói chuyện bát!
 B: 你这是什么口气？跟我妈似的！ | Giọng gì thế? Y như mẹ mình!
-A: ……停。再说下去，我就要说气话了。我们都冷静十分钟，好不好？ | ... Dừng. Nói nữa là mình nói bậy mất. Cả hai bình tĩnh mười phút nhé?
+A: ……停。再说下去，我就要说气话了。我们都冷静十分钟，好不好？ | ... Dừng. Nói nữa là mình buột ra lời nóng giận mất. Cả hai bình tĩnh mười phút nhé?
 B: ……好。 | ... Được.
 A: （十分钟以后）我生气的不是碗，是我觉得家里的事只有我一个人在管。 | (Mười phút sau) Mình giận không phải vì bát, mà vì thấy việc nhà chỉ có mình lo.
 B: 对不起，我一忙就什么都看不见。以后忙的时候我先跟你说一声。碗我现在洗，你别较真儿洗得干不干净就行。 | Xin lỗi, cứ bận là mình chẳng thấy gì. Từ nay lúc bận mình sẽ nói trước. Giờ mình rửa bát, bạn đừng chấp sạch hay không là được.
@@ -110,7 +110,7 @@ viet | Viết 6–8 câu về một lần cãi nhau và cách kết thúc. | 去
 > + | 四次。每热一次，我就给你打一个电话。我很担心。 | Bốn lần. Mỗi lần hâm em lại gọi cho anh một cuộc. Em lo lắm. | Chi tiết thật nói thay lời trách. | n2
 > - | 你还知道问？ | Anh còn biết hỏi cơ à? | Câu mỉa làm nguội cả bữa cơm. | k3
 = n4 | 行。我把你的号码写在本子上，手机没电也能打。 | Được. Anh ghi số em vào sổ, hết pin cũng gọi được.
-> + | 谢谢你。来，这次的菜，热了第五次。 | Cảm ơn anh. Nào, món này hâm lần thứ năm rồi. | Kết bằng một câu đùa nhỏ. | k1
+> + | 谢谢你。来，吃吧，这是第五次热了。 | Cảm ơn anh. Nào, ăn đi, đây là lần hâm thứ năm rồi. | Kết bằng một câu đùa nhỏ. | k1
 > = | 这还差不多。 | Thế còn nghe được. | Vui, hơi trên cơ. | k2
 ! k1 | tot | Cuốn sổ có đúng một số điện thoại | Bạn nói nỗi sợ thay vì nói lỗi. Cuộc cãi nhau hóa thành một lời hẹn.
 ! k2 | vua | Đêm yên, chuyện còn dang dở | Không to tiếng là tốt. Thêm một thỏa thuận cụ thể thì lần sau khỏi hâm cơm.

@@ -35,7 +35,7 @@
 对了，你上次说的那本书叫什么？ | À này, cuốn sách lần trước bạn nói tên gì nhỉ? | Lái chuyện. | 那本书叫什么 | 对了，菜怎么还没来？ = À, sao món chưa ra nhỉ? ; 哎，你们看外面！ = Ơ, mọi người nhìn ngoài kia! | 对了 mở đề tài mới rất tự nhiên.
 谢谢你刚才替我解围。 | Cảm ơn bạn lúc nãy giải vây cho mình. | Sau đó. | Câu cố định | 我当时脑子一片空白。 = Lúc đó đầu mình trống rỗng. ; 下次换我救你。 = Lần sau đến lượt mình cứu bạn. | 一片空白 = trắng xóa, trống không.
 过几年再想，就是个笑话了。 | Vài năm nữa nghĩ lại chỉ là chuyện cười. | An ủi. | Câu cố định | 别人早就忘了，只有你还记得。 = Người ta quên lâu rồi, chỉ mình bạn còn nhớ. ; 谁没丢过脸啊？ = Ai mà chưa từng mất mặt? | Đúng thật: người ta bận nhớ chuyện ngượng của họ.
-@hoithoai 您女儿多大了 | Con gái anh mấy tuổi rồi | Siêu thị cuối tuần. A Minh bị một chú vỗ vai rất mạnh. | 大叔 | 阿明
+@hoithoai 你女儿多大了 | Con gái cháu mấy tuổi rồi | Siêu thị cuối tuần. A Minh bị một chú vỗ vai rất mạnh. | 大叔 | 阿明
 A: 哎呀，好久不见！你女儿多大了？ | Ôi, lâu quá không gặp! Con gái cháu mấy tuổi rồi?
 B: ……啊，您好！真不好意思，您看着特别面熟，我一下子想不起来了。 | ... A, cháu chào chú! Ngại quá, trông chú rất quen, cháu chợt không nhớ ra.
 A: 我老张啊！咱们一起钓过鱼！ | Lão Trương đây! Mình từng đi câu với nhau mà!
@@ -43,9 +43,9 @@ B: 张叔叔……可是我不会钓鱼，我也还没结婚。 | Chú Trương.
 A: 你不是小李？……糟了，我认错人了！真丢脸！ | Cháu không phải Tiểu Lý à? ... Chết, chú nhầm người! Xấu hổ quá!
 B: 没事儿没事儿，我上个星期还对着一个陌生人喊"妈"呢。 | Không sao không sao, tuần trước cháu còn gọi một người lạ là "mẹ" cơ.
 A: 哈哈哈！小伙子，你真会替人解围。要不咱们加个微信，下次真的去钓鱼？ | Ha ha ha! Cậu này khéo gỡ cho người ta thật. Hay kết bạn WeChat, lần sau đi câu thật?
-B: 好啊，那我也算认识您了，下次您就没认错。 | Vâng, thế là cháu cũng quen chú rồi, lần sau chú không nhầm nữa.
+B: 好啊，那我也算认识您了，下次您就不算认错人了。 | Vâng, thế là cháu cũng quen chú rồi, lần sau chú không bị tính là nhầm người nữa.
 * 我上个星期还对着一个陌生人喊"妈"呢 | Kể chuyện ngượng của mình để người kia hết ngượng.
-* 下次您就没认错 | Biến một phút nhầm thành một mối quen.
+* 下次您就不算认错人了 | Biến một phút nhầm thành một mối quen.
 @hoithoai 惊喜说漏嘴了 | Lộ mất bất ngờ | Sinh nhật bí mật cho Tiểu Lộc là tối nay. Đại Vĩ gặp Tiểu Lộc trước cửa hàng bánh. | 大伟 | 小鹿
 A: 小鹿！你怎么在这儿？我来买……面包。 | Tiểu Lộc! Sao bạn ở đây? Mình đến mua... bánh mì.
 B: 这么大的盒子，装面包？ | Cái hộp to thế này đựng bánh mì?
@@ -97,7 +97,7 @@ tv | 别人早就忘了，只有你还记得。 | Người ta quên lâu rồi, 
 tunhien | Khách làm vỡ cốc nhà bạn, đỏ bừng mặt. | 没事儿没事儿，碎碎平安！没伤到手吧？ / 那个杯子是我奶奶留下的。 / 五十块，微信还是现金？ | Lo cho người trước, cốc để sau.
 ht | A: 哎，你什么时候生？恭喜啊！ (bạn không mang thai) ## B: ___ | 哈哈，是火锅的，不是孩子的，吃多了。 / 你眼睛有问题吗？ / 下个月五号。 | Tự trào cho cả hai cùng thoát.
 tl | Kể một tình huống ngượng nhất của bạn và cách bạn thoát (4–6 câu). | 有一次开会，我的手机突然响了，声音特别大，是一首儿童歌。二十个人都看着我，我脸红得像番茄。关也不是，接也不是，因为是老板打来的，可是老板就坐在我对面！原来他坐到了自己的手机上。我举起手机说："老板，您找我？"全场都笑了，他笑得最厉害。 | Có tình huống ; Có phản ứng ; Có tiếng cười
-viet | Viết 6–8 câu về một lần ai đó cứu bạn khỏi tình thế khó xử. | 我刚学中文的时候，第一次去朋友家吃饭。我想夸他妈妈做的菜好吃，结果紧张得说成了"阿姨，您很好吃"。桌子上一下子安静了，我想找个地洞。这时候，朋友的爷爷放下筷子，若无其事地说："她年轻的时候更好吃，我是说，她做的菜。"大家都笑了，阿姨笑得眼泪都出来了。后来每次去他们家，爷爷都要问我一句："今天阿姨好吃吗？" | Có lỗi nói ; Có người gỡ ; Kết vui
+viet | Viết 6–8 câu về một lần ai đó cứu bạn khỏi tình thế khó xử. | 我刚学中文的时候，第一次去朋友家吃饭。我想夸他妈妈做的菜好吃，结果紧张得说成了"阿姨，您很好吃"。桌子上一下子安静了，我想找个地洞。这时候，朋友的爷爷放下筷子，若无其事地说："听见了吧？人家夸你的菜呢，还不快去再炒一个！"大家都笑了，阿姨笑得眼泪都出来了。后来每次去他们家，我都先深呼吸，再慢慢说："阿姨，您做的菜很好吃。" | Có lỗi nói ; Có người gỡ ; Kết vui
 @thucchien 发错群的消息 | Bạn định than với bạn thân: "Tiệc cuối năm chán quá, muốn về ngủ". Tin nhắn vừa bay vào nhóm toàn công ty, có cả chị trưởng ban tổ chức. Đã quá giờ thu hồi. | Bạn | 林姐, trưởng ban tổ chức | Gỡ tình thế và giữ thể diện cho cả hai
 = n1 | 哈哈，看来我们的晚会让你想睡觉了？ | Ha ha, xem ra bữa tiệc của bọn chị làm em buồn ngủ?
 > + | 林姐，丢脸丢到全公司了！是我今天太累，跟晚会没关系，对不起！ | Chị Lâm, em mất mặt toàn công ty rồi! Tại hôm nay em mệt quá, không liên quan tới bữa tiệc, em xin lỗi! | Nhận nhanh, tự trào, tách lỗi khỏi công sức của chị. | n2

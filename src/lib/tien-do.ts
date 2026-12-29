@@ -73,7 +73,7 @@ export type TrangThai = "chua" | "dang" | "xong";
 export const soPhanXong = (d: TienDo, ma: string) => Object.keys(d.bai[ma]?.phan ?? {}).length;
 export const trangThai = (d: TienDo, ma: string): TrangThai => {
   const n = soPhanXong(d, ma);
-  return n >= 6 ? "xong" : n > 0 ? "dang" : "chua";
+  return n >= 6 ? "xong" : n > 0 || Object.keys(d.bai[ma]?.chang ?? {}).length ? "dang" : "chua";
 };
 export const TEN_TRANG_THAI: Record<TrangThai, string> = { chua: "Chưa học", dang: "Đang học", xong: "Hoàn thành" };
 export const phanKeTiep = (d: TienDo, ma: string) => [1, 2, 3, 4, 5, 6].find((p) => !d.bai[ma]?.phan[p]) ?? 1;

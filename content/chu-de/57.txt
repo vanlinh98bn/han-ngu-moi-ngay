@@ -51,7 +51,7 @@ A: 小林！你换工作以后都没消息，适应了吗？ | Tiểu Lâm! Đ�
 B: 头一个月有新鲜感，第二个月天天想家，第三个月我差点儿买票回去。 | Tháng đầu cái gì cũng lạ, tháng thứ hai ngày nào cũng nhớ nhà, tháng thứ ba suýt mua vé về.
 A: 那现在呢？ | Thế giờ?
 B: 越来越好了。楼下卖菜的阿姨认识我了，每次多给我一把葱。 | Ngày càng ổn. Cô bán rau dưới nhà quen mặt mình rồi, lần nào cũng cho thêm nắm hành.
-A: 有人多给你葱，就算落地了。 | Có người cho thêm hành là coi như đáp đất rồi.
+A: 有人多给你葱，就算扎下根了。 | Có người cho thêm hành là coi như bén rễ rồi.
 B: 哈哈，对！不过上周我回老公司附近，一个熟人都没碰到，有点儿物是人非。 | Ha ha, đúng! Nhưng tuần trước mình về gần công ty cũ, chẳng gặp ai quen, hơi cảnh còn người mất.
 A: 我们都搬到新楼了。你的那盆花，还在我桌上呢。 | Bọn mình dọn sang tòa mới cả rồi. Chậu hoa của bạn vẫn ở trên bàn mình đấy.
 B: 还活着？ | Còn sống không?
@@ -59,7 +59,7 @@ A: 不但活着，还开了三朵。我把它由小盆换到了大盆。 | Khôn
 B: ……那我跟它一样，也是重新换了盆，刚开始有点儿蔫。 | ... Thế mình giống nó, cũng vừa thay chậu mới, ban đầu hơi héo.
 A: 那就多晒太阳，等着开花吧。 | Vậy phơi nắng nhiều vào, chờ nở hoa thôi.
 B: 好。下次视频，让我看看它。 | Được. Lần sau gọi video cho mình ngắm nó nhé.
-* 有人多给你葱，就算落地了 | 就算 ở đây = coi như là (không phải "cho dù").
+* 有人多给你葱，就算扎下根了 | 就算 ở đây = coi như là (không phải "cho dù").
 * 刚开始有点儿蔫 | 蔫 (niān) = héo, ủ rũ; nói cây và người.
 @khaungu
 ? Nhận xét ai đã thay đổi

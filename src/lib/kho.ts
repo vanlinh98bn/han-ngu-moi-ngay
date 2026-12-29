@@ -1,5 +1,6 @@
 "use client";
 import { useSyncExternalStore } from "react";
+import { baoLoi } from "./bao-loi";
 import { homNay } from "./ngay";
 import { chamThe, theMoi, type MucNho } from "./on-tap";
 import { docTienDo, RONG, tronTienDo, type DauTu, type HoSo, type LanLam, type TienDo } from "./tien-do";
@@ -7,6 +8,7 @@ import { docTienDo, RONG, tronTienDo, type DauTu, type HoSo, type LanLam, type T
 const KHOA = "hnmn.tien-do.v1";
 let duLieu: TienDo = RONG;
 let daNap = false;
+let daBaoLuu = false;
 const nghe = new Set<() => void>();
 const bao = () => nghe.forEach((f) => f());
 
@@ -41,7 +43,10 @@ export function thayTienDo(moi: TienDo) {
   duLieu = moi;
   try {
     localStorage.setItem(KHOA, JSON.stringify(moi));
-  } catch {}
+  } catch {
+    if (!daBaoLuu) baoLoi("luu");
+    daBaoLuu = true;
+  }
   bao();
 }
 const dangKy = (f: () => void) => {
@@ -105,8 +110,9 @@ export function danhDau(id: string, s: Partial<Omit<DauTu, "t">>) {
 export function onThe(id: string, nho: MucNho) {
   const t = bayGio();
   const the = { ...duLieu.the, [id]: chamThe(duLieu.the[id] ?? theMoi(homNay(), t), nho, homNay(), t) };
-  const tu = duLieu.tu[id]?.canOn && nho === "roi" ? { ...duLieu.tu, [id]: { ...duLieu.tu[id], canOn: false, t } } : duLieu.tu;
+  const tu = duLieu.tu[id]?.canOn && nho !== "chua" ? { ...duLieu.tu, [id]: { ...duLieu.tu[id], canOn: false, t } } : duLieu.tu;
   dat({ ...duLieu, the, tu });
+  if (nho !== "chua") congXp(1);
 }
 export function ghiCau(id: string, dung: boolean, traLoi: string) {
   const cu = duLieu.sai[id];
@@ -124,6 +130,7 @@ export function ghiLanLam(l: Omit<LanLam, "t">) {
     bai = { ...bai, [l.ma]: { ...cu, diem: Math.max(cu.diem ?? 0, diem), phan: { ...cu.phan, 6: cu.phan[6] ?? t }, t } };
   }
   dat({ ...duLieu, lichSu, bai });
+  if (l.loai === "chude" || l.loai === "tonghop") congXp(l.dung * 2);
 }
 export function taoDanhSach(ten: string, tu: string[] = []) {
   const t = bayGio();

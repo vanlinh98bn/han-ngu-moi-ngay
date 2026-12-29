@@ -41,12 +41,12 @@ B: 好的，几位？要大床房还是标准间？ | Vâng, mấy người ạ?
 A: 两位，标准间。一晚多少钱？ | Hai người, hai giường. Một đêm bao nhiêu?
 B: 周末三百二，含双早。 | Cuối tuần ba trăm hai, gồm hai suất ăn sáng.
 A: 我看网上写的是二百八呀。 | Tôi thấy trên mạng ghi hai trăm tám mà.
-B: 网上的不含早餐，而且不能取消。您在我们这儿订，可以免费取消到前一天晚上六点。 | Giá trên mạng không gồm ăn sáng, lại không hủy được. Đặt trực tiếp thì được hủy miễn phí đến sáu giờ tối hôm trước.
+B: 网上的不含早餐，而且不能取消。您在我们这儿订，前一天晚上六点以前可以免费取消。 | Giá trên mạng không gồm ăn sáng, lại không hủy được. Đặt trực tiếp thì được hủy miễn phí đến sáu giờ tối hôm trước.
 A: 那还是在你们这儿订划算。能安排一间安静点儿的吗？我朋友睡觉特别轻。 | Vậy đặt ở đây hời hơn. Sắp cho phòng yên tĩnh được không? Bạn tôi ngủ rất tỉnh.
 B: 可以，给您安排六楼朝里的，不临街。您贵姓？ | Được ạ, tôi sắp phòng tầng sáu quay vào trong, không giáp phố. Quý khách họ gì ạ?
 A: 我姓阮，耳朵旁，一个元旦的元。我们火车晚上十点才到，没关系吧？ | Tôi họ Nguyễn, bộ nhĩ, bên cạnh chữ nguyên trong nguyên đán. Tàu mười giờ tối mới đến, không sao chứ?
 B: 没关系，我们二十四小时有人，房间给您留着。 | Không sao ạ, chúng tôi có người trực hai mươi bốn giờ, phòng giữ cho quý khách.
-* 可以免费取消到前一天晚上六点 | Thời hạn hủy là chi tiết quan trọng nhất khi so giá.
+* 前一天晚上六点以前可以免费取消 | Thời hạn hủy là chi tiết quan trọng nhất khi so giá.
 * 耳朵旁，一个元旦的元 | Cách tả chữ họ Nguyễn (阮) qua điện thoại. Người Việt họ Nguyễn nên thuộc câu này.
 * 房间给您留着 | V着 cho trạng thái được giữ nguyên: "vẫn giữ cho anh chị".
 @hoithoai 查不到您的预订 | Không tìm thấy đơn đặt | Mười một giờ đêm, A Linh kéo vali đến quầy lễ tân một khách sạn ở Thành Đô. | 阿玲, mệt lả | 前台, lễ tân trực đêm
@@ -113,7 +113,7 @@ viet | Viết đánh giá 6–8 câu cho một khách sạn hoặc homestay. | �
 = n3 | 工人下午五点就停，明天早上八点再开始…… | Thợ năm giờ chiều là nghỉ, tám giờ sáng mai lại bắt đầu...
 > + | 可是我明天九点面试，早上正需要安静。咱们能不能商量一个别的办法？ | Nhưng chín giờ mai tôi phỏng vấn, sáng đúng lúc cần yên tĩnh. Mình bàn cách khác được không? | Đưa nhu cầu thật để hai bên cùng tìm cách. | n2
 > - | 我不管，现在就让他们停！ | Tôi không biết, bảo họ dừng ngay! | Quản lý không thể quyết việc đó, cuộc nói chuyện tắc. | k3
-= n4 | 可以。我们后面有一栋新楼，还没装修的那种噪音。我给您安排顶层，再送您明早的早餐，六点半就能吃。 | Được ạ. Phía sau có tòa mới, không có tiếng ồn sửa chữa. Tôi sắp tầng trên cùng cho quý khách, tặng thêm bữa sáng mai, sáu rưỡi là ăn được.
+= n4 | 可以。我们后面有一栋新楼，没有装修的噪音。我给您安排顶层，再送您明早的早餐，六点半就能吃。 | Được ạ. Phía sau có tòa mới, không có tiếng ồn sửa chữa. Tôi sắp tầng trên cùng cho quý khách, tặng thêm bữa sáng mai, sáu rưỡi là ăn được.
 > + | 太周到了，谢谢您！麻烦再给我一个六点的叫醒服务。 | Chu đáo quá, cảm ơn anh! Phiền thêm dịch vụ gọi dậy lúc sáu giờ. | Ghi nhận thiện chí, lo nốt chi tiết cuối. | k1
 > = | 好，那我去收拾东西。 | Được, vậy tôi đi dọn đồ. | Xong việc, hơi khô. | k2
 ! k1 | tot | Ngủ ngon, phỏng vấn tốt | Sáng hôm sau quản lý còn gửi lời chúc may mắn. Khiếu nại tốt nhất gồm: sự thật, lý do, hai phương án.

@@ -26,7 +26,7 @@ Ngày đầu tiên ở công ty mới, trưởng phòng bất ngờ mời bạn 
 融入 | động từ | hòa nhập vào | 融入团队 = hòa nhập với nhóm ; 尽快融入 = hòa nhập sớm | 希望我能尽快融入咱们这个团队。 | Hy vọng tôi có thể sớm hòa nhập với nhóm mình. | Mang thẳng tân ngữ, không nói 融入到在团队. | trong
 @maucau
 大家好，我先简单介绍一下自己。 | Chào mọi người, tôi xin giới thiệu sơ qua về mình. | Mở đầu trước nhóm, lớp, công ty. | 自己: có thể đổi thành 我们公司, 这个项目 | 我来介绍一下我们团队。 = Tôi xin giới thiệu nhóm chúng tôi. ; 我先简单说两句。 = Tôi xin nói vài câu. | 我来自我介绍一下 cũng đúng. 请允许我自我介绍 chỉ hợp với bài phát biểu trang trọng.
-我叫阮文玲，"玲"是王字旁加一个命令的令。 | Tôi tên Nguyễn Văn Linh, chữ "玲" là bộ vương thêm chữ lệnh trong mệnh lệnh. | Giúp người nghe hình dung tên viết thế nào. | Tên và cách tả chữ | "明"是明天的明。 = Chữ "Minh" trong "ngày mai". ; "海"是大海的海。 = Chữ "Hải" trong "biển cả". | Cách "chữ X trong từ Y" (明天的明) ngắn nhất và được dùng nhiều nhất.
+我叫阮云玲，"玲"是王字旁加一个命令的令。 | Tôi tên Nguyễn Vân Linh, chữ "玲" là bộ vương thêm chữ lệnh trong mệnh lệnh. | Giúp người nghe hình dung tên viết thế nào. | Tên và cách tả chữ | "明"是明天的明。 = Chữ "Minh" trong "ngày mai". ; "海"是大海的海。 = Chữ "Hải" trong "biển cả". | Cách "chữ X trong từ Y" (明天的明) ngắn nhất và được dùng nhiều nhất.
 我是学会计出身的，后来转行做了人事。 | Tôi xuất thân học kế toán, sau chuyển sang làm nhân sự. | Kể ngắn con đường nghề nghiệp. | 学会计; 做了人事 | 我是学设计出身的。 = Tôi học thiết kế ra. ; 我是做技术出身的。 = Tôi xuất thân dân kỹ thuật. | 学…出身 tự nhiên hơn 我的专业是… khi muốn nói "gốc gác nghề nghiệp".
 我来中国快三年了。 | Tôi sang Trung Quốc sắp được ba năm rồi. | Nói quãng thời gian đến hiện tại. | 三年; 来中国 đổi thành 做这行 | 我做这行五年多了。 = Tôi làm nghề này hơn năm năm rồi. ; 我学中文两年了。 = Tôi học tiếng Trung hai năm rồi. | Thời lượng đứng sau động từ, cuối câu có 了 nghĩa là vẫn còn tiếp diễn.
 平时没什么特别的爱好，就喜欢到处吃。 | Bình thường chẳng có sở thích gì đặc biệt, chỉ thích đi ăn khắp nơi. | Thêm chi tiết đời thường cho gần gũi. | 到处吃 thay bằng sở thích của bạn | 就喜欢在家看剧。 = Chỉ thích ở nhà xem phim. ; 就爱睡懒觉。 = Chỉ thích ngủ nướng. | 我的爱好是… đúng nhưng nghe như điền đơn. 就喜欢… nhẹ nhàng, có chút tự trêu.
@@ -37,7 +37,7 @@ Ngày đầu tiên ở công ty mới, trưởng phòng bất ngờ mời bạn 
 以后大家就是同事了，请多关照。 | Từ nay chúng ta là đồng nghiệp, mong mọi người giúp đỡ. | Câu cuối bài giới thiệu ở công ty. | 同事 đổi thành 同学, 邻居 | 以后就是邻居了，多多关照。 = Từ nay là hàng xóm rồi, mong giúp đỡ nhé. ; 往后还请多多支持。 = Sau này mong được ủng hộ. | Có 就是…了 báo một quan hệ mới bắt đầu, ấm hơn chỉ nói 请多关照.
 @hoithoai 新人第一天 | Ngày đầu của người mới | Buổi họp sáng thứ Hai. Trưởng phòng giới thiệu nhân viên mới và bảo bạn ấy nói vài câu. | 小玲, nhân viên nhân sự mới | 张经理, trưởng phòng vui tính
 B: 大家停一下，这是咱们新来的同事。来，给大家简单介绍一下。 | Mọi người dừng chút nhé, đây là đồng nghiệp mới của chúng ta. Nào, giới thiệu sơ qua với mọi người đi.
-A: 大家好，我叫阮文玲，叫我小玲就好。我是越南人，大学学的是会计。 | Chào mọi người, em tên Nguyễn Văn Linh, cứ gọi em là Tiểu Linh. Em là người Việt Nam, đại học học kế toán.
+A: 大家好，我叫阮云玲，叫我小玲就好。我是越南人，大学学的是会计。 | Chào mọi người, em tên Nguyễn Vân Linh, cứ gọi em là Tiểu Linh. Em là người Việt Nam, đại học học kế toán.
 B: 学会计的怎么来做人事了？ | Học kế toán sao lại sang làm nhân sự?
 A: 因为我发现自己更喜欢跟人打交道，不太喜欢跟数字打交道。 | Vì em nhận ra mình thích làm việc với người hơn là với con số.
 B: 哈哈，那你来对地方了。以后你主要负责招聘，对吧？ | Ha ha, thế thì em đến đúng chỗ rồi. Sau này em chủ yếu phụ trách tuyển dụng, đúng không?
@@ -67,8 +67,8 @@ A: 谢谢周哥，有不懂的我可就来找您请教了啊。 | Cảm ơn anh 
 * 有时候太较真儿 | 较真儿 là quá nghiêm túc với tiểu tiết. Nêu khuyết điểm nhỏ và vô hại là cách trả lời khéo.
 @khaungu
 ? Nói tên và cách muốn được gọi
-- sach | 我的名字叫阮文玲。 | Tên của tôi là Nguyễn Văn Linh. | Hợp với bài đọc, bài nói trước lớp. Hằng ngày hơi dài dòng.
-- thuong | 我叫阮文玲，叫我小玲就好。 | Tôi tên Nguyễn Văn Linh, gọi tôi là Tiểu Linh được rồi. | Dùng ở hầu hết hoàn cảnh.
+- sach | 我的名字叫阮云玲。 | Tên của tôi là Nguyễn Vân Linh. | Hợp với bài đọc, bài nói trước lớp. Hằng ngày hơi dài dòng.
+- thuong | 我叫阮云玲，叫我小玲就好。 | Tôi tên Nguyễn Vân Linh, gọi tôi là Tiểu Linh được rồi. | Dùng ở hầu hết hoàn cảnh.
 - congso | 我是人事部的小阮，请多关照。 | Tôi là Tiểu Nguyễn bên phòng nhân sự, mong được giúp đỡ. | Trong công ty, tên phòng ban quan trọng hơn tên đầy đủ.
 ? Nói mình giỏi việc gì
 - sach | 我擅长与人沟通。 | Tôi có sở trường giao tiếp với người khác. | Phỏng vấn, hồ sơ xin việc.
@@ -102,19 +102,19 @@ tv | 我看着严肃，熟了你们就知道了。 | Nhìn tôi nghiêm vậy th
 tunhien | Đồng nghiệp hỏi thẳng: "Sao bạn nghỉ công ty cũ? Cãi nhau với sếp à?" Thực ra không có chuyện đó. | 那倒没有，主要是想换个环境。 / 不对，你说错了。 / 这是我的隐私，请不要问。 | 那倒没有 phủ nhận nhẹ rồi đưa lý do trung tính. Hai câu kia đúng ngữ pháp nhưng làm người hỏi bẽ mặt.
 ht | A: 你的中文说得真地道！ ## B: ___ | 哪儿啊，还差得远呢。 / 是的，非常地道。 / 我不是地道。 | 哪儿啊 là cách phủ nhận khiêm tốn thân mật khi được khen.
 tl | Bạn vào nhóm chat của lớp tiếng Trung mới, giáo viên yêu cầu mọi người giới thiệu. Bạn viết gì? | 大家好，我是阿玲，越南河内人，做人事工作。中文学了三年，听和读还行，就是不太敢说。希望跟大家一起进步，也欢迎来河内找我吃粉！ | Có tên, quê hoặc nghề ; Có một chi tiết riêng dễ nhớ ; Kết bằng câu mở hoặc lời mời
-viet | Viết bài tự giới thiệu 5–7 câu cho ngày đầu ở công ty mới. | 大家好，我叫阮文玲，叫我小玲就好。我是学会计出身的，后来转行做了人事，到现在已经四年了。我比较擅长跟人打交道，就是有时候太较真儿。平时没什么特别的爱好，就喜欢到处找好吃的，欢迎大家给我推荐饭馆。我刚来，很多地方不熟，以后请大家多多关照。 | Nêu tên và cách gọi ; Kể con đường nghề nghiệp bằng 出身 hoặc 转行 ; Có một chi tiết đời thường ; Kết bằng câu xã giao phù hợp công ty
+viet | Viết bài tự giới thiệu 5–7 câu cho ngày đầu ở công ty mới. | 大家好，我叫阮云玲，叫我小玲就好。我是学会计出身的，后来转行做了人事，到现在已经四年了。我比较擅长跟人打交道，就是有时候太较真儿。平时没什么特别的爱好，就喜欢到处找好吃的，欢迎大家给我推荐饭馆。我刚来，很多地方不熟，以后请大家多多关照。 | Nêu tên và cách gọi ; Kể con đường nghề nghiệp bằng 出身 hoặc 转行 ; Có một chi tiết đời thường ; Kết bằng câu xã giao phù hợp công ty
 @thucchien 突然被点名 | Buổi họp toàn công ty, giám đốc bất ngờ chỉ vào bạn, người mới vào hai ngày, và bảo nói vài câu trước hơn năm mươi người. | Bạn, nhân viên mới | 林总, giám đốc, thẳng tính nhưng quý người trẻ | Giới thiệu ngắn gọn, để lại ấn tượng tốt
 = n1 | 那边那位是新来的吧？站起来跟大家说两句！ | Bạn ở phía kia là người mới phải không? Đứng lên nói với mọi người vài câu đi!
-> + | 林总好，大家好！没想到第三天上班就有机会上台，我叫阮文玲，在人事部。 | Chào Lâm tổng, chào mọi người! Không ngờ mới ngày thứ ba đi làm đã được lên sân khấu, em là Nguyễn Văn Linh, phòng nhân sự. | Biến sự bất ngờ thành câu đùa nhẹ, rồi vào tên và phòng ban ngay. | n2
-> = | 大家好，我叫阮文玲，是新来的。 | Chào mọi người, em tên Nguyễn Văn Linh, là người mới. | Đủ ý, an toàn, nhưng chưa ai nhớ được gì về bạn. | n2
+> + | 林总好，大家好！没想到第三天上班就有机会上台，我叫阮云玲，在人事部。 | Chào Lâm tổng, chào mọi người! Không ngờ mới ngày thứ ba đi làm đã được lên sân khấu, em là Nguyễn Vân Linh, phòng nhân sự. | Biến sự bất ngờ thành câu đùa nhẹ, rồi vào tên và phòng ban ngay. | n2
+> = | 大家好，我叫阮云玲，是新来的。 | Chào mọi người, em tên Nguyễn Vân Linh, là người mới. | Đủ ý, an toàn, nhưng chưa ai nhớ được gì về bạn. | n2
 > - | 啊？我没准备，能不能不说？ | Hả? Em chưa chuẩn bị, không nói được không ạ? | Từ chối trước đám đông làm cả hai bên khó xử. | n3
 = n2 | 声音挺洪亮，不错。听说你以前是学会计的，怎么想到来做人事？ | Giọng to rõ, tốt. Nghe nói trước em học kế toán, sao lại nghĩ đến chuyện làm nhân sự?
 > + | 学会计让我习惯把事情做细，可我更喜欢跟人打交道，所以想把这两样用在人事工作上。 | Học kế toán giúp em quen làm kỹ, nhưng em thích làm việc với người hơn, nên muốn dùng cả hai thứ đó vào nhân sự. | Nối quá khứ với công việc hiện tại, nghe có chủ đích. | n4
 > = | 因为我不太喜欢数字。 | Vì em không thích con số lắm. | Thật thà nhưng chỉ nói điều không thích, chưa nói vì sao hợp nghề này. | n4
 > - | 因为会计太累了，工资也不高。 | Vì kế toán mệt quá, lương cũng không cao. | Nghe như bạn chọn việc cho nhàn, sếp sẽ lo bạn không gắn bó. | k3
 = n3 | 不用紧张，随便说说，叫什么、做什么就行。 | Không phải căng thẳng, nói thoải mái thôi, tên gì, làm gì là được.
-> + | 不好意思，刚才有点儿紧张。我叫阮文玲，人事部的，以后大家有事儿尽管找我。 | Xin lỗi, nãy em hơi hồi hộp. Em là Nguyễn Văn Linh, phòng nhân sự, sau này có việc gì mọi người cứ tìm em. | Thừa nhận hồi hộp rồi nói tiếp gọn gàng, gỡ lại được thiện cảm. | n2
-> - | 我叫阮文玲。完了。 | Em tên Nguyễn Văn Linh. Hết ạ. | Quá cụt, giống bị ép phải nói. | k3
+> + | 不好意思，刚才有点儿紧张。我叫阮云玲，人事部的，以后大家有事儿尽管找我。 | Xin lỗi, nãy em hơi hồi hộp. Em là Nguyễn Vân Linh, phòng nhân sự, sau này có việc gì mọi người cứ tìm em. | Thừa nhận hồi hộp rồi nói tiếp gọn gàng, gỡ lại được thiện cảm. | n2
+> - | 我叫阮云玲。完了。 | Em tên Nguyễn Vân Linh. Hết ạ. | Quá cụt, giống bị ép phải nói. | k3
 = n4 | 有意思。那你说说，来了三天，觉得咱们公司怎么样？ | Thú vị đấy. Thế em nói xem, đến ba ngày rồi thấy công ty mình thế nào?
 > + | 大家都很热心，昨天我找不到会议室，三个同事同时站起来给我带路。 | Mọi người rất nhiệt tình, hôm qua em không tìm được phòng họp, ba đồng nghiệp cùng đứng lên dẫn em đi. | Khen bằng một chuyện cụ thể nên đáng tin và làm mọi người vui. | k1
 > = | 挺好的，我很喜欢。 | Khá tốt ạ, em rất thích. | Lịch sự nhưng chung chung. | k2

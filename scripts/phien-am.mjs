@@ -6,6 +6,9 @@ export const napPinyin = (sua) => { if (Object.keys(sua).length) customPinyin(su
 
 // [mẫu, cách đọc]: nhóm (?<x>…) là chữ cần sửa. Quy tắc sau ghi đè quy tắc trước.
 const V = (mau, doc) => [new RegExp(mau, "gdu"), doc];
+const NHE = "朋友:you 事情:qing 清楚:chu 麻烦:fan 客气:qi 脾气:qi 运气:qi 福气:qi 力气:qi 热闹:nao 明白:bai 漂亮:liang 告诉:su 关系:xi 学生:sheng 先生:sheng 窗户:hu 丈夫:fu 暖和:huo 眼睛:jing 耳朵:duo 嘴巴:ba 胳膊:bo 豆腐:fu 葡萄:tao 萝卜:bo 粮食:shi 点心:xin 馒头:tou 月亮:liang 时候:hou 姑娘:niang 爱人:ren 媳妇:fu 规矩:ju 打扮:ban 打听:ting 收拾:shi 讲究:jiu 将就:jiu 凑合:he 琢磨:mo 糊涂:tu 聪明:ming 老实:shi 结实:shi 厉害:hai 委屈:qu 动静:jing 故事:shi 名字:zi 主意:yi 应付:fu 本事:shi 力量:liang 生意:yi 招牌:pai 念叨:dao 护士:shi 折腾:teng 冤枉:wang 挑剔:ti 分寸:cun 街坊:fang 包袱:fu 交情:qing 教训:xun 父亲:qin 母亲:qin 痛快:kuai 凉快:kuai 工夫:fu 功夫:fu 早晨:chen 老婆:po 筋道:dao 钥匙:shi 在乎:hu 麻利:li 张罗:luo 舒坦:tan 妥当:dang 相声:sheng 亲戚:qi 玻璃:li 便宜:yi 骆驼:tuo 伙计:ji 状元:yuan 起精神:shen 有精神:shen 没精神:shen 地道:dao 早上:shang 晚上:shang 困难:nan 算盘:pan 称呼:hu 商量:liang 打量:liang 尺寸:cun 衣裳:shang 石榴:liu 蘑菇:gu 黄瓜:gua 核桃:tao 樱桃:tao 芝麻:ma 指甲:jia 疙瘩:da 喇叭:ba 帐篷:peng 扫帚:zhou 活泼:po 勤快:kuai";
+export const LAP = "聊想说猜尝看谈试等讲听问叙消坐闻续逛挑转摸走晒查让帮教管改找穿算写缓提解破充出学";
+const DONG_TU_LAP = [new RegExp(`(?<!大)(?<a>[${LAP}])(?<!\\k<a>\\k<a>)(?<x>\\k<a>)(?!\\k<a>|(?<b>\\p{Script=Han})\\k<b>)`, "gud"), null];
 const QUY_TAC = [
   V("(?<x>谁)", "shéi"),
   // 得: sau động từ đọc nhẹ; "phải" đọc děi; "được, mắc" đọc dé
@@ -100,10 +103,47 @@ const QUY_TAC = [
   // Âm tiết đọc nhẹ
   V("商(?<x>量)", "liang"), V("(?:消|休)(?<x>息)", "xi"), V("(?:舒|衣)(?<x>服)", "fu"), V("意(?<x>思)", "si"), V("(?:知|认)(?<x>识)", "shi"),
   V("(?:大|老|爷)(?<x>爷)", "ye"), V("(?:招|称)(?<x>呼)", "hu"), V("妹(?<x>妹)", "mei"), V("小(?<x>妹)妹", "mèi"),
+  // Rà lần hai (đọc lại từng chữ đa âm theo ngữ cảnh)
+  V("(?<x>舍)", "shě"), V("(?:宿|寒|左邻右)(?<x>舍)", "shè"),
+  V("(?<!有|期|等|招|款|看|对|接|优|虐|亏)(?<x>待)(?=会儿|过|久|一|了|着|多久|在|不|上|下|几|[两三四五六七八九十])", "dāi"),
+  V("(?<x>踏)(?=实)", "tā"), V("踏(?<x>实)", "shi"), V("哽(?<x>咽)", "yè"), V("(?<x>奔)(?=[三四五六七八九]十?的)", "bèn"),
+  V("(?:洗|理|染|烫|剪|护|白|黑|长|短|假)(?<x>发)(?=水|店|膏|型|$|，|。)", "fà"), V("(?<x>相)(?=框|册|片|机|貌|声)", "xiàng"),
+  V("(?:相|类|近|好)(?<x>似)", "sì"), V("掉(?<x>色)", "shǎi"), V("一(?<x>晃)", "huàng"), V("[挑看猜说打考选命](?<x>中)(?!国|文|间|午|药|餐|介|心)", "zhòng"),
+  V("(?<x>磨)叽", "mò"), V("磨(?<x>叽)", "ji"), V("(?:打|敲|搅)(?<x>散)", "sǎn"),
+  V("(?<x>干)了，[你您大]", "gān"), V("茶我(?<x>干)了", "gān"), V("有活儿?(?<x>干)", "gàn"), V("[一两三几]个人(?<x>干)(?=。|，|$)", "gàn"),
+  V("(?<x>背)(?=[你我他她它您孩])", "bēi"), V("(?<=再)(?<x>转)(?=转)", "zhuàn"), V("再转(?<x>转)", "zhuàn"), V("问(?<x>倒)", "dǎo"),
+  V("(?<x>长)(?=你手上|在手上)", "zhǎng"), V("[次天个趟]出?(?<x>差)(?=。|，|$|了)", "chāi"),
+  V("为(?<x>了)", "le"), V("说不(?<x>了)(?=。|$)", "le"), V("大家的(?<x>兴)", "xìng"),
+  V("见不(?<x>着)", "zháo"), V("饿(?<x>着)(?=。|，|了|$)", "zháo"), V("(?<x>着)(?=火|凉|急|迷)", "zháo"), V("(?<x>着)(?=装)", "zhuó"), V("空(?<x>着)", "zhe"),
+  V("小口小口(?<x>地)", "de"), V("满足(?<x>地)", "de"), V("朋友(?<x>地)(?=交)", "de"), V("一遍(?<x>地)(?=[，。？！]|$)", "dì"),
+  V("(?<x>还)给(?=(?:我|你|您|他|她)?(?:买|做|发|打|添|带|送|写|讲|找|拍|寄))", "hái"), V("我(?<x>还)(?=到[一二两三四五六七八九十])", "huán"),
+  V("(?:^|，)(?<x>还)(?=到[一二两三四五六七八九十]+[百千块。，])", "huán"), V("(?<x>还)(?=三分之)", "huán"),
+  V("(?<![这那哪几各一两二三四五六七八九十多某每此])(?<x>种)(?=的|在|过)", "zhòng"), V("什么时候(?<x>种)", "zhòng"),
+  V("难(?<x>得)(?!到|住)", "dé"), V("有(?<x>得)就?有失", "dé"), V("(?:^|[，。！？])(?<x>得)了吧", "dé"),
+  V("(?:可是|这事|这事儿|这件事|那件事|那个|这个月|玩笑|回去|(?:^|[，。！？])这)(?<x>得)(?!到|罪|意)", "děi"),
+  // Từ có âm sau đọc nhẹ theo Từ điển Hán ngữ hiện đại
+  V("^(?<x>落)$", "là"), V("越(?:来越)?精(?<x>神)", "shen"), V("^(?<x>还)(?=到[一二两三四五六七八九十])", "huán"),
+  ...NHE.split(" ").map((t) => { const [tu, doc] = t.split(":"); return V(tu.slice(0, -1) + "(?<x>" + tu.slice(-1) + ")", doc); }),
+  // Động từ lặp: chữ sau đọc nhẹ (看看 kàn kan, 想想 xiǎng xiang).
+  DONG_TU_LAP, V("(?<x>拜)拜", "bái"), V("拜(?<x>拜)", "bái"),
+  V("(?<x>意)外", "yì"), V("先(?<x>生)(?=孩子|了|一个|下)", "shēng"),
+  // 过 chỉ việc đã từng trải qua đọc nhẹ (去过 qù guo); 超过, 难过, 过来, 坐过站, 考过了 vẫn là guò.
+  V("(?<=[加去见听涨看说待哄问借办请订做谈到出吃吵延开想拉探来查病算笑解讲诉道钓受哭始教犯用睡跑有试聊学写读买卖穿住喝唱玩养])(?<x>过)(?![来去年敏期头分节于]|日子|生日)", "guo"), V("准时(?<x>过)", "guo"),
+  // 个 sau động từ đọc nhẹ (加个微信 jiā ge wēi xìn, 说个不停 shuō ge bù tíng); sau số đếm vẫn là gè.
+  V("(?<![一二两三四五六七八九十百千万几半每各整多少某单上下俩0-9高，。！？…]|^)(?<x>个)(?!人|性|子|体|别)", "ge"),
+  V("(?<=[找有])(?<x>个)(?=人)", "ge"), V("下(?<x>个)不", "ge"),
+  V("(?<=借)(?<x>过)一下", "guò"),
+  // Từ bắt buộc đọc nhẹ theo danh sách thi Phổ thông thoại và Từ điển Hán ngữ hiện đại, pinyin-pro bỏ sót.
+  ...("谢谢:xie 东西:xi 地方:fang 还是:shi 倒是:shi 要是:shi 打算:suan 耽误:wu 精神:shen 对付:fu 太太:tai 抽屉:ti 难为:wei 闺女:nü 姑姑:gu 奶奶:nai 爸爸:ba 天哪:na 难处:chu 好处:chu 祖宗:zong 小气:qi 甜头:tou "
+    + "底下:xia 心思:si 利索:suo 记性:xing 戒指:zhi 忽悠:you 疏忽:hu 上司:si 火候:hou 笑话:hua 打发:fa").split(" ").map((t) => { const [tu, doc] = t.split(":"); return V(tu.slice(0, -1) + "(?<x>" + tu.slice(-1) + ")", doc); }),
+  V("东(?<x>西)[南北]", "xī"), V("大(?<x>方)(?!向|面|案)", "fang"), V("(?<!自由)自(?<x>在)", "zai"), V("兄(?<x>弟)，", "di"), V("^大(?<x>人)", "ren"), V("，大(?<x>人)", "ren"), V("赔不(?<x>是)", "shi"), V("毛(?<x>毛)雨", "mao"), V("担(?<x>担)面", "dàn"),
+  V("独生(?<x>子)", "zǐ"), V("五(?<x>脏)", "zàng"), V("(?<x>创)可贴", "chuāng"), V("(?<x>切)[莫勿忌]", "qiè"), V("一言(?<x>为)定", "wéi"), V("(?:受得|不得|回不)(?<x>了)", "liǎo"), V("(?:舍不得|怪不得|巴不得|恨不得|由不得|记不得|见不得)(?<x>了)", "le"),
 ];
 
 const DAU_SAU = /\s+([，。！？、；：”’）》…,.!?;:)])/g;
 const DAU_TRUOC = /([“‘（《(])\s+/g;
+
+const boThanh = (py) => py.normalize("NFD").replace(/[\u0300\u0301\u0304\u030c]/g, "").normalize("NFC");
 
 export function mangPhienAm(zh) {
   const ds = pinyin(zh, { type: "all", toneSandhi: false });
@@ -114,8 +154,32 @@ export function mangPhienAm(zh) {
   for (const [mau, doc] of QUY_TAC)
     for (const m of chuoi.matchAll(mau)) {
       const i = viTri.get(m.indices.groups.x[0]);
-      if (i !== undefined) ds[i].pinyin = doc;
+      if (i !== undefined) ds[i].pinyin = doc ?? boThanh(ds[i].pinyin);
     }
+  return bienDieu(ds, chuoi);
+}
+const THANH4 = /[àèìòùǜǹ]/;
+// 不 ở giữa các cụm quen miệng này đọc nhẹ: duìbuqǐ, chàbuduō, láibují…
+const BU_NHE = /(?:对不[起住]|差不[多离]|[来赶]不[及上]|[了看瞧]不[起得]|[用犯]不[着上]|说不定|[怪巴恨舍顾由]不得|[忍靠]不住|[受免少大]不了)/g;
+/** Ghi 不 và 一 đúng như tiếng đọc thật (bú shì, yí xià, yì qǐ), để pinyin hiện ra và giọng đọc luôn là một. */
+function bienDieu(ds, chuoi) {
+  const nhe = new Set([...chuoi.matchAll(BU_NHE)].map((m) => m.index + m[0].indexOf("不")));
+  let p = 0;
+  const viTri = ds.map((x) => { const o = p; p += x.origin.length; return o; });
+  // Đi từ cuối về đầu để thanh của chữ đứng sau đã chốt.
+  for (let i = ds.length - 1; i >= 0; i--) {
+    const x = ds[i];
+    const [truoc, sau] = [ds[i - 1], ds[i + 1]?.isZh ? ds[i + 1] : undefined];
+    if (x.origin === "不" && x.pinyin === "bù") {
+      if (nhe.has(viTri[i]) || (truoc?.isZh && truoc.origin === sau?.origin && sau.origin !== "了" && !(sau.origin === "得" && ds[i + 2]?.origin === "了"))) x.pinyin = "bu";
+      else if (sau && THANH4.test(sau.pinyin)) x.pinyin = "bú";
+    }
+    if (x.origin === "一" && /^y[īíì]$/.test(x.pinyin)) {
+      if (truoc?.isZh && truoc.origin === sau?.origin && sau.origin !== "一" && ds[i - 2]?.origin !== "一") x.pinyin = "yi";
+      else if (!sau || /[第十唯统之周期初单专万二三四五六七八九零百]/.test(truoc?.origin ?? "") || /[二三四五六七八九月号零楼]/.test(sau.origin) || /^一等[座奖舱]/.test(chuoi.slice(viTri[i]))) x.pinyin = "yī";
+      else x.pinyin = THANH4.test(sau.pinyin) || sau.origin === "个" ? "yí" : "yì";
+    }
+  }
   return ds;
 }
 

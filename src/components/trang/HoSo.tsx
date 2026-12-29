@@ -31,6 +31,7 @@ export function TrangHoSo() {
           <ChonMot nhan="Mục tiêu phút mỗi ngày" gia={d.hoSo.mucTieuPhut} dat={(mucTieuPhut) => suaHoSo({ mucTieuPhut })} muc={[10, 20, 30, 45, 60].map((g) => ({ gia: g, ten: `${g} phút` }))} />
           <p className="mt-4 font-medium">Hiện dưới câu tiếng Trung</p><CongTacHien />
           <p className="mt-2 font-medium">Giọng đọc</p><CongTac bat={d.hoSo.tuDoc} dat={(tuDoc) => suaHoSo({ tuDoc })}>Tự đọc khi sang câu mới</CongTac>
+          <p className="text-[0.85rem] text-nhat">Một phần từ đơn do người Trung Quốc đọc: <a className="text-lam underline" href="https://github.com/hugolpz/audio-cmn" target="_blank" rel="noreferrer">Audio-CMN</a>, Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez (<a className="text-lam underline" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>, đã chỉnh độ to). Còn lại là giọng máy Kokoro (Apache 2.0).</p>
           <p className="mt-2 font-medium">Gia sư AI</p><CongTac bat={!d.hoSo.tatAI} dat={(b) => suaHoSo({ tatAI: !b })}>Cho phép gọi AI khi máy chủ có cấu hình</CongTac>
         </O>
         {COI_SUPABASE && <TaiKhoan />}

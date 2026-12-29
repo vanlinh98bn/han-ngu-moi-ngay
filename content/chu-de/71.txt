@@ -109,7 +109,7 @@ viet | Viết 8–10 câu: hàng xóm ngày xưa và bây giờ. | 小时候，�
 = n3 | 那就好。你是十五楼的吧？总听见你弹吉他。 | Thế thì tốt. Cháu ở tầng mười lăm phải không? Ông hay nghe cháu chơi đàn.
 > + | 吵到您了？真不好意思！您也喜欢音乐？ | Cháu làm ồn ông ạ? Ngại quá! Ông cũng thích nhạc ạ? | Bắt lấy sợi dây ông vừa thả. | n2
 > - | 哦。 | Ồ. | Sợi dây rơi. | k3
-= n4 | 姓秦。我以前是拉小提琴的，你那首曲子，第三段总是快了半拍。 | Họ Tần. Trước ông chơi vĩ cầm, bài đó của cháu, đoạn ba lúc nào cũng nhanh nửa nhịp.
+= n4 | 姓秦。我以前是拉小提琴的，你那首曲子，第三段总是快半拍。 | Họ Tần. Trước ông chơi vĩ cầm, bài đó của cháu, đoạn ba lúc nào cũng nhanh nửa nhịp.
 > + | 哈哈，被您发现了！秦老师，星期六我去您家，您教我第三段，我给您带早点，行吗？ | Ha ha, bị ông phát hiện! Thầy Tần, thứ bảy cháu sang nhà ông, ông dạy cháu đoạn ba, cháu mang đồ ăn sáng, được không ạ? | Biến lời nhắc thành cuộc hẹn. | k1
 > = | 真的吗？那我以后小声点儿。 | Thật ạ? Vậy sau cháu chơi nhỏ thôi. | Lịch sự, nhưng ông đâu muốn nghe ít đi. | k2
 ! k1 | tot | Thứ bảy, tầng 18 có hai cây đàn | Xã hội hiện đại không thiếu người, chỉ thiếu câu đầu tiên. Bạn đã nói câu đó.

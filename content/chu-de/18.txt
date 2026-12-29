@@ -22,7 +22,7 @@ Bạn mới từ Hà Nội sang Cáp Nhĩ Tân đúng tháng Mười hai. Ngoài
 刮风 | động từ | có gió | 刮大风 = gió to ; 风刮得很厉害 = gió thổi dữ | 北京春天老刮风。 | Bắc Kinh mùa xuân hay có gió. | Miền Nam còn nói 吹风. Bão là 台风. | thuong
 冻 | động từ | lạnh cóng | 冻死了 = lạnh chết ; 冻感冒 = lạnh đến cảm | 等车等了半小时，脚都冻麻了。 | Đợi xe nửa tiếng, chân tê cóng. | 冻 mạnh hơn 冷, nói về người. | thuong
 四季分明 | cụm từ | bốn mùa rõ rệt | 一年四季分明 = quanh năm bốn mùa rõ | 我老家四季分明，秋天最舒服。 | Quê tôi bốn mùa rõ rệt, mùa thu dễ chịu nhất. | Trái lại: 四季如春 = quanh năm như xuân (Côn Minh). | trong
-穿多点儿 | cụm từ | mặc thêm vào | 出门穿多点儿 = ra ngoài mặc ấm vào | 外面冷，穿多点儿再出去！ | Ngoài trời lạnh, mặc thêm rồi hãy ra! | Trong khẩu ngữ, trật tự này rất phổ biến; dạng chuẩn sách là 多穿点儿. | thuong
+多穿点儿 | cụm từ | mặc thêm vào | 出门多穿点儿 = ra ngoài mặc ấm vào | 外面冷，多穿点儿再出去！ | Ngoài trời lạnh, mặc thêm rồi hãy ra! | Trật tự chuẩn: 多 + động từ + 点儿. Bạn cũng sẽ nghe 穿多点儿, nhất là ở người miền Nam Trung Quốc. | thuong
 说变就变 | cụm từ | nói đổi là đổi | 天气说变就变 = thời tiết thay đổi bất chợt | 这儿的天气说变就变，包里得放把伞。 | Thời tiết ở đây thay đổi bất chợt, trong túi phải có ô. | Dùng cả cho tính người: 他的脸说变就变. | thuong
 @maucau
 今天天气真好，出去走走吧。 | Hôm nay thời tiết đẹp thật, ra ngoài đi dạo đi. | Rủ nhau. | 出去走走 | 这种天气最适合睡觉。 = Trời thế này hợp nhất là ngủ. ; 太阳这么好，把被子晒晒。 = Nắng đẹp thế này, phơi chăn đi. | 走走, 晒晒 lặp động từ cho nhẹ nhàng, thảnh thơi.
@@ -44,7 +44,7 @@ A: 太阳是假的，风是真的！等会儿风一刮，你就知道了。 | N�
 B: 哈哈，我们河内冬天十度就觉得冷了。 | Ha ha, mùa đông Hà Nội cháu mười độ đã thấy lạnh rồi.
 A: 十度？十度我们在这儿都能穿短袖了！你先围上我这条围巾。 | Mười độ? Mười độ ở đây chúng tôi mặc áo cộc được! Cháu quàng tạm khăn của cô đi.
 B: 那怎么行，您自己也要用。 | Thế sao được ạ, cô cũng cần dùng.
-A: 我在屋里，有暖气，不冷。记住啊，出门穿多点儿，进屋赶紧脱，要不一冷一热容易感冒。 | Cô ở trong nhà có sưởi, không lạnh. Nhớ nhé, ra ngoài mặc nhiều vào, vào nhà cởi ngay, không là lúc nóng lúc lạnh dễ cảm.
+A: 我在屋里，有暖气，不冷。记住啊，出门多穿点儿，进屋赶紧脱，要不一冷一热容易感冒。 | Cô ở trong nhà có sưởi, không lạnh. Nhớ nhé, ra ngoài mặc nhiều vào, vào nhà cởi ngay, không là lúc nóng lúc lạnh dễ cảm.
 B: 记住了！谢谢阿姨，回来我就去买羽绒服。 | Cháu nhớ rồi! Cảm ơn cô, về cháu đi mua áo phao ngay.
 * 你就穿这个 | 就 = chỉ có thế thôi. Vừa ngạc nhiên vừa lo.
 * 太阳是假的，风是真的 | Câu đùa hay gặp ở phương Bắc: nắng mà vẫn rét.

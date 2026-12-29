@@ -90,7 +90,7 @@ x 他当成我中国人。 | 他把我当成中国人了。 | Người bị nh�
 x 冷是很冷，可是舒服。 | 冷是冷，可是舒服。 | Tính từ đứng trước là dạng trơn; phần nhấn đã nằm ở việc lặp lại, thường không thêm 很.
 = 数词 + 出头 / 左右 / 来岁 | Nói tuổi ước chừng | 三十出头 = hơn 30 một chút; 三十左右 = trên dưới 30; 三十来岁 = khoảng 30. 出头 chỉ đi với số tròn chục.
 + 新来的老师看着三十出头。 | Thầy giáo mới trông ngoài ba mươi.
-+ 那时候我才十来岁。 | Hồi đó tôi mới khoảng mười mấy tuổi.
++ 那时候我才十来岁。 | Hồi đó tôi mới khoảng mười tuổi.
 x 他二十七岁出头。 | 他二十七八岁。 | 出头 đi với số tròn chục. Số lẻ ước chừng thì dùng hai số liền nhau: 二十七八岁.
 @baitap
 chon | 您都六十了？真___！ | 显年轻 / 同岁 / 靠海 / 保密 | 显年轻 = trông trẻ hơn tuổi thật.

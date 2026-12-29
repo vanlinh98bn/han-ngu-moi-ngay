@@ -45,7 +45,7 @@ B: 坐稳了，后面也系上安全带。去哪儿玩儿啊？ | Ngồi vững 
 A: 去天津看个朋友，她明天结婚。 | Đi Thiên Tân thăm bạn ạ, mai bạn ấy cưới.
 B: 那可不能迟到！你在进站口那边下，近，少走三百米。 | Thế không được muộn! Cháu xuống phía cửa vào ga cho gần, đỡ đi ba trăm mét.
 A: 太好了！今天打车真难，等了半天才有人接单。哎，这么快就看见火车站了？ | Tốt quá! Hôm nay bắt xe khó thật, đợi mãi mới có người nhận cuốc. Ơ, nhanh thế đã thấy ga rồi ạ?
-B: 我开了二十年出租车，这点儿路闭着眼都能走。前面靠边停，后备箱里的箱子别忘了拿！ | Tôi lái taxi hai mươi năm, đoạn này nhắm mắt cũng đi được. Phía trước tấp vào, vali trong cốp đừng quên lấy nhé!
+B: 我开了二十年出租车，这点儿路闭着眼都能走。我在前面靠边停，后备箱里的箱子别忘了拿！ | Tôi lái taxi hai mươi năm, đoạn này nhắm mắt cũng đi được. Tôi tấp vào phía trước, vali trong cốp đừng quên lấy nhé!
 * 够呛 | Khẩu ngữ: khó đấy, căng đấy. Trả lời câu hỏi khả năng mà không nói thẳng là không.
 * 您看着走 | 看着 + động từ = tùy anh liệu mà làm. Trao quyền quyết định.
 * 闭着眼都能走 | Nhắm mắt cũng đi được: quen thuộc đến mức ấy.

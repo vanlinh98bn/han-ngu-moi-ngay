@@ -83,7 +83,7 @@ x 他不去医院说什么都。 | 他说什么都不去医院。 | 说什么都
 + 他毕竟是孩子，别太严。 | Dù sao nó cũng là trẻ con, đừng nghiêm quá.
 + 毕竟十年没见，有点儿生。 | Dù gì cũng mười năm không gặp, hơi lạ.
 x 我毕竟成功了！ | 我终于成功了！ | "Cuối cùng cũng" là 终于; 毕竟 nêu lý do.
-= 无非(就)是 + … | Chẳng qua là, không ngoài | Giảm nhẹ: chỉ có thế thôi. Hay kèm 罢了 trong văn viết.
+= 无非(就)是 + … | Chẳng qua là, không ngoài | Giảm nhẹ: chỉ có thế thôi. Cuối câu có thể thêm 罢了 hoặc 而已.
 + 他来无非是想借车。 | Nó đến chẳng qua muốn mượn xe.
 + 周末无非就是睡觉、看电视。 | Cuối tuần chẳng qua ngủ với xem tivi.
 x 无非他是医生。 | 他无非是想帮你。 | 无非 đứng sau chủ ngữ, nêu lý do hay nội dung tầm thường, không giới thiệu nghề.

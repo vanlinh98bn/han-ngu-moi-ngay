@@ -49,7 +49,7 @@ B: 别急，往上提一下……好了，走！ | Đừng cuống, nhấc lên 
 * 这还算好的 | "Thế này còn là khá": người quen khổ nói với người mới, có chút tự trào.
 * 边走边问"您下车吗" | Câu hỏi này thực chất là "xin nhường đường". Ai không xuống sẽ tránh sang bên.
 * 跟着我走 | 跟着 + người + động từ = theo ai mà làm.
-@hoithoai 我坐反了 | Tôi đi ngược rồi | Mười giờ rưỡi tối, A Linh xuống nhầm trạm cuối phía bên kia thành phố, đến hỏi nhân viên ga. | 阿玲, đi nhầm hướng | 工作人员, nhân viên ga
+@hoithoai 我坐反了 | Tôi đi ngược rồi | Mười giờ rưỡi tối, A Linh xuống một ga ở tận phía bên kia thành phố, đến hỏi nhân viên ga. | 阿玲, đi nhầm hướng | 工作人员, nhân viên ga
 A: 您好，我的卡刷不出去，显示超时了。 | Chào anh, thẻ của em không quẹt ra được, báo quá giờ.
 B: 我看看。你六点就进站了？在里面待了四个多小时？ | Để tôi xem. Sáu giờ bạn đã vào ga? Ở trong hơn bốn tiếng à?
 A: 说来话长。我下班睡着了，坐过站了；往回坐，又坐反了；后来碰到一个老同学，聊着聊着又坐过了…… | Chuyện dài lắm ạ. Em tan làm ngủ quên nên đi quá trạm; đi ngược lại thì lại nhầm hướng; sau gặp một bạn cũ, nói chuyện mãi lại quá trạm...
@@ -82,7 +82,7 @@ B: 赶得上。这次别睡着了啊，定个闹钟！ | Kịp mà. Lần này �
 = V着V着，(就)… | Đang… thì bỗng… | Động tác kéo dài rồi một việc khác xảy ra ngoài ý muốn.
 + 他看着看着书就睡着了。 | Anh ấy đang đọc sách thì ngủ quên.
 + 走着走着，下起雨来了。 | Đang đi thì trời đổ mưa.
-x 我坐着坐着地铁睡觉。 | 我坐着坐着地铁就睡着了。 | Vế sau phải là kết quả hoặc thay đổi, thường có 就…了.
+x 我坐着坐着睡觉。 | 我坐着坐着就睡着了。 | Vế sau phải là kết quả hoặc thay đổi, thường có 就…了.
 = 边…边… | Vừa… vừa… (hai động tác) | Cùng một người làm hai việc cùng lúc. Với tính chất thì dùng 又…又….
 + 别边走边看手机。 | Đừng vừa đi vừa xem điện thoại.
 + 我们边吃边聊吧。 | Mình vừa ăn vừa nói chuyện nhé.
@@ -107,7 +107,7 @@ viet | Viết 6–8 câu tả một buổi sáng đi làm bằng tàu điện ho
 > + | 大爷，您别生气，来，那边有位小伙子给您让座了，我扶您过去。 | Ông ơi, ông đừng giận, đây, bên kia có cậu nhường ghế cho ông rồi, cháu đỡ ông qua. | Giải quyết nhu cầu thật (chỗ ngồi) trước, không phân xử đúng sai. | n2
 > = | 大爷，她好像不舒服。 | Ông ơi, hình như cô ấy không khỏe. | Nói sự thật nhẹ nhàng, nhưng ông đang nóng. | n3
 > - | 您怎么能强迫别人让座呢？ | Sao ông lại ép người khác nhường ghế được? | Có lý, nhưng tranh luận trước đám đông làm ông mất mặt. | k3
-= n2 | 哼，还是小伙子懂事。你说那个姑娘，好好儿的坐着…… | Hừ, cậu này hiểu chuyện hơn. Cháu xem cô kia, đang yên đang lành ngồi đó...
+= n2 | 哼，还是小伙子懂事。你说那个姑娘，好好儿的，就那么坐着…… | Hừ, cậu này hiểu chuyện hơn. Cháu xem cô kia, đang yên đang lành ngồi đó...
 > + | 我刚才看她脸色特别白，可能是病了又不好意思说。换了您孙女，您也心疼吧？ | Cháu vừa thấy mặt cô ấy tái lắm, chắc ốm mà ngại nói. Là cháu gái ông thì ông cũng thương chứ ạ? | Nhẹ nhàng gợi sự đồng cảm khi ông đã ngồi xuống. | n4
 > = | 是啊是啊。 | Vâng vâng ạ. | Chiều ông cho qua chuyện, cô gái vẫn chịu oan. | k2
 = n3 | 不舒服？年纪轻轻的，能有什么不舒服？ | Không khỏe? Trẻ thế thì có gì mà không khỏe?

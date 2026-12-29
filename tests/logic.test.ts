@@ -2,7 +2,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { dungTrung, soSanh } from "../src/lib/cham";
 import { chamThe, theMoi } from "../src/lib/on-tap";
-import { denHan, docTienDo, RONG, tronTienDo, type TienDo } from "../src/lib/tien-do";
+import { denHan, docTienDo, RONG, trangThai, tronTienDo, type TienDo } from "../src/lib/tien-do";
 
 test("chấm: bỏ qua dấu câu, 您/你 và 儿", () => {
   assert.ok(dungTrung("你贵姓", ["您贵姓？"]));
@@ -42,4 +42,9 @@ test("đọc file sao lưu hỏng thì từ chối", () => {
   assert.equal(docTienDo(null), null);
   assert.equal(docTienDo({ v: 2 }), null);
   assert.deepEqual(docTienDo({ v: 1 })?.bai, {});
+});
+
+test("học xong một chặng thì chủ đề đã là đang học, dù chưa xong phần nào", () => {
+  assert.equal(trangThai({ ...RONG, bai: { "05": { phan: {}, chang: { "1-1": 1 }, t: 1 } } }, "05"), "dang");
+  assert.equal(trangThai(RONG, "05"), "chua");
 });

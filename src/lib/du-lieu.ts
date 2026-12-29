@@ -1,4 +1,5 @@
 import chiMuc from "@/data/chi-muc.json";
+import { baoLoi } from "./bao-loi";
 import type { Cap, ChuDe, ChuDeGon, MauCau, NguPhap, TuVung, BaiTap } from "./kieu";
 
 export const CAP = chiMuc.cap as Cap[];
@@ -13,12 +14,21 @@ export type MauCoBai = Pick<MauCau, "id" | "zh" | "py" | "vi" | "hoanCanh"> & { 
 export type NguPhapCoBai = NguPhap & { cd: string };
 export type PhanXa = Extract<BaiTap, { loai: "tl" | "viet" }> & { cd: string };
 
+/** Tải hỏng thì thử lại một lần; vẫn hỏng thì báo để người học tải lại trang, thay vì quay mãi. */
+const tai = <T,>(f: () => Promise<{ default: unknown }>): Promise<T> =>
+  f().catch((e) => {
+    if (typeof window === "undefined") throw e;
+    return new Promise((r) => setTimeout(r, 1500)).then(f).catch(() => {
+      baoLoi("tai");
+      return new Promise<never>(() => {});
+    });
+  }).then((m) => m.default as T);
 // Các bảng lớn chỉ tải khi trang cần.
-export const taiChuDe = (ma: string) => import(`@/data/chu-de/${ma}.json`).then((m) => m.default as unknown as ChuDe);
-export const taiTuVung = () => import("@/data/tu-vung.json").then((m) => m.default as unknown as TuCoBai[]);
-export const taiMauCau = () => import("@/data/mau-cau.json").then((m) => m.default as unknown as MauCoBai[]);
-export const taiNguPhap = () => import("@/data/ngu-phap.json").then((m) => m.default as unknown as NguPhapCoBai[]);
-export const taiPhanXa = () => import("@/data/phan-xa.json").then((m) => m.default as unknown as PhanXa[]);
+export const taiChuDe = (ma: string) => tai<ChuDe>(() => import(`@/data/chu-de/${ma}.json`));
+export const taiTuVung = () => tai<TuCoBai[]>(() => import("@/data/tu-vung.json"));
+export const taiMauCau = () => tai<MauCoBai[]>(() => import("@/data/mau-cau.json"));
+export const taiNguPhap = () => tai<NguPhapCoBai[]>(() => import("@/data/ngu-phap.json"));
+export const taiPhanXa = () => tai<PhanXa[]>(() => import("@/data/phan-xa.json"));
 
 /** Mã chủ đề nằm trong mã từ / mẫu câu / bài tập: v01-03 → 01. */
 export const maTuId = (id: string) => id.slice(1, 3);

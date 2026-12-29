@@ -29,7 +29,7 @@ export function danhSach(tuBai = 1, denBai = 80) {
     for (const t of c.tuVung) { them(t.zh, "nu", n); them(t.vd.zh, "nu", n); }
     for (const m of c.mauCau) them(m.zh, "nu", n);
     for (const k of c.khauNgu) for (const x of k.cach) them(x.zh, "nu", n);
-    for (const g of c.nguPhap) { for (const v of g.viDu) them(v.zh, "nu", n); }
+    for (const g of c.nguPhap) { for (const v of g.viDu) them(v.zh, "nu", n); for (const l of g.loiSai) them(l.dung, "nu", n); }
     const app = laNam(c.thucChien.vaiApp) ? "nam" : "nu2";
     for (const x of Object.values(c.thucChien.nut)) { them(x.zh, app, n); x.chon.forEach((y) => them(y.zh, "nu", n)); }
   }

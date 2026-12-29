@@ -30,7 +30,7 @@ Buổi họp thứ hai, sếp Trần đặt bản báo cáo xuống: "Cái này 
 这一点您说得对，是我没做好。 | Điểm này anh nói đúng, là em làm chưa tốt. | Nhận phần đúng. | 这一点 | 我漏了一个数字。 = Em sót một con số. ; 明天中午以前改好。 = Trước trưa mai em sửa xong. | Nhận đúng phần, không nhận tất.
 至于第三页，我想说明一下当时的情况。 | Còn trang ba, em muốn giải thích tình hình lúc đó. | Giải thích sau khi đã nhận. | 第三页 | 我不是找理由，只是想让您了解。 = Em không viện cớ, chỉ muốn anh nắm. ; 这部分是按客户要求做的。 = Phần này làm theo yêu cầu của khách. | Thứ tự: nhận trước, giải thích sau.
 我需要一点儿时间想想，明天回您，行吗？ | Em cần chút thời gian nghĩ, mai em trả lời anh nhé? | Khi đang quá xúc động. | 明天 | 我现在有点儿乱。 = Giờ em hơi rối. ; 我不想急着回答。 = Em không muốn trả lời vội. | Dừng lại không phải là thua.
-你的意见我接受，可是请别这么说我。 | Ý kiến của bạn mình nhận, nhưng xin đừng nói mình như thế. | Khi lời chê động tới con người. | Câu cố định | 请就工作说工作。 = Xin nói đúng công việc. ; 下次可以单独跟我说吗？ = Lần sau nói riêng với mình được không? | Tách nội dung với cách nói.
+你的意见我接受，可是请别这么说我。 | Ý kiến của bạn mình nhận, nhưng xin đừng nói mình như thế. | Khi lời chê động tới con người. | Câu cố định | 请就事论事。 = Xin chỉ bàn vào việc. ; 下次可以单独跟我说吗？ = Lần sau nói riêng với mình được không? | Tách nội dung với cách nói.
 别往心里去，他不是针对你。 | Đừng để bụng, anh ấy không nhắm vào bạn. | An ủi đồng nghiệp. | Câu cố định | 他对谁都这样。 = Anh ấy với ai cũng thế. ; 他说你，是因为觉得你能做好。 = Anh ấy nói bạn vì thấy bạn làm tốt được. | 往心里去 = để trong lòng.
 被骂了以后，我一晚上没睡着。 | Bị mắng xong cả đêm mình không ngủ. | Kể thật cảm giác. | 一晚上 | 第二天再看，他说的有一半是对的。 = Hôm sau nhìn lại, anh ấy nói đúng một nửa. ; 另一半，我不同意。 = Nửa còn lại mình không đồng ý. | Một đêm giúp tách đúng khỏi sai.
 就算他说得难听，也可能有道理。 | Dù anh ấy nói khó nghe, cũng có thể có lý. | Tự nhủ. | 说得难听 | 先看内容，再看口气。 = Xem nội dung trước, giọng điệu sau. ; 有用的留下，没用的扔掉。 = Có ích thì giữ, vô ích thì vứt. | 就算…也 = cho dù… cũng.
@@ -98,7 +98,7 @@ tunhien | Khách chê: "Thiết kế xấu quá". | 谢谢您说实话。您觉�
 ht | A: 经理今天说了我一顿，我想辞职。 ## B: ___ | 别往心里去，咱们看看他说的哪句有用。 / 他说得对，你就是不行。 / 经理姓陈。 | Đỡ cảm xúc, lọc phần có ích.
 tl | Giáo viên nói bài của bạn "không có chính kiến". Đáp lại 3–5 câu. | 老师，谢谢您告诉我。您能举个例子吗，是哪一段让您觉得没有自己的看法？我光想着用难的词，可能没说清楚我怎么想。这一点我接受。我想重写第二段，星期三再请您看看，可以吗？ | Cảm ơn ; Hỏi cụ thể ; Có kế hoạch sửa
 viet | Viết 6–8 câu về một lời phê bình từng giúp bạn. | 大学第一次演讲，老师只说了一句："你一直在跟地板说话。"大家都笑了，我脸红得像西红柿。那天晚上我很生气，觉得他让我下不来台。第二天，我把录像看了一遍，三分钟里，我看了地板两分四十秒。后来每次说话以前，我都先找一双友好的眼睛。去年我在公司介绍项目，有人说："你说话很有力量。"我想起了那块地板，也想起了那位老师。 | Có lời phê bình ; Có chuyển biến ; Có kết quả
-@thucchien 婆婆的汤 | Lần đầu bạn nấu cơm mời bố mẹ người yêu. Bác gái nếm một thìa canh, đặt xuống: "Mặn thế này thì ăn sao?" | Bạn | 阿姨, mẹ người yêu | Giữ được lòng tự trọng và bữa cơm
+@thucchien 第一次给阿姨做汤 | Lần đầu bạn nấu cơm mời bố mẹ người yêu. Bác gái nếm một thìa canh, đặt xuống: "Mặn thế này thì ăn sao?" | Bạn | 阿姨, mẹ người yêu | Giữ được lòng tự trọng và bữa cơm
 = n1 | 这汤太咸了，你平时在家不做饭吧？ | Canh mặn quá, bình thường ở nhà cháu không nấu ăn phải không?
 > + | 阿姨，是有点儿咸了，我一紧张就多放了一勺。您喝汤喜欢多淡？ | Bác ơi, đúng là hơi mặn, cháu hồi hộp nên lỡ cho thêm một thìa. Bác thích canh nhạt cỡ nào ạ? | Nhận phần đúng, bỏ qua phần mỉa, hỏi sang việc sửa. | n2
 > = | 对不起，对不起，我重新做。 | Xin lỗi bác, cháu làm lại ạ. | Lễ phép, nhưng hoảng quá. | n3
@@ -109,7 +109,7 @@ viet | Viết 6–8 câu về một lời phê bình từng giúp bạn. | 大�
 = n3 | 重新做得等到几点？坐下坐下。 | Làm lại thì đợi đến mấy giờ? Ngồi xuống, ngồi xuống.
 > + | 那有没有什么办法，能让它不这么咸？您经验多。 | Thế có cách nào cho bớt mặn không ạ? Bác nhiều kinh nghiệm. | Lấy lại bình tĩnh, hỏi kinh nghiệm. | n2
 > - | （低头不说话，一直到吃完） | (Cúi đầu im lặng tới hết bữa) | Bác tưởng bạn giận. | k3
-= n4 | 你来，我告诉你。我刚结婚那年，把糖当成盐，你叔叔吃了三天甜菜。 | Lại đây bác chỉ. Năm bác mới cưới, bác nhầm đường thành muối, bác trai ăn đồ ngọt ba ngày.
+= n4 | 你来，我告诉你。我刚结婚那年，把糖当成盐，你叔叔吃了三天甜的菜。 | Lại đây bác chỉ. Năm bác mới cưới, bác nhầm đường thành muối, bác trai ăn đồ ngọt ba ngày.
 > + | 哈哈，叔叔什么都没说？ | Ha ha, bác trai không nói gì ạ? | Mời kể tiếp: căn bếp có hai người cùng cười. | k1
 > = | 那我比您强一点儿。 | Thế cháu khá hơn bác một chút. | Đùa hơi sớm, may là bác cười. | k2
 ! k1 | tot | Bác về, để lại lọ dưa muối tự làm | Bạn nhận đúng một thìa muối, không nhận mình là người vụng. Lời chê hóa thành bài học nấu canh.

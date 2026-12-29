@@ -67,10 +67,8 @@ function OnThe({ dong }: { dong: () => void }) {
   const zh = t?.zh;
   const tuDoc = d.hoSo.tuDoc;
   useEffect(() => { if (zh && tuDoc) void doc(zh); }, [zh, tuDoc, xong]);
-  if (!mat) return <DangTai />;
-  if (!hang.length || !t)
-    return <Trong tieuDe={`Xong buổi ôn: ${xong} thẻ`}><p className="mb-4">Lịch ôn đã được xếp lại theo mức bạn chọn.</p><Nut onClick={dong}>Về trang ôn tập</Nut></Trong>;
   const cham = (n: MucNho) => {
+    if (!t) return;
     onThe(t.id, n);
     setLat(false);
     if (n === "chua") setHang([...hang.slice(1, 4), t.id, ...hang.slice(4)]);
@@ -79,6 +77,19 @@ function OnThe({ dong }: { dong: () => void }) {
       setXong(xong + 1);
     }
   };
+  // Máy tính: phím cách hoặc Enter để lật, 1–2–3 để chấm.
+  useEffect(() => {
+    const f = (e: KeyboardEvent) => {
+      if (!t || e.target instanceof HTMLButtonElement || e.target instanceof HTMLInputElement) return;
+      if (!lat && (e.key === " " || e.key === "Enter")) { e.preventDefault(); setLat(true); }
+      else if (lat && "123".includes(e.key)) cham((["chua", "motphan", "roi"] as const)[Number(e.key) - 1]);
+    };
+    window.addEventListener("keydown", f);
+    return () => window.removeEventListener("keydown", f);
+  });
+  if (!mat) return <DangTai />;
+  if (!hang.length || !t)
+    return <Trong tieuDe={`Xong buổi ôn: ${xong} thẻ`}><p className="mb-4">Lịch ôn đã được xếp lại theo mức bạn chọn.</p><Nut onClick={dong}>Về trang ôn tập</Nut></Trong>;
   const ngan = [...t.zh].length <= 4;
   return (
     <div className="mx-auto max-w-2xl">

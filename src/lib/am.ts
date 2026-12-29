@@ -38,7 +38,10 @@ function phat(src: string, p: number) {
     };
     a.onended = () => het(true);
     a.onerror = () => {
-      if (p === phien) dat({ khoa: null, loi: true });
+      if (p === phien) {
+        dat({ khoa: null, loi: true });
+        setTimeout(() => tt.loi && dat(IM), 5000);
+      }
       het(false);
     };
     a.src = src;
@@ -51,6 +54,8 @@ function phat(src: string, p: number) {
     });
   });
 }
+/** Tải sẵn tiếng của câu sắp tới để bấm sang là nghe được ngay. */
+export const taiTruoc = (zh: string) => void fetch(fileAm(zh)).catch(() => {});
 export type LuotDoc = { zh: string; khoa: string };
 /** Đọc lần lượt từng câu; `khoa` cho giao diện biết câu nào đang được đọc. */
 export async function docDay(ds: LuotDoc[], nghi = 350) {
@@ -59,7 +64,7 @@ export async function docDay(ds: LuotDoc[], nghi = 350) {
   for (const [i, x] of ds.entries()) {
     if (p !== phien) return false;
     dat({ khoa: x.khoa, loi: false });
-    if (ds[i + 1]) void fetch(fileAm(ds[i + 1].zh)).catch(() => {});
+    if (ds[i + 1]) taiTruoc(ds[i + 1].zh);
     if (!(await phat(fileAm(x.zh), p))) {
       if (p === phien && tt.khoa === x.khoa) dat(IM);
       return false;

@@ -52,7 +52,7 @@ B: 楼下大爷每天问我"吃了吗"，我每天认真地回答，连吃了几
 A: 哈哈哈！那是打招呼！ | Ha ha ha! Đó là chào hỏi mà!
 B: 我以为他要请我吃饭，等了三个星期。 | Mình tưởng bác định mời cơm, đợi ba tuần.
 A: 那我们有没有误解你的时候？ | Thế có lúc nào bọn mình hiểu sai bạn không?
-B: 有啊。我第一天就问你多大了，你的脸一下子变了。 | Có chứ. Ngày đầu mình hỏi bạn bao nhiêu tuổi, mặt bạn đổi sắc luôn.
+B: 有啊。我第一天就问你多大了，你的脸色一下子就变了。 | Có chứ. Ngày đầu mình hỏi bạn bao nhiêu tuổi, mặt bạn đổi sắc luôn.
 A: 对！我还想，这个人怎么这么直接？ | Đúng! Mình còn nghĩ sao người này thẳng thế?
 B: 在越南语里，不知道年龄，就不知道怎么叫你。"我"和"你"有几十种说法。 | Trong tiếng Việt, không biết tuổi thì không biết gọi bạn thế nào. "Tôi" với "bạn" có mấy chục cách nói.
 A: 原来你是想尊重我！我还沉默了一整天。 | Hóa ra bạn muốn tôn trọng mình! Mình còn im lặng cả ngày.
@@ -97,9 +97,9 @@ tunhien | Hàng xóm Trung Quốc gặp bạn ở thang máy: "吃了吗？" | �
 ht | A: 这个计划……我们再研究研究吧。 ## B: ___ | 好的。您觉得哪一部分需要调整？ / 太好了，那明天签合同！ / 研究多久？三天？ | Mở lối cho lời thật.
 tl | Kể một lần hiểu nhầm vì khác văn hóa (5–7 câu). | 我的美国同事第一次来我家，我妈问他："你一个月赚多少？"他愣住了，看着我，眼神在求救。我赶快说："在我们这儿，这意味着她把你当自己人。"他想了想，反问我妈："阿姨，您觉得我应该赚多少？"我妈认真地看了他半天，说："应该多一点儿，你太瘦了。"大家都笑了。尽管他到走的时候也没说数字，我妈还是给他装了两盒菜。 | Có tình huống ; Có giải thích ; Kết ấm
 viet | Viết 8–10 câu: một câu nói trong tiếng Việt khó dịch sang tiếng Trung, và điều nằm sau nó. | 越南语里有一句话，我一直翻译不好。妈妈打电话，最后总是说："Ăn cơm chưa con?"意思是"吃饭了吗，孩子"。可是有时候已经晚上十一点了，她还这么问。朋友说，这就是打招呼，跟你们一样。我觉得不完全是。她想问的可能是，你今天累不累，有没有人陪你，钱够不够。她在表达感情方面很笨，只会问饭。我以前总是回答"吃了吃了"，然后就挂了。现在我会告诉她吃了什么，跟谁吃的，好不好吃。她听得很认真，好像我说的不是饭，是我。 | Có câu gốc ; Có lớp nghĩa sau ; Có thay đổi trong cách đáp
-@thucchien 第一次见面的礼物 | Bạn làm phiên dịch. Khách Pháp tặng đối tác Trung Quốc một chiếc đồng hồ để bàn rất đẹp. Phòng họp bỗng im lặng ("送钟" nghe như "送终", đưa tang). | Bạn, phiên dịch | 赵总, đối tác Trung Quốc | Cứu cả hai bên khỏi hiểu lầm
+@thucchien 第一次见面的礼物 | Bạn làm phiên dịch. Khách Pháp tặng đối tác Trung Quốc một chiếc đồng hồ để bàn rất đẹp. Phòng họp bỗng im lặng ("送钟" nghe như "送终", lo hậu sự cho người mất). | Bạn, phiên dịch | 赵总, đối tác Trung Quốc | Cứu cả hai bên khỏi hiểu lầm
 = n1 | （看着钟，笑容没了）……这个，是什么意思？ | (Nhìn đồng hồ, tắt nụ cười) ... Cái này là ý gì?
-> + | 赵总，在法国，送钟意味着珍惜跟您在一起的时间，是很重的心意。他不知道中文里的谐音。 | Anh Triệu, ở Pháp, tặng đồng hồ có nghĩa là trân trọng thời gian bên anh, tấm lòng rất nặng. Ông ấy không biết sự đồng âm trong tiếng Trung. | Dịch ý định, và giải thích vì sao có hiểu lầm. | n2
+> + | 赵总，他送钟，是想说他很珍惜跟您在一起的时间，是很重的心意。他不知道中文里的谐音。 | Anh Triệu, ông ấy tặng đồng hồ là muốn nói rất trân trọng thời gian bên anh, tấm lòng rất nặng. Ông ấy không biết sự đồng âm trong tiếng Trung. | Dịch ý định, và giải thích vì sao có hiểu lầm. | n2
 > = | 对不起，他不是故意的。 | Xin lỗi anh, ông ấy không cố ý. | Xin lỗi đúng, nhưng chưa ai hiểu gì. | n3
 > - | （不翻译，假装没看见） | (Không dịch, giả vờ không thấy) | Hai bên cùng hiểu sai trong im lặng. | k3
 = n2 | 哦……原来是这样。那他为什么脸红了？ | Ồ... ra là vậy. Thế sao ông ấy đỏ mặt?

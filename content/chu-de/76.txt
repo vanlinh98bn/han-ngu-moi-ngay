@@ -79,7 +79,7 @@ B: 什么？！那这些灯是给谁看的？ | Cái gì?! Thế mấy ngọn đ
 + 孩子正处于学习语言的最好阶段。 | Trẻ đang ở giai đoạn tốt nhất để học ngôn ngữ.
 + 手机一直处于关机状态。 | Điện thoại luôn trong trạng thái tắt.
 x 我处于厨房。 | 我在厨房。 | Nơi chốn cụ thể dùng 在.
-= V + 得上 / 不上 | V kịp, V tới được / không tới | Khả năng đạt tới: 跟得上, 比不上, 赶不上, 看不上.
+= V + 得上 / 不上 | V kịp, V tới được / không tới | Khả năng đạt tới: 跟得上, 比不上, 赶不上. Riêng 看不上 nghĩa là chê, không ưng.
 + 你走慢点儿，我跟不上。 | Đi chậm thôi, mình không theo kịp.
 + 外面的菜比不上你做的。 | Đồ ăn ngoài không bằng món bạn nấu.
 x 我不跟上你。 | 我跟不上你。 | 不 nằm giữa động từ và 上.
