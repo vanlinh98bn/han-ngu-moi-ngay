@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { doc } from "@/lib/am";
-import { CHU_DE, maTuId, taiChuDe, taiMauCau, taiTuVung, timChuDe } from "@/lib/du-lieu";
+import { CHU_DE, maTuId, taiChuDe, taiCoBan, taiMauCau, taiTuVung, timChuDe } from "@/lib/du-lieu";
 import { tron } from "@/lib/cham";
 import { ghiLanLam, onThe, useTienDo } from "@/lib/kho";
 import type { BaiTap, ChuDe } from "@/lib/kieu";
@@ -59,8 +59,8 @@ function OnThe({ dong }: { dong: () => void }) {
   const [lat, setLat] = useState(false);
   const [xong, setXong] = useState(0);
   useEffect(() => {
-    void Promise.all([taiTuVung(), taiMauCau()]).then(([v, m]) =>
-      setMat(new Map([...v.map((t) => [t.id, { id: t.id, zh: t.zh, py: t.py, vi: t.vi, them: t.vd.zh, themVi: t.vd.vi }] as const), ...m.map((t) => [t.id, { id: t.id, zh: t.zh, py: t.py, vi: t.vi, them: "", themVi: t.hoanCanh }] as const)])),
+    void Promise.all([taiTuVung(), taiMauCau(), taiCoBan()]).then(([v, m, cb]) =>
+      setMat(new Map([...v.map((t) => [t.id, { id: t.id, zh: t.zh, py: t.py, vi: t.vi, them: t.vd.zh, themVi: t.vd.vi }] as const), ...m.map((t) => [t.id, { id: t.id, zh: t.zh, py: t.py, vi: t.vi, them: "", themVi: t.hoanCanh }] as const), ...cb.flatMap((b) => b.cau.map((c) => [c.id, { id: c.id, zh: c.zh, py: c.py, vi: c.vi, them: "", themVi: c.khi }] as const))])),
     );
   }, []);
   const t = mat?.get(hang[0]);
@@ -127,6 +127,11 @@ function LamLaiSai({ dong }: { dong: () => void }) {
 }
 
 const TU_CHAM = new Set(["chon", "dien", "xep", "sua", "tunhien", "ht"]);
+/** Hỏi nghĩa từng từ của một chủ đề, đáp án nhiễu lấy trong `kho`. */
+export const hoiTu = (c: ChuDe, kho: ChuDe["tuVung"], rnd: () => number = Math.random) => c.tuVung.map((t): BaiTap => {
+  const luaChon = tron([t.zh, ...tron(kho.filter((x) => x.id !== t.id && x.vi !== t.vi), rnd).slice(0, 3).map((x) => x.zh)], rnd);
+  return { id: `q${t.id.slice(1)}`, loai: "chon", de: `___ ：${t.vi}`, luaChon, dapAn: luaChon.indexOf(t.zh), giai: `${t.zh} (${t.py}): ${t.vi}. Ví dụ: ${t.vd.zh}` };
+});
 /** Bài tổng hợp: 14 câu có đáp án cố định và 6 câu hỏi nghĩa từ, trải đều năm chủ đề. */
 export function soanTongHop(cd: ChuDe[], rnd: () => number = Math.random): BaiTap[] {
   const lay = (n: number, f: (c: ChuDe) => BaiTap[]) => {
@@ -139,11 +144,7 @@ export function soanTongHop(cd: ChuDe[], rnd: () => number = Math.random): BaiTa
     return kq;
   };
   const tatCa = cd.flatMap((c) => c.tuVung);
-  const hoiTu = (c: ChuDe) => c.tuVung.map((t): BaiTap => {
-    const luaChon = tron([t.zh, ...tron(tatCa.filter((x) => x.id !== t.id && x.vi !== t.vi), rnd).slice(0, 3).map((x) => x.zh)], rnd);
-    return { id: `q${t.id.slice(1)}`, loai: "chon", de: `___ ：${t.vi}`, luaChon, dapAn: luaChon.indexOf(t.zh), giai: `${t.zh} (${t.py}): ${t.vi}. Ví dụ: ${t.vd.zh}` };
-  });
-  return tron([...lay(14, (c) => c.baiTap.filter((b) => TU_CHAM.has(b.loai))), ...lay(6, hoiTu)], rnd);
+  return tron([...lay(14, (c) => c.baiTap.filter((b) => TU_CHAM.has(b.loai))), ...lay(6, (c) => hoiTu(c, tatCa, rnd))], rnd);
 }
 export function TrangTongHop({ so }: { so: number }) {
   const ds = useMemo(() => CHU_DE.slice((so - 1) * 5, so * 5), [so]);

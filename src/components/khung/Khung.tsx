@@ -1,5 +1,5 @@
 "use client";
-import { BookMarked, Bot, Flame, Gamepad2, Home, Languages, LayoutGrid, Map, Menu, MessagesSquare, RotateCcw, UserRound, X, Zap } from "lucide-react";
+import { BookMarked, Bot, Flame, Gamepad2, Home, Languages, LayoutGrid, MessageCircle, Map, Menu, MessagesSquare, RotateCcw, UserRound, X, Zap } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
@@ -17,6 +17,7 @@ import { Nut } from "../ui";
 
 const MUC: { href: string; ten: string; Icon: typeof Home; mau: Mau }[] = [
   { href: "/", ten: "Trang chủ", Icon: Home, mau: "lam" },
+  { href: "/co-ban", ten: "Giao tiếp", Icon: MessageCircle, mau: "la" },
   { href: "/chu-de", ten: "80 chủ đề", Icon: LayoutGrid, mau: "cam" },
   { href: "/lo-trinh", ten: "Lộ trình", Icon: Map, mau: "ngoc" },
   { href: "/tro-choi", ten: "Trò chơi", Icon: Gamepad2, mau: "hong" },
@@ -27,7 +28,7 @@ const MUC: { href: string; ten: string; Icon: typeof Home; mau: Mau }[] = [
   { href: "/gia-su", ten: "Gia sư AI", Icon: Bot, mau: "man" },
   { href: "/ho-so", ten: "Hồ sơ, đồng bộ", Icon: UserRound, mau: "do" },
 ];
-const CHAN_TRANG: Record<string, string> = { "/": "Trang chủ", "/chu-de": "Chủ đề", "/tro-choi": "Trò chơi", "/on-tap": "Ôn tập", "/ho-so": "Hồ sơ" };
+const CHAN_TRANG: Record<string, string> = { "/": "Trang chủ", "/co-ban": "Giao tiếp", "/chu-de": "Chủ đề", "/tro-choi": "Trò chơi", "/on-tap": "Ôn tập", "/ho-so": "Hồ sơ" };
 
 /** Đếm thời gian học: chỉ tính khi trang đang mở và có thao tác trong 2 phút gần nhất. */
 function useDemGio() {
@@ -124,7 +125,7 @@ export function Khung({ children }: { children: ReactNode }) {
       <BaoLoiAm />
       <BaoLoiApp />
       {bao && <p role="status" className="fixed inset-x-4 bottom-24 z-50 mx-auto max-w-md rounded-2xl bg-muc px-5 py-3.5 text-center font-medium text-white shadow-lg lg:bottom-6">{bao}</p>}
-      <nav aria-label="Điều hướng nhanh" className="fixed inset-x-0 bottom-0 z-10 grid grid-cols-5 border-t-2 border-vien bg-giay pb-[env(safe-area-inset-bottom)] lg:hidden">
+      <nav aria-label="Điều hướng nhanh" className="fixed inset-x-0 bottom-0 z-10 grid grid-cols-6 border-t-2 border-vien bg-giay pb-[env(safe-area-inset-bottom)] lg:hidden">
         {MUC.filter((m) => CHAN_TRANG[m.href]).map(({ href, Icon, mau }) => (
           <Link key={href} href={href} aria-current={dangO(href) ? "page" : undefined} className={`${lopMau(mau)} relative flex min-h-16 flex-col items-center justify-center gap-0.5 text-[0.75rem] font-semibold ${dangO(href) ? "text-(--d)" : "text-nhat"}`}>
             <span className={`grid h-8 w-12 place-items-center rounded-full transition-colors ${dangO(href) ? "bg-(--m) text-white" : "bg-(--n) text-(--m)"}`}><Icon size={20} aria-hidden /></span>

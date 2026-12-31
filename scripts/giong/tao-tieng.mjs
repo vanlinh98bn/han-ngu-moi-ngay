@@ -1,4 +1,5 @@
 // npm run tieng                     xuất câu còn thiếu hoặc đã đổi pinyin ra .giong/kho/cau.json
+// npm run tieng -- het              xuất mọi câu để đọc lại từ đầu (đổi giọng, đổi nhịp)
 // npm run tieng -- nhap <thư mục>   nhận file tiếng tải về từ kho tao-tieng, ghi vào public/am
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import path from "node:path";
@@ -27,7 +28,7 @@ if (lenh === "nhap") {
   writeFileSync(BANG, `{\n${Object.entries(bang).sort().map(([a, b]) => `"${a}":"${b}"`).join(",\n")}\n}\n`);
   console.log(`Nhận ${n} file, bỏ ${bo} file thừa, còn thiếu ${conThieu(ds).length}.`);
 } else {
-  const thieu = conThieu(ds);
-  writeFileSync(path.join(KHO, "kho/cau.json"), `[\n${thieu.map((x) => JSON.stringify([x.m, x.giong, x.am, x.zh, x.goc])).join(",\n")}\n]\n`);
+  const thieu = lenh === "het" ? ds : conThieu(ds);
+  writeFileSync(path.join(KHO, "kho/cau.json"), `[\n${thieu.map((x) => JSON.stringify([x.m, x.giong, x.am, x.zh, x.goc, x.noi])).join(",\n")}\n]\n`);
   console.log(`Cần ${ds.length} câu, phải tạo ${thieu.length}. Đã ghi .giong/kho/cau.json.`);
 }

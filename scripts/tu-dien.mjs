@@ -14,7 +14,7 @@ export function docTuDien(chu) {
     return [zh, py, vi];
   });
 }
-export function lamTuDien(kq, chuTuDien, goc) {
+export function lamTuDien(kq, chuTuDien, goc, coBan = []) {
   const tieng = (zh) => (existsSync(path.join(goc, "public", duongAm(zh))) ? 1 : 0);
   const tu = new Map();
   for (const c of kq) for (const t of c.tuVung) if (chiHan(t.zh) && !tu.has(t.zh)) tu.set(t.zh, [t.zh, t.py, t.vi, c.ma, tieng(t.zh)]);
@@ -27,6 +27,7 @@ export function lamTuDien(kq, chuTuDien, goc) {
   const doan = [];
   const di = (x) => { if (typeof x === "string") doan.push(...(x.match(HAN) ?? [])); else if (x && typeof x === "object") Object.values(x).forEach(di); };
   di(kq);
+  di(coBan);
   const may = new Intl.Segmenter("zh", { granularity: "word" });
   const dem = new Map();
   for (const d of doan) for (const s of may.segment(d)) dem.set(s.segment, (dem.get(s.segment) ?? 0) + 1);

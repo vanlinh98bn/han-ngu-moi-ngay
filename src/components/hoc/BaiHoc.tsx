@@ -12,7 +12,7 @@ import { GioiThieu, HoiChon, HoiDungSai, HoiGhep, HoiGo, HoiXep, Truyen } from "
 
 const KHEN = ["Chuẩn!", "Tai thính đấy!", "太棒了！", "Ngon lành!", "厉害！", "Quá mượt!"];
 const MAU_GIAY = ["#1d63c4", "#f2b705", "#2f9e6b", "#e4572e", "#7bb5f5"];
-const cauDoc = (b: Buoc) => (b.k === "tu" ? b.tu.zh : b.k === "mau" ? b.m.zh : "nghe" in b ? (b.nghe ? b.zh : null) : b.k === "dungsai" || b.k === "go" ? b.zh : null);
+const cauDoc = (b: Buoc) => (b.k === "tu" ? b.tu.zh : b.k === "mau" ? b.m.zh : b.k === "cb" ? b.c.zh : b.k === "chon" && b.docDe && b.deTrung ? b.deTrung : "nghe" in b ? (b.nghe ? b.zh : null) : b.k === "dungsai" || b.k === "go" ? b.zh : null);
 
 /** Câu báo kết quả. Xếp câu theo nghĩa có thể có trật tự khác vẫn đúng, nên chỉ nói là khác câu mẫu. */
 const baoSai = (b: Buoc) => (b.k === "ghep" ? "Nhầm hơi nhiều, để ý lại nghĩa nhé" : b.k === "xep" && !b.nghe ? "Khác câu mẫu, so lại nhé" : "Chưa đúng, lát nữa gặp lại");
@@ -81,7 +81,7 @@ export function BaiHoc({ ten, buoc, tuDien, dong, khiXong, cuoi }: { ten: string
     if (ok && i < buoc.length) setDung(dung + 1);
     if (!ok) {
       if (b.k !== "ghep") setHang([...hang, b]);
-      if ("id" in b && /^[vm]\d/.test(b.id)) danhDau(b.id, { canOn: true, thuoc: false });
+      if ("id" in b && /^(?:[vm]\d|mc)/.test(b.id)) danhDau(b.id, { canOn: true, thuoc: false });
     }
     if (b.k !== "ghep" && b.zh && hoSo.tuDoc) henDoc.current = setTimeout(() => void doc(b.zh, "chinh"), 450);
   };

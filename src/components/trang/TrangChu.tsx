@@ -2,6 +2,7 @@
 import { Check, Play } from "lucide-react";
 import Link from "next/link";
 import { CAP, CHU_DE, TONG_BAI } from "@/lib/du-lieu";
+import { BAI_CO_BAN, baiCoBanKe, xongCoBan } from "@/lib/co-ban";
 import { hinhBai } from "@/lib/hinh";
 import { useDaMo, useTienDo } from "@/lib/kho";
 import { PHAN } from "@/lib/kieu";
@@ -36,6 +37,8 @@ export function TrangChu() {
   const sai = cauSaiConLai(d).length;
   const xp = tongXp(d);
   const bac = bacHoc(xp);
+  const cb = baiCoBanKe(d);
+  const cbXong = BAI_CO_BAN.filter((b) => xongCoBan(d, b.ma)).length;
   const goiY = [...dang.slice(1), ...chua.filter((c) => c.ma !== tiep.ma)].slice(0, 3);
   const loi = phutNay >= mucTieu ? "Hôm nay đủ mục tiêu rồi, giỏi quá!" : the ? `Có ${the} thẻ chờ ôn, làm nhanh rồi học bài mới nhé.` : chuoi > 1 ? `${chuoi} ngày liền rồi, giữ lửa nhé!` : "Hôm nay mình học một chặng ngắn nhé!";
   return (
@@ -50,7 +53,7 @@ export function TrangChu() {
 
       <section className="grid gap-4 lg:grid-cols-[1.6fr_1fr]">
         <div className="mau-lam">
-          <div className="khoi flex h-full flex-col gap-4 p-5 sm:p-7">
+          {cb ? <HocCoBan b={cb} xong={cbXong} chuDe={dang.length ? tiep : undefined} /> : <div className="khoi flex h-full flex-col gap-4 p-5 sm:p-7">
             <div className="flex items-center gap-4">
               <span aria-hidden className="grid size-24 shrink-0 place-items-center rounded-3xl bg-white/20 text-6xl">{hinhBai(tiep.ma)}</span>
               <div className="min-w-0">
@@ -65,7 +68,7 @@ export function TrangChu() {
               </div>
             </div>
             <Link href={`/chu-de/${tiep.ma}/${phan}`} className="mt-auto inline-flex min-h-15 items-center justify-center gap-2.5 rounded-2xl border-b-6 border-nang-dam bg-nang px-8 text-xl font-bold text-muc hover:brightness-105 active:translate-y-1 active:border-b-2"><Play size={24} aria-hidden fill="currentColor" />{dang.length ? "Học tiếp" : "Bắt đầu học"}</Link>
-          </div>
+          </div>}
         </div>
         <div className="the mau-cam flex flex-col gap-4 p-5">
           <div className="flex items-center gap-4">
@@ -127,6 +130,27 @@ export function TrangChu() {
           ))}
         </dl>
       </section>
+    </div>
+  );
+}
+/** Chưa học hết phần giao tiếp hằng ngày thì trang chủ dẫn vào đó trước. */
+function HocCoBan({ b, xong, chuDe }: { b: (typeof BAI_CO_BAN)[number]; xong: number; chuDe?: (typeof CHU_DE)[number] }) {
+  return (
+    <div className="khoi flex h-full flex-col gap-4 p-5 sm:p-7">
+      <div className="flex items-center gap-4">
+        <span aria-hidden className="grid size-24 shrink-0 place-items-center rounded-3xl bg-white/20 text-6xl">{b.hinh}</span>
+        <div className="min-w-0">
+          <p className="font-semibold">Giao tiếp hằng ngày, bài {BAI_CO_BAN.indexOf(b) + 1}</p>
+          <h2 className="text-2xl leading-tight font-bold">{b.ten}</h2>
+          <p lang="zh-Hans" className="text-lg">{b.zh}</p>
+        </div>
+      </div>
+      <div>
+        <p className="mb-1.5 flex justify-between gap-3 font-semibold"><span>Đã xong</span><span className="tabular-nums">{xong}/{BAI_CO_BAN.length} bài</span></p>
+        <div role="progressbar" aria-label="Tiến độ giao tiếp hằng ngày" aria-valuemin={0} aria-valuemax={BAI_CO_BAN.length} aria-valuenow={xong} className="h-3 overflow-hidden rounded-full bg-white/30"><div className="h-full rounded-full bg-nang" style={{ width: `${(xong / BAI_CO_BAN.length) * 100}%` }} /></div>
+      </div>
+      <Link href="/co-ban" className="mt-auto inline-flex min-h-15 items-center justify-center gap-2.5 rounded-2xl border-b-6 border-nang-dam bg-nang px-8 text-xl font-bold text-muc hover:brightness-105 active:translate-y-1 active:border-b-2"><Play size={24} aria-hidden fill="currentColor" />{xong ? "Học tiếp" : "Bắt đầu nói"}</Link>
+      {chuDe && <Link href={`/chu-de/${chuDe.ma}/1`} className="text-center underline underline-offset-4">Hoặc quay lại chủ đề {chuDe.ma} đang học dở</Link>}
     </div>
   );
 }

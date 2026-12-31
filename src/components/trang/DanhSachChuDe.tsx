@@ -3,6 +3,7 @@ import { ChevronDown } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { CAP, CHU_DE, khop } from "@/lib/du-lieu";
+import { baiCoBanKe } from "@/lib/co-ban";
 import { hinhBai } from "@/lib/hinh";
 import { useDaMo, useTienDo } from "@/lib/kho";
 import type { ChuDeGon } from "@/lib/kieu";
@@ -25,6 +26,7 @@ export function TrangDanhSach() {
   return (
     <>
       <DauTrang ten="80 chủ đề" trung="八十个话题" hinh="🗂️" moTa="Bấm vào một cấp để mở 10 chủ đề của cấp đó." />
+      {baiCoBanKe(d) && <NhacCoBan />}
       <div className="mb-5 flex flex-col gap-3">
         <input type="search" className="o-nhap max-w-xl" aria-label="Tìm chủ đề" placeholder="Tìm chủ đề: mặc cả, khách sạn, 点菜…" value={tim} onChange={(e) => setTim(e.target.value)} />
         <ChonMot keo nhan="Trạng thái" gia={tt} dat={setTt} muc={[{ gia: "het" as const, ten: "Tất cả" }, ...(["dang", "xong", "chua"] as const).map((g) => ({ gia: g, ten: TEN_TRANG_THAI[g] }))]} />
@@ -53,6 +55,7 @@ export function TrangDanhSach() {
     </>
   );
 }
+export const NhacCoBan = () => <p className="mb-5 rounded-2xl bg-[#ffe9da] p-4"><span aria-hidden>💬 </span>Các chủ đề này khá khó. Nên học trước phần <Link href="/co-ban" className="font-bold text-lam underline underline-offset-4">Giao tiếp hằng ngày</Link>.</p>;
 export function TheChuDe({ c }: { c: ChuDeGon }) {
   const d = useTienDo();
   const tt = trangThai(d, c.ma);

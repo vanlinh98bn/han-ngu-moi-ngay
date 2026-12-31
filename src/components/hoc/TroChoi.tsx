@@ -33,7 +33,7 @@ export function TrangTroChoi() {
   const [chay, setChay] = useState<{ tro: Tro; lan: number; cd: ChuDe; buoc: Buoc[] } | null>(null);
   useEffect(() => void taiTuVung().then(setTu), []);
   if (!daMo || !tu) return <DangTai />;
-  const ganNhat = Object.entries(d.bai).sort((a, b) => b[1].t - a[1].t)[0]?.[0] ?? "01";
+  const ganNhat = Object.entries(d.bai).filter(([m]) => timChuDe(m)).sort((a, b) => b[1].t - a[1].t)[0]?.[0] ?? "01";
   const bai = chonBai ?? (q && timChuDe(q) ? q : ganNhat);
   const daHoc = tu.filter((t) => d.the[t.id]);
   const mo = async (tro: Tro) => {

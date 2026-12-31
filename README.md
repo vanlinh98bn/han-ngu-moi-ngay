@@ -36,6 +36,11 @@ npm run pinyin -- 得 还    # xem app đang đọc các chữ này thế nào
 `LỖI` là chưa ghi gì, phải sửa. `TRÙNG` là bị lặp với bài khác. `nhắc` chỉ để tham khảo.
 Không sửa tay trong `src/data`, vì lần đóng gói sau sẽ ghi đè. Sau đó build lại.
 
+## Giao tiếp hằng ngày (40 tình huống)
+
+Học trước 80 chủ đề. Nội dung ở `content/co-ban.txt`, cách ghi nằm ngay đầu tệp. `npm run noi-dung` báo lỗi nếu câu dài quá mức của chặng.
+Cách soạn câu hỏi: `src/lib/co-ban.ts`. Trang: `src/components/trang/CoBan.tsx`. B luôn là người học (giọng nữ), A là người kia (giọng nam). Tiến độ lưu với mã `c01`–`c40`, bài ôn `o1`–`o5`.
+
 ## Chạm để tra từ
 
 Chạm vào bất kỳ chữ Hán nào (giữ lâu nếu chữ nằm trên nút đáp án) để xem pinyin và nghĩa. Khung hiện ở `src/components/TraTu.tsx`, cách tách từ ở `src/lib/tach-tu.ts`.
@@ -44,7 +49,7 @@ Từ và cụm của bài lấy thẳng từ `content/chu-de`. Các từ còn l�
 
 ## Giọng đọc
 
-Tốc độ phát chỉnh ở hàm `tocDoc` trong `src/lib/ma-am.ts` (câu 1,3 lần, từ lẻ 1,1 lần, đọc chậm 0,85 lần), không cần tạo lại file.
+File tiếng được đọc sẵn đúng nhịp nói chuyện (khoảng 4,2 âm mỗi giây, hằng số `NHIP` trong `tao2.mjs` của kho tao-tieng), app phát nguyên bản. Mức "Đọc chậm" chỉnh ở hàm `tocDoc` trong `src/lib/ma-am.ts`. Muốn đổi nhịp hay đổi giọng thì chạy `npm run tieng -- het` để xuất mọi câu rồi đọc lại.
 
 File tiếng nằm trong `public/am`, tên suy ra từ chính câu chữ. `scripts/giong/doc-theo.json` ghi mỗi file được đọc theo pinyin nào, và `npm test` báo lỗi nếu có câu thiếu tiếng hoặc tiếng đọc theo pinyin cũ.
 
@@ -57,7 +62,7 @@ npm run tieng                          # xuất câu cần tạo ra .giong/kho/c
 npm run tieng -- nhap <thư mục tải về>
 ```
 
-Mỗi câu được đọc thử tối đa 10 lần, hai máy nghe (SenseVoice, Paraformer) chấm, giữ bản khớp pinyin nhất.
+Câu được đọc theo pinyin, ngắt theo từ và cuốn lưỡi chữ 儿 (trường `noi` trong `can-tieng.mjs`). Mỗi câu được đọc thử nhiều lần, hai máy nghe (SenseVoice, Paraformer) chấm, giữ bản khớp pinyin nhất.
 
 - Khoảng 500 từ đơn do người Trung Quốc đọc: [Audio-CMN](https://github.com/hugolpz/audio-cmn), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez, CC BY-SA 4.0. Bản trong app đã cắt lặng và chỉnh độ to, giữ cùng giấy phép.
 - Còn lại: [Kokoro v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh), Apache 2.0.

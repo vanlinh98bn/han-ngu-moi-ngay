@@ -1,0 +1,526 @@
+# GIAO TIẾP HẰNG NGÀY: 40 tình huống thật, học cả câu, từ dễ đến khó. Học trước 80 chủ đề. Sửa xong chạy: npm run noi-dung
+# LEVEL số | tên | mô tả | số chữ tối đa của một câu
+# BAI hình | tên | bối cảnh | người kia (A, giọng nam). B luôn là người học, giọng nữ.
+# A: / B: câu | nghĩa        = câu nên thuộc | nghĩa | dùng khi nào
+
+LEVEL 1 | Câu ngắn, ngày nào cũng dùng | Chào hỏi, ăn uống, mua đồ, đi lại. Mỗi câu chỉ vài chữ. | 9
+BAI 🍚 | Gặp người quen | Tình cờ gặp anh hàng xóm ở thang máy | 小王
+A: 哎，下班了？ | Ơ, tan làm rồi à?
+B: 对，刚下班。你吃了吗？ | Ừ, vừa tan. Bạn ăn chưa?
+A: 还没呢，你呢？ | Chưa, còn bạn?
+B: 我也没吃，先走了啊。 | Mình cũng chưa, mình đi trước nhé.
+A: 好，慢走！ | Ừ, đi cẩn thận nhé!
+= 你吃了吗？ | Bạn ăn cơm chưa? | Câu chào quen miệng của người Trung Quốc, hay dùng quanh giờ ăn.
+= 刚下班。 | Mình vừa tan làm. | 刚 + việc = vừa mới làm xong việc đó.
+= 我先走了。 | Mình đi trước nhé. | Chào để về trước.
+= 最近怎么样？ | Dạo này sao rồi? | Hỏi thăm người lâu chưa gặp.
+= 还行，你呢？ | Cũng ổn, còn bạn? | Đáp lại câu hỏi thăm.
+
+BAI 🧋 | Mua trà sữa | Gọi đồ ở quầy | 店员
+A: 你好，喝点儿什么？ | Chào chị, chị uống gì ạ?
+B: 来一杯珍珠奶茶。 | Cho mình một ly trà sữa trân châu.
+A: 冰的还是热的？ | Lạnh hay nóng ạ?
+B: 冰的，少糖。 | Lạnh, ít đường.
+A: 在这儿喝吗？ | Chị uống ở đây ạ?
+B: 不，带走。 | Không, mình mang đi.
+= 来一杯奶茶。 | Cho mình một ly trà sữa. | Gọi món cho tự nhiên, thay cho 我要.
+= 少糖，少冰。 | Ít đường, ít đá. | Dặn khi gọi đồ uống.
+= 我要热的。 | Mình lấy đồ nóng. | Khi được hỏi lạnh hay nóng.
+= 带走，谢谢。 | Mình mang đi, cảm ơn. | Mua mang về.
+= 一共多少钱？ | Tổng cộng bao nhiêu tiền? | Trước khi trả tiền.
+
+BAI 🍜 | Ăn ở quán | Vào quán mì buổi trưa | 服务员
+A: 您好，几位？ | Chào chị, mấy người ạ?
+B: 两位。有菜单吗？ | Hai người. Có thực đơn không?
+A: 有，扫码点菜。 | Có, chị quét mã để gọi món.
+B: 哪个菜最好吃？ | Món nào ngon nhất?
+A: 牛肉面，很多人点。 | Mì bò, nhiều người gọi lắm.
+B: 那来两碗，不要辣。 | Vậy cho hai bát, không cay.
+= 我们两位。 | Chúng tôi hai người. | Trả lời khi quán hỏi 几位.
+= 哪个最好吃？ | Món nào ngon nhất? | Chưa biết gọi gì.
+= 不要辣。 | Đừng cho cay nhé. | Dặn quán.
+= 不要放香菜。 | Đừng cho rau mùi. | 不要放 + thứ không ăn.
+= 服务员，买单！ | Em ơi, tính tiền! | Ăn xong.
+
+BAI 💰 | Mua hoa quả ngoài chợ | Mua táo và mặc cả | 老板
+A: 美女，看看，很甜的！ | Người đẹp ơi, xem đi, ngọt lắm!
+B: 苹果怎么卖？ | Táo bán thế nào?
+A: 八块一斤。 | Tám tệ nửa cân.
+B: 太贵了，便宜点儿吧。 | Đắt quá, bớt chút đi.
+A: 那七块，行吗？ | Vậy bảy tệ, được không?
+B: 行，来两斤。 | Được, cho tôi một cân.
+= 这个怎么卖？ | Cái này bán thế nào? | Hỏi giá đồ bán theo cân. 一斤 bằng nửa ki lô.
+= 太贵了。 | Đắt quá. | Mở đầu mặc cả.
+= 便宜点儿吧。 | Bớt chút đi. | Mặc cả nhẹ nhàng.
+= 能尝一下吗？ | Nếm thử được không? | Mua hoa quả, đồ ăn.
+= 我再看看。 | Để tôi xem thêm đã. | Không muốn mua mà vẫn lịch sự.
+
+BAI 🚕 | Đi taxi | Lên xe công nghệ | 师傅
+A: 你好，手机尾号多少？ | Chào chị, bốn số cuối điện thoại là gì?
+B: 三六八九。 | Ba sáu tám chín.
+A: 好，去火车站，对吧？ | Được, đi ga tàu đúng không?
+B: 对。大概要多久？ | Đúng. Khoảng bao lâu ạ?
+A: 半个小时吧。 | Chắc nửa tiếng.
+B: 能快点儿吗？我有点儿急。 | Nhanh chút được không? Tôi hơi vội.
+= 师傅，去火车站。 | Bác tài, đi ga tàu. | Chỉ cần 去 + nơi đến.
+= 大概要多久？ | Khoảng bao lâu? | Hỏi thời gian đi.
+= 能快点儿吗？ | Nhanh chút được không? | Đang vội.
+= 在前面停一下。 | Dừng ở phía trước nhé. | Sắp đến nơi.
+= 就在这儿下。 | Cho tôi xuống ở đây. | Đến đúng chỗ.
+
+BAI 🧭 | Hỏi đường | Tìm ga tàu điện ngầm | 路人
+B: 你好，地铁站怎么走？ | Chào bạn, đến ga tàu điện ngầm đi thế nào?
+A: 往前走，到路口左转。 | Đi thẳng, đến ngã tư rẽ trái.
+B: 远不远？ | Có xa không?
+A: 不远，走五分钟就到。 | Không xa, đi bộ năm phút là đến.
+B: 好的，谢谢你啊！ | Vâng, cảm ơn bạn nhé!
+A: 没事儿。 | Có gì đâu.
+= 地铁站怎么走？ | Đến ga tàu điện ngầm đi thế nào? | Nơi cần đến + 怎么走.
+= 洗手间在哪儿？ | Nhà vệ sinh ở đâu? | Ở quán, trung tâm thương mại.
+= 离这儿远吗？ | Có xa đây không? | Quyết định đi bộ hay đi xe.
+= 走路要多久？ | Đi bộ mất bao lâu? | Hỏi kỹ hơn.
+= 我好像迷路了。 | Hình như tôi lạc đường rồi. | Nhờ người giúp.
+
+BAI 🙉 | Nghe không kịp | Người kia nói nhanh quá | 同事
+A: 你明天几点过来？ | Mai mấy giờ bạn qua?
+B: 不好意思，没听清。 | Xin lỗi, mình nghe chưa rõ.
+A: 我说，你明天几点来？ | Mình hỏi là mai mấy giờ bạn đến?
+B: 哦，九点。你说慢点儿。 | À, chín giờ. Bạn nói chậm chút nhé.
+A: 好，没问题。 | Được, không vấn đề gì.
+= 我没听清。 | Mình nghe chưa rõ. | Nghe thấy tiếng mà không rõ chữ.
+= 你再说一遍。 | Bạn nói lại một lần đi. | Muốn nghe lại.
+= 你说慢点儿。 | Bạn nói chậm chút nhé. | Người kia nói nhanh.
+= 这是什么意思？ | Cái này nghĩa là gì? | Gặp từ lạ.
+= 这个怎么说？ | Cái này nói thế nào? | Chỉ vào đồ vật để hỏi tên.
+
+BAI 📱 | Kết bạn WeChat | Mới quen, muốn giữ liên lạc | 小李
+A: 加个微信吧！ | Kết bạn WeChat đi!
+B: 好啊，我扫你。 | Được chứ, mình quét mã bạn.
+A: 加好了吗？ | Kết bạn xong chưa?
+B: 加好了，这是我。 | Xong rồi, đây là mình.
+A: 好，有空一起玩儿。 | Ok, rảnh thì đi chơi nhé.
+B: 好的，回头聊！ | Được, nói chuyện sau nhé!
+= 加个微信吧。 | Kết bạn WeChat đi. | Xin liên lạc người mới quen.
+= 我扫你。 | Mình quét mã của bạn. | Ngược lại là 你扫我.
+= 到家说一声。 | Về đến nhà thì báo một tiếng. | Quan tâm khi bạn ra về.
+= 回头聊。 | Nói chuyện sau nhé. | Kết thúc cuộc nói chuyện.
+= 有空一起吃饭。 | Rảnh thì đi ăn nhé. | Câu chào tạm biệt thân thiện.
+
+LEVEL 2 | Nói chuyện với mọi người | Hỏi han, kể về mình, hẹn hò, báo ốm. Câu dài hơn một chút. | 12
+BAI 🤝 | Quen người mới | Ở bữa tiệc của bạn | 陈浩
+A: 你好，我叫陈浩，怎么称呼你？ | Chào bạn, mình là Trần Hạo, gọi bạn thế nào nhỉ?
+B: 叫我小玲就行。 | Cứ gọi mình là Tiểu Linh.
+A: 你是哪里人？ | Bạn người ở đâu?
+B: 我是越南人，在这儿工作。 | Mình là người Việt Nam, đang làm việc ở đây.
+A: 你中文说得真好！ | Bạn nói tiếng Trung giỏi thật!
+B: 哪里哪里，还在学呢。 | Đâu có, mình vẫn đang học mà.
+= 叫我小玲就行。 | Cứ gọi mình là Tiểu Linh. | 叫我 + tên + 就行, thân thiện hơn 我叫….
+= 你是哪里人？ | Bạn người ở đâu? | Hỏi quê hoặc hỏi nước đều được.
+= 我来这儿两年了。 | Mình đến đây hai năm rồi. | Nói thời gian đã ở một nơi.
+= 哪里哪里，还在学呢。 | Đâu có, mình vẫn đang học mà. | Đáp lại lời khen tiếng Trung.
+= 你跟他怎么认识的？ | Bạn với anh ấy quen nhau thế nào? | Bắt chuyện ở tiệc của bạn chung.
+
+BAI 👨‍👩‍👧 | Hỏi chuyện gia đình | Ăn trưa cùng đồng nghiệp mới | 老周
+A: 你家里有几口人？ | Nhà bạn có mấy người?
+B: 四口，我还有个弟弟。 | Bốn người, mình còn một em trai.
+A: 你跟爸妈一起住吗？ | Bạn sống cùng bố mẹ à?
+B: 没有，我自己租房子。 | Không, mình thuê nhà ở riêng.
+A: 那你多久回一次家？ | Thế bao lâu bạn về nhà một lần?
+B: 一个月回去一次。 | Mỗi tháng về một lần.
+= 我家有四口人。 | Nhà mình có bốn người. | Đếm người trong nhà dùng 口.
+= 我自己租房子住。 | Mình thuê nhà ở riêng. | Nói về chỗ ở.
+= 我一个月回一次家。 | Mỗi tháng mình về nhà một lần. | Khoảng thời gian + việc + số lần.
+= 你结婚了吗？ | Bạn kết hôn chưa? | Người quen hay hỏi, đáp 还没呢 là xong.
+= 我孩子上小学了。 | Con mình học tiểu học rồi. | Nói chuyện con cái.
+
+BAI 💼 | Hỏi chuyện công việc | Gặp lại bạn học cũ | 大伟
+A: 你现在做什么工作？ | Giờ bạn làm nghề gì?
+B: 我在工厂做人事。 | Mình làm nhân sự ở nhà máy.
+A: 忙不忙？ | Có bận không?
+B: 月底比较忙，经常加班。 | Cuối tháng khá bận, hay tăng ca.
+A: 那挺辛苦的。 | Thế thì vất vả nhỉ.
+B: 还好，同事都不错。 | Cũng ổn, đồng nghiệp đều tốt.
+= 我在工厂上班。 | Mình làm ở nhà máy. | 在 + nơi làm + 上班.
+= 我是做人事的。 | Mình làm nhân sự. | 我是做…的: nói nghề của mình.
+= 最近经常加班。 | Dạo này hay tăng ca. | Than nhẹ với bạn bè.
+= 你几点上班？ | Mấy giờ bạn đi làm? | Hỏi giờ làm.
+= 同事都挺好的。 | Đồng nghiệp đều tốt lắm. | 挺…的 = khá, rất, giọng nói chuyện.
+
+BAI 🎬 | Rủ đi chơi cuối tuần | Nhắn tin tối thứ Năm | 小李
+A: 周末有安排吗？ | Cuối tuần có kế hoạch gì chưa?
+B: 没有，怎么了？ | Chưa, sao thế?
+A: 要不要一起看电影？ | Đi xem phim không?
+B: 好啊，几点见？ | Được đó, mấy giờ gặp?
+A: 下午三点，在商场门口。 | Ba giờ chiều, ở cửa trung tâm thương mại.
+B: 行，那到时候见！ | Được, vậy đến lúc đó gặp!
+= 周末有安排吗？ | Cuối tuần có kế hoạch gì chưa? | Hỏi trước khi rủ.
+= 要不要一起去？ | Đi cùng không? | 要不要 + việc: rủ rê nhẹ nhàng.
+= 我都可以，你定吧。 | Mình sao cũng được, bạn quyết đi. | Để người kia chọn.
+= 我周六没空，周日行吗？ | Thứ Bảy mình bận, Chủ nhật được không? | Đổi ngày.
+= 那到时候见！ | Vậy đến lúc đó gặp! | Chốt hẹn.
+
+BAI 🏃 | Đến muộn | Gọi điện báo bạn đang chờ | 小李
+A: 喂，你到哪儿了？ | A lô, bạn đến đâu rồi?
+B: 不好意思，路上堵车。 | Xin lỗi, trên đường tắc quá.
+A: 还要多久？ | Còn bao lâu nữa?
+B: 十分钟就到，你先点菜。 | Mười phút nữa đến, bạn gọi món trước đi.
+A: 好，不着急。 | Được, không vội đâu.
+B: 马上到，等我一下！ | Đến ngay đây, đợi mình chút!
+= 我马上就到。 | Mình đến ngay đây. | Báo sắp tới nơi.
+= 不好意思，我迟到了。 | Xin lỗi, mình đến muộn. | Vừa đến nơi.
+= 路上堵车。 | Trên đường bị tắc. | Lý do hay dùng nhất.
+= 你先点菜吧。 | Bạn cứ gọi món trước đi. | Đừng để bạn chờ.
+= 让你久等了。 | Để bạn đợi lâu rồi. | Câu xin lỗi lịch sự khi gặp mặt.
+
+BAI 🌧️ | Nói chuyện thời tiết | Trước khi rời văn phòng | 同事
+A: 外面下雨了，你带伞了吗？ | Ngoài kia mưa rồi, bạn mang ô không?
+B: 没带，早上还是晴天呢。 | Không, sáng còn nắng mà.
+A: 我有两把，借你一把。 | Mình có hai cái, cho bạn mượn một cái.
+B: 太好了，明天还你。 | Tốt quá, mai mình trả bạn.
+A: 不急，路上小心。 | Không vội, đi đường cẩn thận.
+= 今天真热啊！ | Hôm nay nóng thật! | Câu bắt chuyện dễ nhất.
+= 听说明天会下雨。 | Nghe nói mai sẽ mưa. | 听说 + tin nghe được.
+= 我忘了带伞。 | Mình quên mang ô. | 忘了 + việc quên làm.
+= 能借我一把伞吗？ | Cho mình mượn cái ô được không? | Hỏi mượn đồ.
+= 多穿点儿，别感冒了。 | Mặc thêm vào, kẻo cảm lạnh. | Quan tâm người khác.
+
+BAI 🤒 | Bị ốm, xin nghỉ | Nhắn cho quản lý buổi sáng | 经理
+B: 经理，我想请一天假。 | Anh ơi, em muốn xin nghỉ một ngày.
+A: 怎么了？不舒服吗？ | Sao thế? Không khỏe à?
+B: 有点儿发烧，头也疼。 | Em hơi sốt, đầu cũng đau.
+A: 去医院了吗？ | Đi bệnh viện chưa?
+B: 等一下就去。 | Lát nữa em đi ạ.
+A: 好，好好休息。 | Được, nghỉ ngơi cho khỏe nhé.
+= 我想请一天假。 | Em muốn xin nghỉ một ngày. | 请 + thời gian + 假.
+= 我有点儿不舒服。 | Em hơi khó chịu trong người. | Nói chung khi bị ốm.
+= 我从昨晚开始发烧。 | Em bị sốt từ tối qua. | 从…开始: nói lúc bắt đầu.
+= 好好休息，多喝水。 | Nghỉ ngơi đi, uống nhiều nước vào. | Hỏi thăm người ốm.
+= 我好多了，谢谢。 | Mình đỡ nhiều rồi, cảm ơn. | Khi được hỏi thăm.
+
+BAI 🎧 | Nói về sở thích | Giờ nghỉ giải lao | 小林
+A: 你平时下班后干什么？ | Bình thường tan làm bạn làm gì?
+B: 看看剧，学学中文。 | Xem phim bộ, học tiếng Trung.
+A: 你最近在看什么剧？ | Dạo này bạn đang xem phim gì?
+B: 一个中国的，特别好看。 | Một phim Trung Quốc, hay lắm.
+A: 发给我，我也看看。 | Gửi mình đi, mình cũng xem thử.
+B: 好，晚上发给你。 | Được, tối mình gửi cho.
+= 你平时喜欢干什么？ | Bình thường bạn thích làm gì? | Hỏi sở thích cho tự nhiên.
+= 我喜欢看中国电视剧。 | Mình thích xem phim bộ Trung Quốc. | Nói sở thích.
+= 特别好看，推荐你看。 | Hay lắm, bạn nên xem thử. | Giới thiệu phim, sách.
+= 我对运动没兴趣。 | Mình không hứng thú với thể thao. | 对…没兴趣 = không thích lắm.
+= 我一有空就听歌。 | Cứ rảnh là mình nghe nhạc. | 一…就… = hễ… là….
+
+LEVEL 3 | Tự xử lý việc của mình | Thử đồ, đổi hàng, khách sạn, mua thuốc, cắt tóc. | 15
+BAI 👗 | Thử quần áo | Trong cửa hàng quần áo | 店员
+A: 喜欢可以试一下。 | Chị thích thì có thể thử ạ.
+B: 这件有中号的吗？ | Cái này có cỡ M không?
+A: 有，试衣间在那边。 | Có ạ, phòng thử đồ ở bên kia.
+B: 有点儿紧，有大一号的吗？ | Hơi chật, có cỡ lớn hơn không?
+A: 有的，这件您再试试。 | Có ạ, chị thử lại cái này xem.
+B: 这件正好，我要了。 | Cái này vừa, tôi lấy.
+= 我可以试一下吗？ | Tôi thử được không? | Trước khi vào phòng thử.
+= 有大一号的吗？ | Có cỡ lớn hơn một số không? | Nhỏ hơn thì nói 小一号.
+= 有没有别的颜色？ | Có màu khác không? | Ưng kiểu mà không ưng màu.
+= 这件正好，我要了。 | Cái này vừa, tôi lấy. | Chốt mua.
+= 不太适合我，谢谢。 | Không hợp với tôi lắm, cảm ơn. | Thử xong không mua.
+
+BAI 🔄 | Đổi, trả hàng | Mang giày đã mua ra đổi | 店员
+B: 你好，这双鞋可以换吗？ | Chào bạn, đôi giày này đổi được không?
+A: 有什么问题吗？ | Có vấn đề gì ạ?
+B: 买小了，想换大一号的。 | Tôi mua bị nhỏ, muốn đổi cỡ lớn hơn.
+A: 小票带了吗？ | Chị có mang hóa đơn không?
+B: 带了，昨天刚买的。 | Có, tôi vừa mua hôm qua.
+A: 好的，我给您拿一双。 | Vâng, để em lấy cho chị đôi khác.
+= 这个可以换吗？ | Cái này đổi được không? | Muốn đổi hàng.
+= 我想退货。 | Tôi muốn trả hàng. | Trả hàng lấy lại tiền.
+= 买小了，想换大一号的。 | Tôi mua bị nhỏ, muốn đổi cỡ lớn hơn. | Nêu lý do đổi.
+= 我昨天刚买的。 | Tôi vừa mua hôm qua. | Chứng minh còn hạn đổi.
+= 这个坏了，用不了。 | Cái này hỏng rồi, không dùng được. | Hàng bị lỗi.
+
+BAI 📦 | Gọi đồ ăn và nhận hàng | Người giao hàng gọi đến | 外卖员
+A: 您好，外卖到了，在楼下。 | Chào chị, đồ ăn đến rồi, em ở dưới nhà.
+B: 麻烦你送上来，行吗？ | Phiền bạn mang lên giúp được không?
+A: 不好意思，进不去。 | Xin lỗi chị, em không vào được.
+B: 那放门口吧，我马上下去。 | Vậy để ở cửa nhé, tôi xuống ngay.
+A: 好的，祝您用餐愉快。 | Vâng, chúc chị ngon miệng.
+= 放门口就行，谢谢。 | Để ở cửa là được, cảm ơn. | Không tiện ra nhận.
+= 我马上下来拿。 | Tôi xuống lấy ngay. | Người giao đang chờ.
+= 我的外卖还没到。 | Đồ ăn của tôi vẫn chưa đến. | Hỏi khi giao chậm.
+= 你好，我来取快递。 | Chào bạn, tôi đến lấy bưu phẩm. | Ở điểm nhận hàng.
+= 少了一份米饭。 | Thiếu một phần cơm. | Báo thiếu món.
+
+BAI 🏨 | Nhận phòng khách sạn | Ở quầy lễ tân | 前台
+A: 您好，请问有预订吗？ | Chào chị, chị đã đặt phòng chưa ạ?
+B: 有，在网上订的，订了两晚。 | Rồi, tôi đặt trên mạng, đặt hai đêm.
+A: 请出示一下护照。 | Cho em xem hộ chiếu ạ.
+B: 给你。早餐几点开始？ | Đây. Bữa sáng bắt đầu mấy giờ?
+A: 七点到九点，在二楼。 | Từ bảy đến chín giờ, ở tầng hai.
+B: 好的，密码是多少？ | Vâng, mật khẩu wifi là gì?
+= 我在网上订了房间。 | Tôi đã đặt phòng trên mạng. | Mở lời ở quầy lễ tân.
+= 几点可以办入住？ | Mấy giờ nhận phòng được? | Đến sớm.
+= 房间的空调坏了。 | Điều hòa trong phòng bị hỏng. | Đổi đồ vật khác vào đều được.
+= 能帮我换个房间吗？ | Đổi phòng giúp tôi được không? | Phòng không ổn.
+= 行李可以放在这儿吗？ | Hành lý để ở đây được không? | Trả phòng rồi mà chưa đi ngay.
+
+BAI 💊 | Mua thuốc | Ở hiệu thuốc | 医生
+A: 您哪里不舒服？ | Chị thấy khó chịu ở đâu?
+B: 我嗓子疼，还咳嗽。 | Tôi đau họng, còn ho nữa.
+A: 几天了？发烧吗？ | Mấy ngày rồi? Có sốt không?
+B: 三天了，没发烧。 | Ba ngày rồi, không sốt.
+A: 吃这个，一天三次。 | Uống loại này, một ngày ba lần.
+B: 饭前吃还是饭后吃？ | Uống trước hay sau bữa ăn?
+A: 饭后吃，多喝热水。 | Sau bữa ăn, uống nhiều nước ấm nhé.
+= 我嗓子疼，还咳嗽。 | Tôi đau họng, còn ho nữa. | Kể hai triệu chứng.
+= 有没有治感冒的药？ | Có thuốc trị cảm không? | Hỏi mua thuốc.
+= 这个药怎么吃？ | Thuốc này uống thế nào? | Luôn hỏi trước khi về.
+= 饭前吃还是饭后吃？ | Uống trước hay sau bữa ăn? | A 还是 B = A hay B.
+= 我对这个药过敏。 | Tôi bị dị ứng thuốc này. | Câu quan trọng, nên thuộc.
+
+BAI 💇 | Cắt tóc | Ngồi vào ghế | 理发师
+A: 想怎么剪？ | Chị muốn cắt thế nào?
+B: 剪短一点儿就行。 | Cắt ngắn chút là được.
+A: 刘海要不要剪？ | Mái có cắt không?
+B: 稍微修一下，别太短。 | Tỉa một chút thôi, đừng ngắn quá.
+A: 好，您看这样行吗？ | Vâng, chị xem thế này được chưa?
+B: 挺好的，谢谢！ | Đẹp lắm, cảm ơn!
+= 剪短一点儿就行。 | Cắt ngắn chút là được. | Yêu cầu đơn giản nhất.
+= 稍微修一下，别太短。 | Tỉa chút thôi, đừng ngắn quá. | Sợ bị cắt hỏng.
+= 我想剪成这样的。 | Tôi muốn cắt kiểu thế này. | Đưa ảnh cho thợ xem.
+= 染头发多少钱？ | Nhuộm tóc bao nhiêu tiền? | Hỏi giá trước.
+= 只洗头，不剪。 | Tôi chỉ gội, không cắt. | Vào gội đầu.
+
+BAI 🎫 | Mua vé tàu | Ở quầy vé | 售票员
+B: 你好，我要一张去上海的票。 | Chào anh, cho tôi một vé đi Thượng Hải.
+A: 什么时候走？ | Khi nào chị đi?
+B: 明天上午，有座位吗？ | Sáng mai, có chỗ ngồi không?
+A: 九点的还有，二等座。 | Chuyến chín giờ còn, ghế hạng hai.
+B: 可以，几点能到？ | Được, mấy giờ đến nơi?
+A: 下午一点半。 | Một rưỡi chiều.
+= 我要一张去上海的票。 | Cho tôi một vé đi Thượng Hải. | 一张去 + nơi + 的票.
+= 最早的一班是几点？ | Chuyến sớm nhất là mấy giờ? | Chuyến muộn nhất là 最晚的一班.
+= 还有靠窗的座位吗？ | Còn chỗ cạnh cửa sổ không? | Chọn chỗ ngồi.
+= 我想改到后天。 | Tôi muốn đổi sang ngày kia. | Đổi vé.
+= 在哪个站台上车？ | Lên tàu ở sân ga nào? | Ở nhà ga.
+
+BAI 🔧 | Đồ trong nhà bị hỏng | Gọi cho chủ nhà | 房东
+B: 喂，房东您好，空调坏了。 | A lô, chào bác, điều hòa bị hỏng rồi ạ.
+A: 怎么回事？完全不能用吗？ | Sao thế? Không dùng được luôn à?
+B: 能开，但是不冷。 | Bật được nhưng không mát.
+A: 我找人去修，你什么时候在家？ | Để bác gọi thợ sửa, khi nào cháu ở nhà?
+B: 明天下午都在。 | Chiều mai cháu ở nhà cả buổi ạ.
+A: 行，来之前给你打电话。 | Được, trước khi đến sẽ gọi cho cháu.
+= 空调坏了，能修一下吗？ | Điều hòa hỏng rồi, sửa giúp được không? | Báo hỏng đồ.
+= 能开，但是不冷。 | Bật được nhưng không mát. | Tả rõ tình trạng.
+= 什么时候能修好？ | Khi nào thì sửa xong? | 修好 = sửa xong.
+= 家里突然停水了。 | Nhà tự nhiên mất nước. | Mất điện là 停电.
+= 来之前给我打个电话。 | Trước khi đến gọi cho tôi nhé. | Dặn thợ hoặc khách.
+
+LEVEL 4 | Ở chỗ làm và giữ quan hệ | Nhờ vả, báo cáo, mời, từ chối khéo, xin lỗi. | 19
+BAI 🙋 | Nhờ đồng nghiệp giúp | Máy tính trục trặc | 小林
+B: 你现在忙吗？想请你帮个忙。 | Giờ bạn bận không? Mình muốn nhờ chút việc.
+A: 不忙，你说。 | Không bận, bạn nói đi.
+B: 这个文件我打不开。 | Tập tin này mình không mở được.
+A: 我看看，可能要更新一下。 | Để mình xem, chắc phải cập nhật.
+B: 原来是这样，你真厉害！ | Hóa ra là vậy, bạn giỏi thật!
+A: 小事儿，有问题再找我。 | Chuyện nhỏ, có gì lại tìm mình.
+= 你现在方便吗？想请你帮个忙。 | Giờ bạn tiện không? Mình muốn nhờ chút việc. | Hỏi có tiện không rồi mới nhờ.
+= 这个文件我打不开。 | Tập tin này mình không mở được. | Động từ + 不开 = không mở ra được.
+= 你能教我怎么弄吗？ | Bạn chỉ mình làm thế nào được không? | 弄 là "làm" trong văn nói.
+= 要不是你，我就麻烦了。 | Không có bạn thì mình gay to rồi. | Cảm ơn chân thành.
+= 改天请你喝咖啡。 | Hôm nào mình mời bạn cà phê. | Cảm ơn mà không khách sáo.
+
+BAI 📋 | Sếp giao việc | Trao đổi nhanh ở bàn làm việc | 经理
+A: 这份报告什么时候能做完？ | Báo cáo này khi nào làm xong được?
+B: 明天下班之前可以吗？ | Trước khi tan làm ngày mai được không ạ?
+A: 有点儿急，今天能给我吗？ | Hơi gấp, hôm nay đưa tôi được không?
+B: 那我先做这个，别的明天做。 | Vậy em làm cái này trước, việc khác mai làm.
+A: 可以，有问题随时问我。 | Được, có vấn đề gì cứ hỏi tôi.
+B: 好的，做完马上发给您。 | Vâng, làm xong em gửi anh ngay.
+= 您什么时候要？ | Khi nào anh cần ạ? | Câu nên hỏi ngay khi nhận việc.
+= 我下班之前发给您。 | Trước khi tan làm em gửi anh. | Hứa thời hạn rõ ràng.
+= 我先做这个，别的明天做。 | Em làm cái này trước, việc khác mai làm. | Nhiều việc cùng lúc.
+= 我确认一下再告诉您。 | Để em kiểm tra lại rồi báo anh. | Chưa chắc câu trả lời.
+= 已经做完了，您看一下。 | Em làm xong rồi, anh xem giúp. | Nộp việc.
+
+BAI 🏭 | Nói chuyện với công nhân mới | Ngày đầu ở nhà máy | 新员工
+A: 你好，我是今天新来的。 | Chào chị, em mới vào hôm nay.
+B: 欢迎你！先来这边填一下表。 | Chào mừng em! Qua đây điền mẫu này trước nhé.
+A: 好的。几点开始上班？ | Vâng. Mấy giờ bắt đầu làm ạ?
+B: 早上八点，记得提前十分钟到。 | Tám giờ sáng, nhớ đến sớm mười phút nhé.
+A: 中午在哪儿吃饭？ | Trưa ăn ở đâu ạ?
+B: 公司有食堂，等会儿我带你去。 | Công ty có nhà ăn, lát nữa chị dẫn em đi.
+= 请先填一下这张表。 | Bạn điền mẫu này trước nhé. | Làm thủ tục.
+= 记得提前十分钟到。 | Nhớ đến sớm mười phút nhé. | 记得 + việc: nhắc nhở nhẹ.
+= 进车间要戴安全帽。 | Vào xưởng phải đội mũ bảo hộ. | Nhắc quy định an toàn.
+= 工资每个月十号发。 | Lương phát mùng mười hằng tháng. | Trả lời câu ai cũng hỏi.
+= 有什么不懂的就问我。 | Có gì không hiểu cứ hỏi tôi. | Giúp người mới yên tâm.
+
+BAI 📞 | Gọi điện công việc | Gọi cho khách hàng | 客户
+A: 喂，你好，哪位？ | A lô, xin chào, ai đấy ạ?
+B: 您好，我是和平公司的小李。 | Chào anh, em là Tiểu Lý ở công ty Hòa Bình.
+A: 哦，你好，有什么事吗？ | À, chào em, có việc gì không?
+B: 想跟您确认一下明天的会议。 | Em muốn xác nhận với anh về cuộc họp ngày mai.
+A: 两点，对吧？没有变。 | Hai giờ đúng không? Không thay đổi.
+B: 好的，那不打扰您了，再见。 | Vâng, vậy em không làm phiền anh nữa, chào anh.
+= 请问李经理在吗？ | Cho hỏi giám đốc Lý có ở đó không ạ? | Gọi đến văn phòng.
+= 您现在方便说话吗？ | Giờ anh có tiện nói chuyện không ạ? | Lịch sự trước khi vào việc.
+= 想跟您确认一下时间。 | Em muốn xác nhận với anh về thời gian. | Xác nhận lịch.
+= 他不在，您要留言吗？ | Anh ấy không có đây, anh có nhắn gì không? | Nghe máy thay.
+= 那我晚点儿再打过来。 | Vậy lát nữa em gọi lại. | Người cần gặp đi vắng.
+
+BAI 🏠 | Mời bạn đến nhà | Bạn vừa đến cửa | 陈浩
+B: 快进来，不用换鞋。 | Vào nhanh đi, không cần thay giày đâu.
+A: 这是给你带的水果。 | Đây là hoa quả mình mang cho bạn.
+B: 来就来，带什么东西啊！ | Đến chơi là được rồi, mang quà làm gì!
+A: 应该的。你家真漂亮！ | Nên thế mà. Nhà bạn đẹp thật!
+B: 随便坐，想喝点儿什么？ | Ngồi tự nhiên nhé, bạn uống gì?
+A: 白开水就行，别忙了。 | Nước lọc là được, đừng bày vẽ.
+= 周六来我家吃饭吧。 | Thứ Bảy đến nhà mình ăn cơm nhé. | Lời mời thân mật.
+= 随便坐，别客气。 | Ngồi tự nhiên, đừng khách sáo. | Chủ nhà mời khách.
+= 来就来，带什么东西啊！ | Đến là được rồi, mang quà làm gì! | Nhận quà kiểu thân mật.
+= 多吃点儿，菜还有很多。 | Ăn nhiều vào, còn nhiều đồ ăn lắm. | Mời khách ăn.
+= 时间不早了，我该走了。 | Muộn rồi, mình phải về thôi. | Khách xin phép về.
+
+BAI 🙅 | Từ chối khéo | Đồng nghiệp rủ đi hát | 大伟
+A: 晚上一起去唱歌吧！ | Tối nay cùng đi hát đi!
+B: 今天不行，家里有点儿事。 | Hôm nay không được, nhà mình có chút việc.
+A: 就一会儿，去吧！ | Một lát thôi, đi đi mà!
+B: 真的去不了，下次一定去。 | Mình không đi được thật, lần sau nhất định đi.
+A: 好吧，那下次叫你。 | Thôi được, lần sau rủ bạn.
+B: 你们玩儿得开心点儿！ | Mọi người chơi vui nhé!
+= 今天不行，改天吧。 | Hôm nay không được, để hôm khác nhé. | Từ chối lời rủ.
+= 不好意思，我已经有约了。 | Xin lỗi, mình có hẹn rồi. | Có việc trước.
+= 谢谢，我不太能喝酒。 | Cảm ơn, mình không uống được rượu mấy. | Bị mời rượu.
+= 我考虑一下再告诉你。 | Để mình suy nghĩ rồi báo bạn. | Chưa muốn trả lời ngay.
+= 下次有机会一定去。 | Lần sau có dịp mình nhất định đi. | Giữ tình cảm sau khi từ chối.
+
+BAI 😔 | Xin lỗi và làm lành | Quên mất lời hẹn với bạn | 小李
+B: 昨天的事，真对不起。 | Chuyện hôm qua, mình thật sự xin lỗi.
+A: 我等了你一个小时。 | Mình đợi bạn cả tiếng đồng hồ.
+B: 是我不好，我忘了看时间。 | Tại mình, mình quên không xem giờ.
+A: 那你也应该打个电话啊。 | Thế thì bạn cũng nên gọi một cuộc chứ.
+B: 你说得对，以后不会了。 | Bạn nói đúng, sau này sẽ không thế nữa.
+A: 算了，这次你请客！ | Thôi bỏ qua, lần này bạn mời đấy!
+= 是我不好，别生气了。 | Tại mình, đừng giận nữa. | Nhận lỗi với người thân, bạn bè.
+= 我不是故意的。 | Mình không cố ý. | Lỡ làm sai.
+= 以后不会这样了。 | Sau này sẽ không thế nữa. | Hứa sửa.
+= 没事儿，我没放在心上。 | Không sao, mình không để bụng đâu. | Tha lỗi cho người khác.
+= 你别误会，我不是那个意思。 | Bạn đừng hiểu lầm, ý mình không phải vậy. | Giải thích khi bị hiểu sai.
+
+BAI 👏 | Khen và đáp lời khen | Đồng nghiệp có kiểu tóc mới | 小林
+A: 你换发型了？真好看！ | Bạn đổi kiểu tóc à? Đẹp thật!
+B: 真的吗？我还怕不适合呢。 | Thật à? Mình còn sợ không hợp.
+A: 很适合你，显得很年轻。 | Hợp lắm, trông trẻ ra.
+B: 你太会说话了！ | Bạn khéo nói quá!
+A: 我说的是真的。在哪儿剪的？ | Mình nói thật mà. Cắt ở đâu đấy?
+B: 就在公司旁边，才五十块。 | Ngay cạnh công ty, có 50 tệ thôi.
+= 你今天真精神！ | Hôm nay trông bạn tươi tắn quá! | Khen vẻ ngoài, dùng được với mọi người.
+= 这个颜色很适合你。 | Màu này rất hợp với bạn. | Khen quần áo.
+= 你做的菜比饭店的还好吃。 | Bạn nấu còn ngon hơn nhà hàng. | A 比 B 还… = còn hơn cả B.
+= 你太会说话了。 | Bạn khéo nói quá. | Đáp lời khen thật vui vẻ.
+= 都是大家一起做的。 | Đều là mọi người cùng làm cả. | Đáp lời khen trong công việc.
+
+LEVEL 5 | Nói được cả đoạn | Kể chuyện, nêu ý kiến, khuyên nhủ, thuê nhà, phỏng vấn. | 24
+BAI 🏖️ | Kể chuyện cuối tuần | Sáng thứ Hai ở công ty | 小王
+A: 周末过得怎么样？ | Cuối tuần thế nào?
+B: 挺好的，我跟朋友去海边了。 | Vui lắm, mình đi biển với bạn.
+A: 真羡慕你！人多不多？ | Ghen tị quá! Có đông không?
+B: 特别多，找了半天才找到地方坐。 | Đông lắm, tìm mãi mới có chỗ ngồi.
+A: 那你们玩儿了什么？ | Thế mọi người chơi những gì?
+B: 先游泳，然后吃海鲜，晚上才回来。 | Bơi trước, rồi ăn hải sản, tối mới về.
+= 我本来想在家休息，结果朋友叫我出去了。 | Mình định ở nhà nghỉ, ai ngờ bạn rủ đi chơi. | 本来…结果… = định thế này mà lại thành thế kia.
+= 我们先去吃饭，然后去看了电影。 | Bọn mình đi ăn trước, rồi đi xem phim. | 先…然后… kể theo thứ tự.
+= 找了半天才找到地方坐。 | Tìm mãi mới có chỗ ngồi. | 半天 = mãi, lâu lắm.
+= 虽然有点儿累，但是很开心。 | Tuy hơi mệt nhưng rất vui. | Kết lại câu chuyện.
+= 下次你也一起来吧，人多热闹。 | Lần sau bạn cũng đi cùng nhé, đông mới vui. | Rủ người nghe.
+
+BAI 💭 | Nêu ý kiến | Bàn chỗ liên hoan công ty | 同事
+A: 你觉得去吃火锅怎么样？ | Bạn thấy đi ăn lẩu thế nào?
+B: 我觉得可以，不过有人不吃辣。 | Mình thấy được, nhưng có người không ăn cay.
+A: 那你有什么好主意？ | Thế bạn có ý gì hay không?
+B: 要不去吃烤肉？大家都喜欢。 | Hay là đi ăn thịt nướng? Ai cũng thích.
+A: 会不会太贵了？ | Có đắt quá không?
+B: 那家不贵，而且离公司很近。 | Quán đó không đắt, mà còn gần công ty.
+= 我觉得可以，不过有点儿贵。 | Mình thấy được, nhưng hơi đắt. | Đồng ý một nửa.
+= 要不我们问问大家的意见？ | Hay là hỏi ý mọi người nhé? | 要不… = hay là….
+= 这家不但便宜，而且离公司很近。 | Quán này vừa rẻ lại vừa gần công ty. | 不但…而且… nêu hai lý do.
+= 你说得有道理，但我还是觉得太远。 | Bạn nói có lý, nhưng mình vẫn thấy xa quá. | Phản đối nhẹ nhàng.
+= 听你的，就这么定了。 | Nghe bạn, chốt thế nhé. | Kết thúc bàn bạc.
+
+BAI 🏘️ | Đi xem nhà thuê | Xem phòng cùng người môi giới | 中介
+A: 这套房子离地铁站只有五分钟。 | Căn này cách ga tàu điện ngầm chỉ năm phút.
+B: 房租一个月多少？ | Tiền thuê một tháng bao nhiêu?
+A: 三千，水电自己付。 | Ba nghìn, điện nước tự trả.
+B: 押金要交几个月的？ | Tiền cọc phải đóng mấy tháng?
+A: 一个月押金，三个月房租一起付。 | Cọc một tháng, đóng ba tháng tiền nhà một lần.
+B: 能不能便宜点儿？我打算住两年。 | Bớt chút được không? Tôi định ở hai năm.
+= 房租包不包水电？ | Tiền thuê có gồm điện nước không? | Câu phải hỏi khi thuê nhà.
+= 押金什么时候退？ | Khi nào trả lại tiền cọc? | Hỏi rõ trước khi ký.
+= 我想找一个离公司近一点儿的房子。 | Tôi muốn tìm nhà gần công ty một chút. | Nói yêu cầu với môi giới.
+= 如果我住两年，房租能便宜点儿吗？ | Nếu tôi ở hai năm thì tiền nhà bớt được không? | 如果… để mặc cả.
+= 我再考虑一下，明天给你答复。 | Để tôi cân nhắc thêm, mai trả lời bạn. | Chưa quyết ngay.
+
+BAI 😤 | Phàn nàn cho đúng cách | Món gọi mãi không lên | 服务员
+B: 你好，我们等了四十分钟，菜还没上。 | Chào bạn, chúng tôi đợi 40 phút mà món vẫn chưa lên.
+A: 真不好意思，今天客人特别多。 | Thật xin lỗi chị, hôm nay khách đông quá.
+B: 能帮我催一下吗？我们赶时间。 | Giục giúp tôi được không? Chúng tôi đang vội.
+A: 好的，我马上去厨房看看。 | Vâng, em vào bếp xem ngay ạ.
+B: 如果还没做，就不要了。 | Nếu chưa làm thì thôi không lấy nữa.
+A: 明白，我先给您送一份水果。 | Em hiểu rồi, em tặng chị một phần hoa quả trước ạ.
+= 我们等了四十分钟，菜还没上。 | Chúng tôi đợi 40 phút mà món vẫn chưa lên. | Nói rõ đã đợi bao lâu.
+= 能帮我催一下吗？我赶时间。 | Giục giúp tôi được không? Tôi đang vội. | 催 = giục.
+= 这个跟我点的不一样。 | Cái này không giống món tôi gọi. | Lên nhầm món.
+= 账单好像算错了，麻烦你再看一下。 | Hóa đơn hình như tính sai, phiền bạn xem lại. | 好像 làm câu bớt gắt.
+= 你们打算怎么解决这个问题？ | Các bạn định giải quyết việc này thế nào? | Cần nơi bán chịu trách nhiệm.
+
+BAI 🫂 | An ủi và khuyên bạn | Bạn đang chán công việc | 大伟
+A: 我最近压力很大，不想干了。 | Dạo này mình áp lực quá, không muốn làm nữa.
+B: 怎么了？跟我说说。 | Sao thế? Kể mình nghe đi.
+A: 天天加班，老板还不满意。 | Ngày nào cũng tăng ca mà sếp vẫn không hài lòng.
+B: 换成我也会生气的。 | Là mình thì mình cũng bực.
+A: 你说我要不要辞职？ | Bạn bảo mình có nên nghỉ việc không?
+B: 先别急，找到新工作再说。 | Khoan đã, tìm được việc mới rồi tính.
+= 怎么了？跟我说说。 | Sao thế? Kể mình nghe đi. | Mở lời khi bạn buồn.
+= 换成我，我也会生气的。 | Là mình thì mình cũng bực. | Tỏ ra đồng cảm.
+= 别想太多，慢慢会好的。 | Đừng nghĩ nhiều quá, từ từ sẽ ổn thôi. | An ủi.
+= 你应该跟老板好好谈谈。 | Bạn nên nói chuyện đàng hoàng với sếp. | Khuyên thẳng.
+= 先别急着辞职，找到新工作再说。 | Khoan vội nghỉ việc, tìm được việc mới rồi tính. | …再说 = xong việc đó đã rồi tính.
+
+BAI 🧑‍💼 | Đi phỏng vấn | Phỏng vấn ở công ty Trung Quốc | 面试官
+A: 请先简单介绍一下自己。 | Mời bạn giới thiệu ngắn về mình.
+B: 您好，我做人事工作三年了。 | Chào anh, em làm nhân sự được ba năm rồi ạ.
+A: 你为什么想换工作？ | Vì sao bạn muốn đổi việc?
+B: 我想多用中文，也想学新东西。 | Em muốn dùng tiếng Trung nhiều hơn, cũng muốn học cái mới.
+A: 你能接受加班吗？ | Bạn chấp nhận tăng ca không?
+B: 工作需要的话，没问题。 | Nếu công việc cần thì không vấn đề gì ạ.
+= 我做这个工作三年了，比较有经验。 | Em làm việc này ba năm rồi, khá có kinh nghiệm. | Giới thiệu bản thân.
+= 我以前主要负责招聘和培训。 | Trước đây em chủ yếu phụ trách tuyển dụng và đào tạo. | 主要负责 + việc.
+= 虽然我的中文不是最好的，但是我学得很快。 | Tuy tiếng Trung của em chưa giỏi nhất nhưng em học rất nhanh. | Nói điểm yếu kèm điểm mạnh.
+= 工作需要的话，加班没问题。 | Nếu công việc cần thì tăng ca không vấn đề gì. | …的话 = nếu….
+= 请问什么时候能知道结果？ | Cho em hỏi khi nào có kết quả ạ? | Kết thúc buổi phỏng vấn.
+
+BAI 🇻🇳 | Giới thiệu Việt Nam | Bạn Trung Quốc sắp đi du lịch | 陈浩
+A: 我下个月想去越南玩儿，有什么推荐吗？ | Tháng sau mình muốn đi Việt Nam chơi, có gì gợi ý không?
+B: 那你一定要去下龙湾，风景特别美。 | Vậy bạn nhất định phải đi vịnh Hạ Long, cảnh đẹp lắm.
+A: 吃的呢？ | Còn đồ ăn thì sao?
+B: 一定要尝尝河粉，跟中国的不一样。 | Nhất định phải nếm thử phở, khác bên Trung Quốc.
+A: 几月份去最合适？ | Đi tháng mấy là hợp nhất?
+B: 秋天最好，不冷也不热。 | Mùa thu là đẹp nhất, không lạnh cũng không nóng.
+= 如果你来越南，我带你到处逛逛。 | Nếu bạn đến Việt Nam, mình dẫn bạn đi chơi khắp nơi. | Mời bạn sang chơi.
+= 你一定要尝尝我们的河粉。 | Bạn nhất định phải nếm thử phở của bọn mình. | 一定要 + việc: gợi ý mạnh.
+= 秋天去最好，不冷也不热。 | Đi mùa thu là đẹp nhất, không lạnh cũng không nóng. | 不…也不… = không… cũng không….
+= 过马路的时候要小心，摩托车很多。 | Sang đường phải cẩn thận, xe máy nhiều lắm. | …的时候 = khi….
+= 越南人也过春节，跟中国差不多。 | Người Việt cũng ăn Tết, gần giống Trung Quốc. | Kể chuyện văn hóa.
+
+BAI 🌙 | Tâm sự và nói về dự định | Đi dạo buổi tối với bạn | 小林
+A: 你为什么一直在学中文？ | Sao bạn cứ học tiếng Trung mãi thế?
+B: 刚开始是因为工作，后来越学越喜欢。 | Lúc đầu là vì công việc, sau càng học càng thích.
+A: 你以后有什么打算？ | Sau này bạn có dự định gì?
+B: 想换一份能用中文的工作。 | Mình muốn đổi sang công việc dùng được tiếng Trung.
+A: 你这么努力，肯定没问题。 | Bạn chăm thế này, chắc chắn sẽ ổn.
+B: 谢谢你一直鼓励我。 | Cảm ơn bạn luôn động viên mình.
+= 刚开始觉得很难，后来越学越有意思。 | Lúc đầu thấy khó lắm, sau càng học càng thú vị. | 越…越… = càng… càng….
+= 只要每天练一点儿，就会有进步。 | Chỉ cần mỗi ngày luyện một chút là sẽ tiến bộ. | 只要…就… = chỉ cần… là….
+= 我希望明年能去中国看看。 | Mình mong sang năm được đi Trung Quốc một chuyến. | Nói ước muốn.
+= 不管多忙，我每天都学半个小时。 | Dù bận thế nào, ngày nào mình cũng học nửa tiếng. | 不管…都… = dù… cũng….
+= 有你这样的朋友，我真的很高兴。 | Có người bạn như bạn, mình thật sự rất vui. | Lời cảm ơn từ đáy lòng.

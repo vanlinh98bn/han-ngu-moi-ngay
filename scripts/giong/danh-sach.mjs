@@ -33,5 +33,11 @@ export function danhSach(tuBai = 1, denBai = 80) {
     const app = laNam(c.thucChien.vaiApp) ? "nam" : "nu2";
     for (const x of Object.values(c.thucChien.nut)) { them(x.zh, app, n); x.chon.forEach((y) => them(y.zh, "nu", n)); }
   }
+  // Câu cơ bản: câu nên thuộc và lời người học (B) giọng nữ, người kia (A) giọng nam.
+  if (tuBai === 1 && denBai === 80)
+    for (const b of JSON.parse(readFileSync(`${GOC}/src/data/co-ban.json`, "utf8"))) {
+      for (const x of b.cau) them(x.zh, "nu", b.ma);
+      for (const l of b.thoai.luot) them(l.zh, l.vai === "A" ? "nam" : "nu", b.ma);
+    }
   return [...kq.values()];
 }

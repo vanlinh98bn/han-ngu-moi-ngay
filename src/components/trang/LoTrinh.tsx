@@ -2,6 +2,7 @@
 import { Check } from "lucide-react";
 import Link from "next/link";
 import { CAP, CHU_DE, timChuDe } from "@/lib/du-lieu";
+import { BAI_CO_BAN, xongCoBan } from "@/lib/co-ban";
 import { hinhBai } from "@/lib/hinh";
 import { useDaMo, useTienDo } from "@/lib/kho";
 import { HINH_CAP, mauCap } from "@/lib/mau";
@@ -11,10 +12,14 @@ import { DauTrang } from "../ui";
 export function TrangLoTrinh() {
   const d = useTienDo();
   const daMo = useDaMo();
-  const nay = daMo ? CHU_DE.filter((c) => trangThai(d, c.ma) === "dang").sort((a, b) => d.bai[b.ma].t - d.bai[a.ma].t)[0]?.ma ?? CHU_DE.find((c) => trangThai(d, c.ma) === "chua")?.ma : undefined;
+  const nay = daMo ? CHU_DE.filter((c) => trangThai(d, c.ma) === "dang").sort((a, b) => d.bai[b.ma].t - d.bai[a.ma].t)[0]?.ma ?? (BAI_CO_BAN.every((b) => xongCoBan(d, b.ma)) ? CHU_DE.find((c) => trangThai(d, c.ma) === "chua")?.ma : undefined) : undefined;
   return (
     <>
-      <DauTrang ten="Lộ trình" trung="学习路线" hinh="🗺️" mau="ngoc" moTa="Tám cấp, từ câu chào tới tranh luận. Không khóa bài nào, muốn học đâu cũng được." />
+      <DauTrang ten="Lộ trình" trung="学习路线" hinh="🗺️" mau="ngoc" moTa="Học 40 tình huống hằng ngày trước, xong rồi mới sang 80 chủ đề." />
+      <h2 className="mb-3 text-xl font-bold">Bước 1. Giao tiếp hằng ngày</h2>
+      <Link href="/co-ban" className="mau-la khoi mb-10 flex items-center gap-4 p-4 sm:px-6"><span aria-hidden className="text-5xl">💬</span><span className="min-w-0 flex-1"><span className="block text-xl font-bold">40 tình huống, học cả câu</span><span>Từ gọi trà sữa, đi taxi tới xử lý việc ở công ty và phỏng vấn.</span></span><span className="text-2xl font-bold tabular-nums">{BAI_CO_BAN.filter((b) => xongCoBan(d, b.ma)).length}/{BAI_CO_BAN.length}</span></Link>
+      <h2 className="text-xl font-bold">Bước 2. 80 chủ đề</h2>
+      <p className="mb-4 text-nhat">Khó hơn hẳn: câu dài và khẩu ngữ như người bản xứ. Nên học hết Bước 1 đã.</p>
       <ol className="flex flex-col gap-10">
         {CAP.map((c) => {
           const xong = c.ma.filter((m) => trangThai(d, m) === "xong").length;

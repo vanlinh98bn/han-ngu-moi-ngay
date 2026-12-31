@@ -5,13 +5,18 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { timChuDe } from "@/lib/du-lieu";
 import { ghiLanLam, useTienDo, xongPhan } from "@/lib/kho";
-import { PHAN, type ChuDe } from "@/lib/kieu";
+import { RONG } from "@/lib/tien-do";
+import { PHAN, type BaiTap, type ChuDe } from "@/lib/kieu";
 import { TEN_TRANG_THAI, trangThai } from "@/lib/tien-do";
 import { BoBaiTap } from "../bai-tap/BoBaiTap";
+import { tron } from "@/lib/cham";
+import { baiCoBanKe } from "@/lib/co-ban";
 import { hinhBai } from "@/lib/hinh";
 import { CongTacHien } from "../Han";
 import { HINH_PHAN, mauCap, mauPhan } from "@/lib/mau";
 import { DuongHoc } from "../hoc/LoTrinhPhan";
+import { NhacCoBan } from "../trang/DanhSachChuDe";
+import { hoiTu } from "../trang/OnTap";
 import { ChonMot, Nhan, Nut, NutLink } from "../ui";
 import { PhanHoiThoai, PhanKhauNgu, PhanMau, PhanNguPhap, PhanTu } from "./CacPhan";
 
@@ -26,6 +31,7 @@ export function TrangChuDe({ cd, phan }: { cd: ChuDe; phan: number }) {
   const Phan = NOI_DUNG[phan - 1];
   const ke = String(Number(cd.ma) + 1).padStart(2, "0");
   const [che, setChe] = useState<"hoc" | "sach">("hoc");
+  const [bo, setBo] = useState<{ de: boolean; cau: BaiTap[] } | null>(null);
   const sang = () => router.push(`/chu-de/${cd.ma}/${phan + 1}`);
   const hoanTat = () => {
     xongPhan(cd.ma, phan, phan === 1 ? cd.tuVung.map((t) => t.id) : phan === 2 ? cd.mauCau.map((m) => m.id) : []);
@@ -41,6 +47,7 @@ export function TrangChuDe({ cd, phan }: { cd: ChuDe; phan: number }) {
           <p lang="zh-Hans" className="khai text-xl">{cd.tenTrung}</p>
         </div>
       </header>
+      {d !== RONG && baiCoBanKe(d) && <div className="mt-4"><NhacCoBan /></div>}
       <nav aria-label="Các phần của chủ đề" className="mt-4 grid grid-cols-3 gap-2.5 lg:grid-cols-6">
         {PHAN.map((p) => (
           <Link key={p.so} href={`/chu-de/${cd.ma}/${p.so}`} aria-current={p.so === phan ? "step" : undefined} className={`${mauPhan(p.so)} relative flex min-h-20 flex-col items-center justify-center gap-0.5 rounded-2xl border-2 border-b-6 px-1.5 py-2 text-center text-[0.9rem] leading-tight font-bold transition ${p.so === phan ? "border-(--d) bg-(--m) text-white" : "border-(--m)/30 bg-(--n) text-(--d) hover:brightness-95"}`}>
@@ -65,11 +72,16 @@ export function TrangChuDe({ cd, phan }: { cd: ChuDe; phan: number }) {
         </>
       ) : (
         <>
-          <p className="mb-4 max-w-[70ch] text-nhat">{cd.baiTap.length} câu, đủ 10 dạng. Câu có đáp án cố định được chấm ngay; câu dịch và câu viết bạn đối chiếu với bài mẫu.{d.bai[cd.ma]?.diem !== undefined && ` Điểm cao nhất của bạn: ${d.bai[cd.ma].diem}.`}</p>
-          <BoBaiTap
-            cau={cd.baiTap} khiXong={(dung, tong) => ghiLanLam({ loai: "chude", ma: cd.ma, dung, tong })}
+          <p className="mb-4 max-w-[70ch] text-nhat">{bo ? (bo.de ? "Chỉ chọn đáp án, không phải gõ." : "Câu có đáp án cố định được chấm ngay; câu dịch và câu viết bạn đối chiếu với bài mẫu.") : "Chọn mức vừa sức, lúc nào cũng đổi được."}{d.bai[cd.ma]?.diem !== undefined && ` Điểm cao nhất của bạn: ${d.bai[cd.ma].diem}.`}</p>
+          {!bo ? (
+            <div className="grid gap-3 sm:grid-cols-2">
+              <button type="button" onClick={() => setBo({ de: true, cau: soanDe(cd) })} className="mau-la khoi p-5 text-left"><span aria-hidden className="text-4xl">🌱</span><span className="mt-1 block text-xl font-bold">Mức dễ</span><span>10 câu, chỉ chọn đáp án</span></button>
+              <button type="button" onClick={() => setBo({ de: false, cau: cd.baiTap })} className="mau-do khoi p-5 text-left"><span aria-hidden className="text-4xl">🔥</span><span className="mt-1 block text-xl font-bold">Mức khó</span><span>{cd.baiTap.length} câu, có gõ chữ, dịch và viết</span></button>
+            </div>
+          ) : <><Nut kieu="chu" className="mb-2" onClick={() => setBo(null)}>Đổi mức</Nut><BoBaiTap
+            cau={bo.cau} khiXong={(dung, tong) => ghiLanLam({ loai: "chude", ma: cd.ma, dung, tong })}
             sauKhiXong={<><NutLink href={`/hoi-thoai/${cd.ma}`}>Thực chiến: {cd.thucChien.ten}</NutLink>{timChuDe(ke) && <NutLink kieu="phu" href={`/chu-de/${ke}/1`}>Chủ đề {ke}</NutLink>}</>}
-          />
+          /></>}
           <KetQua cd={cd} />
         </>
       )}
@@ -77,6 +89,11 @@ export function TrangChuDe({ cd, phan }: { cd: ChuDe; phan: number }) {
   );
 }
 
+/** Mức dễ: các câu chọn đáp án của bài, thêm câu hỏi nghĩa từ cho đủ 10. */
+function soanDe(cd: ChuDe): BaiTap[] {
+  const chon = cd.baiTap.filter((b) => b.loai === "chon" || b.loai === "tunhien" || b.loai === "ht");
+  return [...tron(hoiTu(cd, cd.tuVung)).slice(0, 10 - chon.length), ...chon];
+}
 const MoDau = ({ cd, tt }: { cd: ChuDe; tt: string }) => (
   <section className="mt-6 grid gap-4 md:grid-cols-[3fr_2fr]">
     <div className="rounded-[1.25rem] bg-[#ffe9da] p-5">

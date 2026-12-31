@@ -4,18 +4,20 @@ import type { Cau, ChuDe, HoiThoai, KhauNgu, MauCau, NguPhap, TuVung } from "./k
 
 type CauHoi = { id: string; zh: string; py: string; vi: string };
 export type BuocChon = CauHoi & {
-  k: "chon"; loi: string; nghe: boolean; de?: string; deTrung?: string; luaChon: string[]; trung: boolean; dapAn: number; giai?: string;
+  k: "chon"; loi: string; nghe: boolean; de?: string; deTrung?: string; luaChon: string[]; trung: boolean; dapAn: number; giai?: string; pyChon?: string[]; docDe?: boolean;
 };
-export type BuocXep = CauHoi & { k: "xep"; nghe: boolean; manh: string[] };
+export type BuocXep = CauHoi & { k: "xep"; nghe: boolean; manh: string[]; pyManh?: string[]; cach?: string[] };
 export type BuocDungSai = CauHoi & { k: "dungsai"; hien: string; dung: boolean };
 export type BuocGo = CauHoi & { k: "go" };
-export type BuocGhep = { k: "ghep"; cap: { id: string; zh: string; vi: string }[] };
-export type BuocThoai = { k: "thoai"; h: HoiThoai; tu: number; den: number };
+export type BuocGhep = { k: "ghep"; cap: { id: string; zh: string; vi: string; py?: string }[] };
+export type BuocThoai = { k: "thoai"; h: HoiThoai; tu: number; den: number; py?: boolean };
+/** Thẻ của phần Giao tiếp hằng ngày: một câu, kèm pinyin và lúc dùng. */
+export type BuocCoBan = { k: "cb"; moi: string; c: CauHoi; khi: string };
 export type Buoc =
   | { k: "tu"; tu: TuVung } | { k: "mau"; m: MauCau } | { k: "np"; g: NguPhap } | { k: "kn"; n: KhauNgu }
-  | BuocThoai | BuocGhep | BuocChon | BuocXep | BuocDungSai | BuocGo;
-export type BuocHoi = Exclude<Buoc, { k: "tu" | "mau" | "np" | "kn" | "thoai" }>;
-export const laCauHoi = (b: Buoc): b is BuocHoi => !["tu", "mau", "np", "kn", "thoai"].includes(b.k);
+  | BuocCoBan | BuocThoai | BuocGhep | BuocChon | BuocXep | BuocDungSai | BuocGo;
+export type BuocHoi = Exclude<Buoc, { k: "tu" | "mau" | "np" | "kn" | "thoai" | "cb" }>;
+export const laCauHoi = (b: Buoc): b is BuocHoi => !["tu", "mau", "np", "kn", "thoai", "cb"].includes(b.k);
 
 /** Số chặng của mỗi phần 1–5; phần 6 là bộ bài tập riêng. */
 const SO_CHANG = [3, 2, 2, 1, 1];
@@ -146,7 +148,7 @@ export function soanChang(cd: ChuDe, phan: number, chang: number, rnd: Rnd = Mat
   return [changTu, changMau, changThoai, (c: ChuDe, _k: number, r: Rnd) => changKhauNgu(c, r), (c: ChuDe, _k: number, r: Rnd) => changNguPhap(c, r)][phan - 1](cd, chang, rnd);
 }
 /** Từ và mẫu câu của một chặng, để đưa vào lịch ôn khi học xong. */
-export const theCuaChang = (ds: Buoc[]) => ds.flatMap((b) => (b.k === "tu" ? [b.tu.id] : b.k === "mau" ? [b.m.id] : []));
+export const theCuaChang = (ds: Buoc[]) => ds.flatMap((b) => (b.k === "tu" ? [b.tu.id] : b.k === "mau" ? [b.m.id] : b.k === "cb" ? [b.c.id] : []));
 
 /** Buổi luyện tai: 12 câu, chỉ nghe rồi trả lời. */
 export function soanNghe(cd: ChuDe, rnd: Rnd = Math.random): BuocHoi[] {

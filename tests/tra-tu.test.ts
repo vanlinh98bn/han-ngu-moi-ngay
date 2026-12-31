@@ -27,7 +27,7 @@ test("tra từ: tách theo nghĩa, không cắt ngang từ và tên người", (
   assert.equal(k.cum?.[0], "怎么称呼");
   assert.equal(tra(c, 2), null);
 });
-test("giọng đọc: câu nhanh hơn từ lẻ, đọc chậm thì dưới tốc độ gốc", () => {
-  assert.ok(tocDoc("我要一个中杯拿铁，热的。", false) > tocDoc("中杯", false));
+test("giọng đọc: phát đúng tốc độ gốc, đọc chậm thì dưới tốc độ gốc", () => {
+  assert.equal(tocDoc("我要一个中杯拿铁，热的。", false), 1);
   assert.ok(tocDoc("中杯", true) < 1);
 });
