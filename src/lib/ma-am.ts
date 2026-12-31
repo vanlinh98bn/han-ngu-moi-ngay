@@ -18,3 +18,11 @@ export const duongAm = (zh: string) => {
   const m = maAm(zh);
   return `/am/${m.slice(-2)}/${m}.mp3`;
 };
+/**
+ * File tiếng được đọc khoảng 3,3 âm tiết mỗi giây, nghe ề à; người bản xứ nói chuyện nhanh hơn nhiều.
+ * Tua nhanh mà giữ nguyên độ cao giọng: câu 1,3 lần, từ lẻ 1,1 lần để còn nghe rõ thanh điệu.
+ */
+export function tocDoc(zh: string, cham: boolean) {
+  if (cham) return 0.85;
+  return (loiDoc(zh).match(/\p{Script=Han}/gu)?.length ?? 0) <= 3 ? 1.1 : 1.3;
+}

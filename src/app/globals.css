@@ -36,6 +36,10 @@
   input, textarea, select { font: inherit; color: inherit; }
   ::placeholder { color: #74869c; opacity: 1; }
   [lang="zh-Hans"] { font-family: var(--font-han); }
+  main [lang="zh-Hans"]:not(input, textarea) { cursor: pointer; }
+  /* Giữ lâu trên nút là tra từ, nên không để điện thoại bôi đen chữ. */
+  button { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+  ::highlight(tra-tu) { background: var(--color-nang); color: var(--color-muc); }
   [lang="zh-Hans"].khai { font-family: var(--font-khai); }
 }
 @layer components {

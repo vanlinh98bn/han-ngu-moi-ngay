@@ -1,0 +1,4555 @@
+# Từ điển chạm để tra: chữ|pinyin|nghĩa. Từ trong bài lấy thẳng từ content/chu-de, không cần ghi ở đây.
+# Nghĩa đầu dòng là nghĩa hay gặp nhất trong app. Sửa xong chạy: npm run noi-dung
+我|wǒ|tôi
+了|le / liǎo|le: rồi (trợ từ); liǎo: nổi, xong (受不了)
+的|de|của; (nối từ bổ nghĩa với danh từ)
+你|nǐ|bạn, anh, chị
+是|shì|là
+不|bù|không
+说|shuō|nói
+就|jiù|thì, liền; chính là; chỉ
+有|yǒu|có
+一|yī|một
+您|nín|ngài, ông, bà (kính trọng)
+都|dōu / dū|dōu: đều; dū: thủ đô
+人|rén|người
+好|hǎo / hào|hǎo: tốt, hay, rất; hào: thích, ham
+在|zài|ở, tại; đang
+他|tā|anh ấy
+来|lái|đến; (gọi món) cho tôi; để (tôi làm)
+也|yě|cũng
+这|zhè|này, đây
+想|xiǎng|muốn; nghĩ; nhớ
+吗|ma|không? (trợ từ hỏi)
+个|gè|cái, chiếc (lượng từ chung)
+没|méi / mò|méi: không, chưa; mò: chìm, ngập
+很|hěn|rất
+去|qù|đi
+吧|ba|nhé, đi; chắc là… nhỉ (trợ từ)
+那|nà|kia, đó; (đầu câu) vậy thì
+点儿|diǎn er|một chút; giờ
+得|de / děi / dé|de: trợ từ nối bổ ngữ (说得好); děi: phải; dé: được, mắc
+别|bié|đừng; khác
+什么|shén me|cái gì
+一个|yí gè|một cái, một người
+看|kàn / kān|kàn: xem, nhìn, thấy (là); kān: trông coi
+还|hái / huán|hái: còn, vẫn; huán: trả lại
+着|zhe / zháo|zhe: đang (trợ từ); zháo: trúng, được (睡着)
+到|dào|đến
+再|zài|lại, nữa; rồi hãy
+给|gěi|cho, đưa
+跟|gēn|với, cùng
+要|yào|muốn; cần; sẽ
+多|duō|nhiều; bao nhiêu
+能|néng|có thể
+走|zǒu|đi, đi bộ
+先|xiān|trước
+两|liǎng|hai
+三|sān|ba
+太|tài|quá
+这个|zhè ge|cái này
+怎么|zěn me|thế nào, sao
+我们|wǒ men|chúng tôi
+吃|chī|ăn
+不是|bú shì|không phải
+做|zuò|làm
+小|xiǎo|nhỏ
+对|duì|đúng; đối với
+她|tā|cô ấy
+上|shàng|trên; lên
+啊|a|à, nhé (trợ từ cảm thán)
+就是|jiù shì|chính là, đúng thế; chỉ là; cho dù
+会|huì|biết; sẽ
+没有|méi yǒu|không có; chưa
+大|dà|to, lớn
+点|diǎn|giờ; chút; gọi (món); điểm
+把|bǎ|đem, lấy (đưa vật bị tác động lên trước động từ); nắm
+自己|zì jǐ|bản thân, tự mình
+听|tīng|nghe
+问|wèn|hỏi
+行|xíng / háng|xíng: được, ổn, đi; háng: ngành, hàng
+过|guò / guo|guò: qua, trải qua; guo: đã từng (sau động từ)
+谁|shéi|ai
+又|yòu|lại
+时候|shí hou|lúc, khi
+家|jiā|nhà, gia đình
+现在|xiàn zài|bây giờ
+知道|zhī dào|biết
+呢|ne|còn… thì sao; đang…; đấy (trợ từ)
+一下|yí xià|một chút, thử
+今天|jīn tiān|hôm nay
+最|zuì|nhất
+可是|kě shì|nhưng
+话|huà|lời nói
+钱|qián|tiền
+买|mǎi|mua
+这么|zhè me|như thế này
+真|zhēn|thật
+坐|zuò|ngồi; đi (xe)
+里|lǐ|trong
+带|dài|mang, đeo; dẫn
+让|ràng|để, khiến, bảo
+比|bǐ|so với
+咱们|zán men|chúng ta
+天|tiān|ngày; trời
+请|qǐng|mời; xin
+你们|nǐ men|các bạn
+以后|yǐ hòu|sau này
+朋友|péng you|bạn bè
+还是|hái shi|hay là; vẫn
+和|hé|và
+换|huàn|đổi
+不能|bù néng|không thể, không được
+大家|dà jiā|mọi người
+年|nián|năm
+可以|kě yǐ|có thể, được phép
+菜|cài|món ăn; rau
+用|yòng|dùng
+谢谢|xiè xie|cảm ơn
+才|cái|mới (muộn, ít hơn mong đợi); chỉ
+喜欢|xǐ huan|thích
+喝|hē|uống
+快|kuài|nhanh
+十|shí|mười
+事|shì|việc
+出来|chū lái|ra ngoài; (sau động từ) ra được
+时间|shí jiān|thời gian
+叫|jiào|gọi, tên là
+放|fàng|đặt, để; thả
+玲|líng|Linh (tên người)
+哪儿|nǎ er|đâu
+特别|tè bié|đặc biệt
+手机|shǒu jī|điện thoại di động
+帮|bāng|giúp
+件|jiàn|chiếc, việc (lượng từ)
+五|wǔ|năm (số 5)
+学|xué|học
+这儿|zhè er|ở đây
+问题|wèn tí|câu hỏi, vấn đề
+分钟|fēn zhōng|phút
+明天|míng tiān|ngày mai
+妈|mā|mẹ
+找|zhǎo|tìm
+工作|gōng zuò|công việc; làm việc
+越|yuè|càng
+等|děng|đợi
+从|cóng|từ
+不过|bú guò|nhưng, có điều
+觉得|jué de|cảm thấy
+写|xiě|viết
+月|yuè|tháng; mặt trăng
+开|kāi|mở; lái
+错|cuò|sai
+阿|ā|tiếng đệm trước tên gọi thân mật
+不想|bù xiǎng|không muốn
+发|fā / fà|fā: gửi, phát; fà: tóc
+晚上|wǎn shang|buổi tối
+出|chū|ra
+告诉|gào su|nói cho biết
+下|xià|dưới; xuống
+一样|yí yàng|giống nhau
+只|zhǐ / zhī|zhǐ: chỉ; zhī: con, chiếc (lượng từ)
+怕|pà|sợ
+累|lèi / lěi|lèi: mệt; lěi: tích lũy
+拿|ná|cầm, lấy
+聊|liáo|nói chuyện
+打|dǎ|đánh; gọi; chơi
+百|bǎi|trăm
+一起|yì qǐ|cùng nhau
+还有|hái yǒu|còn có
+小时|xiǎo shí|giờ, tiếng đồng hồ
+孩子|hái zi|đứa trẻ, con
+真的|zhēn de|thật, thật sự
+这样|zhè yàng|như thế này
+少|shǎo / shào|shǎo: ít, thiếu; shào: trẻ
+不用|bú yòng|không cần
+一次|yí cì|một lần
+改|gǎi|sửa, thay đổi
+算|suàn|tính; coi như
+笑|xiào|cười
+送|sòng|tặng; tiễn; đưa
+二十|èr shí|hai mươi
+哈哈|hā hā|ha ha
+说话|shuō huà|nói chuyện
+看看|kàn kan|xem thử, ngó qua
+更|gèng|càng, hơn
+睡|shuì|ngủ
+别人|bié rén|người khác
+老|lǎo|già, cũ
+那个|nà ge|cái kia
+差|chà / chā / chāi|chà: kém, thiếu; chā: chênh lệch; chāi: công tác
+第|dì|thứ (số thứ tự)
+杯|bēi|cốc, ly
+刚|gāng|vừa mới
+八|bā|tám
+妈妈|mā ma|mẹ
+试|shì|thử
+忘|wàng|quên
+早|zǎo|sớm; chào buổi sáng
+张|zhāng|tờ, tấm (lượng từ)
+起来|qǐ lái|dậy, đứng lên; (sau động từ) bắt đầu; xem ra
+要是|yào shi|nếu như
+忙|máng|bận
+个人|gè rén|cá nhân
+他们|tā men|họ
+不行|bù xíng|không được
+越南|yuè nán|Việt Nam
+哭|kū|khóc
+冷|lěng|lạnh
+不要|bú yào|đừng; không cần
+每天|měi tiān|mỗi ngày
+票|piào|vé
+吃饭|chī fàn|ăn cơm
+难|nán / nàn|nán: khó; nàn: tai nạn
+被|bèi|bị, được (bị động)
+样|yàng|kiểu, dáng
+讲|jiǎng|giảng, nói
+二|èr|hai
+完|wán|xong, hết
+晚|wǎn|muộn; tối
+多少|duō shǎo|bao nhiêu
+住|zhù|ở, sống
+以前|yǐ qián|trước đây
+当|dāng / dàng|dāng: làm (nghề), khi; dàng: coi như
+六|liù|sáu
+贵|guì|đắt
+选|xuǎn|chọn
+认识|rèn shi|quen biết
+其实|qí shí|thật ra
+咖啡|kā fēi|cà phê
+对不起|duì bu qǐ|xin lỗi
+早上|zǎo shang|buổi sáng sớm
+站|zhàn|đứng; trạm
+不好意思|bù hǎo yì si|ngại, xin lỗi
+开始|kāi shǐ|bắt đầu
+东西|dōng xi|đồ vật, đồ
+已经|yǐ jīng|đã
+是不是|shì bu shì|có phải không
+刘|liú|Lưu (họ)
+下次|xià cì|lần sau
+不会|bú huì|không biết (làm); sẽ không
+句|jù|câu (lượng từ)
+方便|fāng biàn|thuận tiện
+儿|ér|con; đuôi uốn lưỡi "r" trong khẩu ngữ
+爱|ài|yêu, thích
+条|tiáo|cái, con (lượng từ vật dài)
+阿姨|ā yí|cô, dì
+块|kuài|đồng (tiền); miếng
+车|chē|xe
+加|jiā|cộng, thêm
+电话|diàn huà|điện thoại
+可能|kě néng|có thể, có lẽ
+次|cì|lần
+看见|kàn jiàn|nhìn thấy
+周末|zhōu mò|cuối tuần
+麻烦|má fan|làm phiền; phiền phức
+下来|xià lái|xuống; (sau động từ) lại, tiếp đến nay
+爸|bà|bố
+地方|dì fang|nơi, chỗ
+事儿|shì er|việc, chuyện
+因为|yīn wèi|bởi vì
+跑|pǎo|chạy
+一定|yí dìng|nhất định
+玩儿|wán er|chơi
+奶奶|nǎi nai|bà nội
+茶|chá|trà
+可|kě|có thể; nhưng
+小雨|xiǎo yǔ|Tiểu Vũ (tên người)
+哪|nǎ|nào
+不好|bù hǎo|không tốt, không hay
+一天|yì tiān|một ngày
+最后|zuì hòu|cuối cùng
+它|tā|nó
+没事儿|méi shì er|không sao; rảnh
+高|gāo|cao
+每|měi|mỗi
+便宜|pián yi|rẻ
+见|jiàn|gặp, thấy
+第一|dì yī|thứ nhất
+往|wǎng|về phía, hướng
+伟|wěi|Vĩ (tên người); lớn lao
+高兴|gāo xìng|vui mừng
+起|qǐ|dậy, lên
+四|sì|bốn
+昨天|zuó tiān|hôm qua
+半|bàn|một nửa, rưỡi
+只是|zhǐ shì|chỉ là
+挺|tǐng|khá, rất
+中文|zhōng wén|tiếng Trung
+清楚|qīng chu|rõ ràng
+水|shuǐ|nước
+所以|suǒ yǐ|cho nên
+只有|zhǐ yǒu|chỉ có
+地铁|dì tiě|tàu điện ngầm
+生气|shēng qì|tức giận
+公司|gōng sī|công ty
+打电话|dǎ diàn huà|gọi điện thoại
+照片|zhào piàn|bức ảnh
+下雨|xià yǔ|mưa
+家里|jiā lǐ|trong nhà, ở nhà
+办|bàn|làm, xử lý
+该|gāi|nên, đến lượt
+天天|tiān tiān|ngày nào cũng
+停|tíng|dừng, đỗ; mất (điện, nước)
+老板|lǎo bǎn|ông chủ
+回家|huí jiā|về nhà
+以为|yǐ wéi|tưởng rằng
+成|chéng|thành, trở thành; làm xong
+拍|pāi|vỗ, đập; chụp (ảnh), quay (phim); Vợt; nhịp (âm nhạc)
+天气|tiān qì|thời tiết
+各|gè|các, mỗi
+鹿|lù|con hươu, nai
+岁|suì|tuổi
+外面|wài miàn|bên ngoài
+需要|xū yào|cần
+包|bāo|túi, bao; gói
+生活|shēng huó|cuộc sống; sống
+新|xīn|mới
+周|zhōu|tuần
+嘛|ma|mà, chứ (trợ từ)
+回|huí|về, trở về
+担心|dān xīn|lo lắng
+阿明|ā míng|A Minh (tên người)
+边|biān|bên, cạnh
+转|zhuǎn / zhuàn|zhuǎn: chuyển, rẽ; zhuàn: quay vòng
+穿|chuān|mặc
+为了|wèi le|để, vì
+碗|wǎn|cái bát
+店|diàn|cửa hàng
+好吃|hǎo chī|ngon
+工资|gōng zī|tiền lương
+七|qī|bảy
+舒服|shū fu|dễ chịu, thoải mái
+心里|xīn lǐ|trong lòng
+花|huā|hoa; tiêu (tiền, thời gian)
+那天|nà tiān|hôm đó
+总|zǒng|tổng; luôn
+刚才|gāng cái|vừa nãy
+够|gòu|đủ
+好好|hǎo hǎo|bình thường, yên ổn, còn tốt; Cẩn thận, chăm chỉ, đàng hoàng
+十二|shí èr|mười hai
+热|rè|nóng
+容易|róng yì|dễ
+房子|fáng zi|ngôi nhà
+消息|xiāo xi|tin tức
+慢慢|màn màn|từ từ, dần dần
+远|yuǎn|xa
+经理|jīng lǐ|giám đốc, quản lý
+回去|huí qù|trở về (rời xa người nói)
+面|miàn|mặt; mì
+下午|xià wǔ|buổi chiều
+回来|huí lái|trở về (về phía người nói)
+千|qiān|nghìn
+鱼|yú|cá
+楼|lóu|tòa nhà; tầng
+敢|gǎn|dám
+星期|xīng qī|tuần, thứ
+干|gàn / gān|gàn: làm; gān: khô, cạn
+价|jià|giá
+一点|yì diǎn|một chút; một giờ
+什么时候|shén me shí hou|khi nào, lúc nào
+为什么|wèi shén me|tại sao
+饭|fàn|cơm; bữa ăn
+倒|dào / dǎo|dào: rót, đổ; ngược, lại; dǎo: ngã
+连|lián|ngay cả; nối liền, liên tiếp
+群|qún|nhóm (chat); đàn, bầy
+分|fēn / fèn|fēn: phút, điểm, chia; fèn: phần
+第二|dì èr|thứ hai (thứ tự)
+那边|nà biān|bên kia
+留|liú|để lại, lưu lại
+懂|dǒng|hiểu
+一半|yí bàn|một nửa
+师傅|shī fu|bác, thầy (gọi người có tay nghề)
+年轻|nián qīng|trẻ
+几|jǐ|mấy
+休息|xiū xi|nghỉ ngơi
+急|jí|gấp, vội
+地|dì / de|dì: đất, mặt đất; de: một cách (trợ từ)
+去年|qù nián|năm ngoái
+哎|āi|Ơ, ồ, ây (thán từ ngạc nhiên, bất mãn)
+应该|yīng gāi|nên
+身体|shēn tǐ|cơ thể, sức khỏe
+那么|nà me|như vậy; vậy thì
+教|jiāo / jiào|jiāo: dạy; jiào: giáo dục, tôn giáo
+门|mén|cửa
+意思|yì si|ý nghĩa
+糖|táng|đường; kẹo
+号|hào|ngày (trong tháng); số
+全|quán|toàn bộ, cả, đầy đủ; Đều, hoàn toàn
+那儿|nà er|ở đó
+离|lí|cách (khoảng cách)
+重要|zhòng yào|quan trọng
+谈|tán|nói chuyện, bàn bạc
+定|dìng|định, quyết định, xác định; đặt (vé, phòng…); ổn định
+关|guān|đóng; tắt
+不如|bù rú|không bằng, thua kém; chi bằng, thà rằng
+四十|sì shí|bốn mươi
+睡觉|shuì jiào|ngủ
+坏|huài|hỏng; xấu
+合适|hé shì|vừa vặn, thích hợp
+骂|mà|mắng, chửi
+一句|yí jù|một câu
+俩|liǎ|hai (người)
+过来|guò lái|qua đây
+没关系|méi guān xi|không sao
+老师|lǎo shī|thầy cô giáo
+城市|chéng shì|thành phố
+着急|zháo jí|sốt ruột
+为|wèi / wéi|wèi: vì, cho; wéi: là, làm
+衣服|yī fu|quần áo
+过去|guò qù|quá khứ; đi qua
+马上|mǎ shàng|ngay lập tức
+洗|xǐ|rửa, giặt
+记得|jì de|nhớ
+几点|jǐ diǎn|mấy giờ
+口|kǒu|miệng; khẩu (lượng từ)
+尝|cháng|nếm, thử (món ăn)
+最近|zuì jìn|gần đây
+久|jiǔ|lâu
+安静|ān jìng|yên tĩnh
+汤|tāng|canh, súp
+鸡蛋|jī dàn|trứng gà
+决定|jué dìng|quyết định
+白|bái|trắng
+光|guāng|ánh sáng; hết sạch; chỉ
+味道|wèi dào|mùi vị
+河内|hé nèi|Hà Nội
+得很|de hěn|rất, lắm (đứng sau tính từ)
+客户|kè hù|khách hàng
+变|biàn|thay đổi, biến thành
+里面|lǐ miàn|bên trong
+挂|guà|treo
+不管|bù guǎn|bất kể, dù
+收|shōu|nhận, thu
+行李|xíng li|hành lý
+按|àn|ấn, bấm, đè; kìm nén; Theo, dựa theo
+没想到|méi xiǎng dào|không ngờ
+名字|míng zi|tên
+不错|bú cuò|không tồi, khá tốt
+九|jiǔ|chín
+阮|ruǎn|Nguyễn (họ)
+看到|kàn dào|nhìn thấy
+猫|māo|con mèo
+重|zhòng / chóng|zhòng: nặng; chóng: lại lần nữa
+退|tuì|lùi; trả lại
+上次|shàng cì|lần trước
+也好|yě hǎo|cũng được, cũng tốt
+路|lù|đường
+今年|jīn nián|năm nay
+过年|guò nián|ăn Tết
+表|biǎo|bảng, biểu mẫu; đồng hồ (đeo tay); đồng hồ đo; Bày tỏ, biểu thị
+难受|nán shòu|khó chịu, buồn bã
+下去|xià qù|đi xuống; tiếp tục
+查|chá|tra, kiểm tra
+没什么|méi shén me|không có gì
+几个|jǐ gè|mấy cái, mấy người
+门口|mén kǒu|cửa ra vào
+做饭|zuò fàn|nấu cơm
+上班|shàng bān|đi làm
+爸爸|bà ba|bố
+这些|zhè xiē|những cái này
+死|sǐ|chết; (sau tính từ) chết đi được
+只要|zhǐ yào|chỉ cần
+要不|yào bù|nếu không; hay là
+上午|shàng wǔ|buổi sáng
+订|dìng|đặt (hàng, vé…), đặt mua; ký kết, lập (hợp đồng, kế hoạch)
+听见|tīng jiàn|nghe thấy
+三十|sān shí|ba mươi
+生日|shēng rì|sinh nhật
+希望|xī wàng|hy vọng
+感觉|gǎn jué|cảm giác
+疼|téng|đau
+而|ér|mà, còn (chỉ sự đối lập)
+完了|wán le|xong rồi; hỏng rồi, thôi chết
+正|zhèng|đang; đúng
+发现|fā xiàn|phát hiện
+头|tóu|đầu
+情况|qíng kuàng|tình hình
+房间|fáng jiān|căn phòng
+好看|hǎo kàn|đẹp; hay (phim, sách)
+客人|kè rén|khách
+在家|zài jiā|ở nhà
+下周|xià zhōu|tuần sau
+不动|bú dòng|không nhúc nhích; (sau động từ) không nổi
+千万|qiān wàn|nhất định phải, ngàn vạn lần (đừng)
+接|jiē|đón; nhận
+提|tí|nhắc đến, đề cập
+不够|bú gòu|không đủ, thiếu; Chưa đủ, chưa (đạt mức)
+计划|jì huà|kế hoạch; lên kế hoạch
+最好|zuì hǎo|tốt nhất là
+灯|dēng|đèn
+取|qǔ|lấy, rút (tiền)
+雨|yǔ|mưa
+祝|zhù|chúc, chúc mừng
+慢|màn|chậm
+盐|yán|muối
+当然|dāng rán|đương nhiên
+看来|kàn lái|xem ra
+银行|yín háng|ngân hàng
+与其|yǔ qí|thà… còn hơn
+挺好|tǐng hǎo|khá tốt, ổn đấy
+扫|sǎo|quét
+同事|tóng shì|đồng nghiệp
+哦|ò|ồ
+出去|chū qù|đi ra ngoài
+中国|zhōng guó|Trung Quốc
+靠|kào|dựa vào, tựa; nhờ vào
+甜|tián|ngọt
+代表|dài biǎo|Đại biểu; đại diện
+起床|qǐ chuáng|thức dậy
+网上|wǎng shàng|trên mạng
+盒|hé|hộp
+卖|mài|bán
+意见|yì jiàn|Ý kiến
+一家|yì jiā|một nhà; một (cửa hàng, công ty)
+有空|yǒu kòng|rảnh, có thời gian
+半年|bàn nián|nửa năm
+请问|qǐng wèn|xin hỏi
+熟|shú / shóu|chín; quen, thân; thành thạo
+小林|xiǎo lín|Tiểu Lâm (tên người)
+字|zì|chữ
+中午|zhōng wǔ|buổi trưa
+准备|zhǔn bèi|chuẩn bị
+声音|shēng yīn|âm thanh, giọng
+猜|cāi|đoán
+冬天|dōng tiān|mùa đông
+奶茶|nǎi chá|trà sữa
+班|bān|lớp; ca làm
+由|yóu|do, bởi
+却|què|lại, nhưng lại
+山|shān|núi
+拍照|pāi zhào|chụp ảnh
+飞机|fēi jī|máy bay
+医院|yī yuàn|bệnh viện
+病|bìng|bệnh; ốm
+哪个|nǎ ge|cái nào
+签|qiān|ký (tên)
+上个|shàng gè|trước (lần, tuần, tháng trước)
+后|hòu|sau
+但是|dàn shì|nhưng
+后面|hòu miàn|phía sau
+前|qián|trước
+联系|lián xì|liên lạc, liên hệ
+实在|shí zài|thật sự
+卡|kǎ|thẻ
+等于|děng yú|bằng; tương đương
+周六|zhōu liù|thứ bảy
+路上|lù shang|trên đường
+外|wài|ngoài
+位|wèi|vị (lượng từ chỉ người); chỗ
+半夜|bàn yè|nửa đêm
+掉|diào|(sau động từ) mất, rơi, hết
+书|shū|sách
+煮|zhǔ|nấu, luộc
+北京|běi jīng|Bắc Kinh
+干净|gān jìng|sạch sẽ
+种|zhǒng / zhòng|zhǒng: loại; zhòng: trồng
+不到|bú dào|chưa đến; (sau động từ) không được
+越来越|yuè lái yuè|càng ngày càng
+要么|yào me|hoặc là
+旁边|páng biān|bên cạnh
+开心|kāi xīn|vui vẻ
+平时|píng shí|bình thường, ngày thường
+老人|lǎo rén|người già
+房租|fáng zū|tiền thuê nhà
+步|bù|bước, bước đi; giai đoạn, bước (trong quá trình); tình cảnh
+碎|suì|vỡ vụn
+杯子|bēi zi|cái cốc
+前面|qián miàn|phía trước
+颜色|yán sè|màu sắc
+付|fù|trả (tiền), thanh toán; giao cho
+零|líng|số không
+座|zuò|tòa, ngọn (cầu, núi, nhà)
+本|běn|quyển (lượng từ)
+愿意|yuàn yì|bằng lòng, muốn
+海边|hǎi biān|bờ biển
+周日|zhōu rì|chủ nhật
+八十|bā shí|tám mươi
+洗碗|xǐ wǎn|rửa bát
+大学|dà xué|đại học
+好像|hǎo xiàng|hình như, dường như
+反而|fǎn ér|ngược lại, trái lại
+事情|shì qing|sự việc
+长|cháng / zhǎng|cháng: dài; zhǎng: lớn lên, mọc, trưởng
+精神|jīng shen|tinh thần; hăng hái
+明白|míng bai|hiểu; rõ ràng
+今晚|jīn wǎn|tối nay
+贴|tiē|dán
+唱|chàng|hát
+厨房|chú fáng|nhà bếp
+然后|rán hòu|sau đó
+恐怕|kǒng pà|E rằng, sợ là
+存|cún|gửi (tiền), lưu, cất
+考|kǎo|thi
+电梯|diàn tī|thang máy
+右|yòu|bên phải
+互相|hù xiāng|lẫn nhau
+都会|dōu huì|đều biết; đều sẽ
+多大|duō dà|bao nhiêu tuổi; to cỡ nào
+省得|shěng de|để khỏi, đỡ phải
+楼下|lóu xià|dưới nhà, tầng dưới
+喝茶|hē chá|uống trà
+就算|jiù suàn|cho dù
+每次|měi cì|mỗi lần
+活动|huó dòng|hoạt động
+堵|dǔ|tắc, chặn
+实话|shí huà|lời nói thật
+火车|huǒ chē|tàu hỏa
+父母|fù mǔ|bố mẹ
+叔叔|shū shu|chú
+肯定|kěn dìng|chắc chắn, nhất định
+走路|zǒu lù|đi bộ
+垃圾|lā jī|rác
+赶|gǎn|vội, đuổi kịp
+只能|zhǐ néng|chỉ có thể
+考试|kǎo shì|thi, kỳ thi
+双|shuāng|đôi
+场|chǎng|trận, buổi (thể thao, biểu diễn)
+气|qì|khí; tức giận
+多久|duō jiǔ|bao lâu
+怪|guài|lạ; trách; khá là
+十五|shí wǔ|mười lăm
+火锅|huǒ guō|lẩu
+惯|guàn|quen; chiều chuộng quá
+形|xíng|hình, dáng
+鱼露|yú lù|nước mắm
+切|qiē / qiè|qiē: cắt, thái; qiè: thiết tha
+半天|bàn tiān|nửa ngày; mãi, hồi lâu
+嗯|èn|ừ
+与|yǔ|với, và
+尽管|jǐn guǎn|mặc dù
+厉害|lì hai|lợi hại, giỏi; dữ dội
+份|fèn|phần, bản (công việc, tờ báo…)
+爬山|pá shān|leo núi
+不见|bú jiàn|không gặp; biến mất
+画|huà|vẽ; bức tranh
+歌|gē|bài hát
+香|xiāng|thơm
+动|dòng|động, di chuyển
+空|kōng / kòng|kōng: trống, rỗng; kòng: thời gian rảnh
+伞|sǎn|cái ô
+视频|shì pín|video, đoạn phim
+桌子|zhuō zi|cái bàn
+鞋|xié|giày
+左|zuǒ|bên trái
+日子|rì zi|ngày; cuộc sống, những ngày tháng
+一声|yì shēng|một tiếng
+大爷|dà ye|ông, bác (gọi người đàn ông lớn tuổi)
+几天|jǐ tiān|mấy ngày
+学会|xué huì|học được, biết làm
+同学|tóng xué|bạn học
+数字|shù zì|con số
+故事|gù shi|câu chuyện
+一般|yì bān|thông thường, bình thường
+从小|cóng xiǎo|từ nhỏ
+替|tì|thay
+出门|chū mén|ra khỏi nhà
+明年|míng nián|năm sau
+手|shǒu|tay
+水果|shuǐ guǒ|hoa quả
+冲|chōng / chòng|chōng: xông, pha, xả nước; chòng: hướng về, nồng, gắt
+狗|gǒu|con chó
+丢|diū|vứt; làm mất
+箱子|xiāng zi|vali, thùng
+以|yǐ|bằng, lấy… để
+早就|zǎo jiù|đã… từ lâu
+而已|ér yǐ|mà thôi
+不一定|bù yí dìng|chưa chắc
+太好了|tài hǎo le|tuyệt quá
+一块|yí kuài|cùng nhau; một miếng; một đồng
+下车|xià chē|xuống xe
+剩下|shèng xià|còn lại, thừa lại
+交|jiāo|nộp, giao; kết (bạn)
+向|xiàng|về phía, hướng tới
+近|jìn|gần
+爷爷|yé ye|ông nội
+关于|guān yú|về (việc gì)
+考虑|kǎo lǜ|cân nhắc, suy nghĩ
+一共|yí gòng|tổng cộng
+心|xīn|tim; lòng
+火|huǒ|đắt khách, nổi tiếng; lửa
+红|hóng|đỏ
+涨|zhǎng|tăng (giá), dâng (nước)
+段|duàn|đoạn
+面包|miàn bāo|bánh mì
+闻|wén|ngửi; nghe
+瓶|píng|chai, lọ
+记|jì|ghi, nhớ
+解决|jiě jué|giải quyết
+哪怕|nǎ pà|dù cho
+免费|miǎn fèi|miễn phí
+价格|jià gé|giá cả
+趟|tàng|chuyến, lượt (đi lại)
+想法|xiǎng fǎ|Ý nghĩ, cách nghĩ, quan điểm
+但|dàn|nhưng
+否则|fǒu zé|nếu không thì
+凡是|fán shì|hễ là, phàm là
+真是|zhēn shì|thật là
+从来没|cóng lái méi|chưa bao giờ
+在一起|zài yì qǐ|ở bên nhau, cùng nhau; yêu nhau
+作|zuò|làm; coi như
+急着|jí zhe|vội, nôn nóng (làm gì)
+不大|bú dà|không lớn; không… lắm
+姓|xìng|họ
+介绍|jiè shào|giới thiệu
+哈|hā|ha (tiếng cười)
+学习|xué xí|học tập
+学生|xué sheng|học sinh
+饿|è|đói
+油|yóu|dầu
+要求|yāo qiú|yêu cầu
+满|mǎn|đủ, tròn (tuổi, thời hạn); đầy
+旅行|lǚ xíng|du lịch, đi du lịch
+躺|tǎng|nằm
+假|jiǎ / jià|jiǎ: giả; jià: kỳ nghỉ
+照顾|zhào gù|chăm sóc
+辛苦|xīn kǔ|vất vả
+借|jiè|mượn; cho mượn
+味儿|wèi er|mùi, vị
+难得|nán dé|hiếm có, khó có dịp
+三次|sān cì|ba lần
+不算|bú suàn|không tính là
+等等|děng deng|đợi chút; vân vân
+睡着|shuì zháo|ngủ được, ngủ thiếp đi
+帮忙|bāng máng|giúp đỡ
+公里|gōng lǐ|ki-lô-mét
+信|xìn|thư; tin
+认真|rèn zhēn|chăm chỉ, nghiêm túc
+排|pái|hàng, dãy; xếp hàng
+机器|jī qì|máy móc
+注意|zhù yì|chú ý
+公园|gōng yuán|công viên
+有些|yǒu xiē|một số; hơi
+成都|chéng dū|thành Đô
+黑|hēi|đen; tối
+日|rì|ngày; mặt trời
+窗户|chuāng hu|cửa sổ
+修|xiū|sửa
+遇到|yù dào|gặp phải
+寄|jì|gửi (thư, đồ)
+回答|huí dá|trả lời
+钟|zhōng|đồng hồ; giờ
+使|shǐ|khiến, làm cho
+不同|bù tóng|khác nhau
+方|fāng|phương, phía
+在于|zài yú|nằm ở, ở chỗ
+陈|chén|Trần (họ)
+没用|méi yòng|vô dụng, không có tác dụng
+哎呀|āi yā|ái chà, ôi
+招牌|zhāo pai|biển hiệu; (món) đặc trưng của quán
+一遍|yí biàn|một lượt
+赔|péi|đền, bồi thường; lỗ
+之所以|zhī suǒ yǐ|sở dĩ
+终于|zhōng yú|cuối cùng
+抱歉|bào qiàn|xin lỗi, áy náy
+顿|dùn|bữa (ăn); trận (mắng); ngừng
+进去|jìn qù|vào trong đó
+到底|dào dǐ|rốt cuộc
+呀|ya|(trợ từ cuối câu, biến thể của 啊)
+上面|shàng miàn|bên trên
+漂亮|piào liang|đẹp
+迟到|chí dào|đến muộn
+只好|zhǐ hǎo|đành phải
+拉|lā|kéo
+完全|wán quán|hoàn toàn
+本来|běn lái|vốn dĩ, ban đầu
+大概|dà gài|có lẽ, khoảng
+医生|yī shēng|bác sĩ
+提醒|tí xǐng|nhắc nhở
+辣|là|cay
+咸|xián|mặn
+中|zhōng / zhòng|zhōng: giữa, trong; zhòng: trúng
+剩|shèng|thừa, còn lại
+一边|yì biān|vừa ... vừa
+省|shěng|tỉnh
+占|zhàn|chiếm
+进|jìn|vào
+而且|ér qiě|mà còn
+出租车|chū zū chē|taxi
+争取|zhēng qǔ|tranh thủ, giành lấy
+例子|lì zi|ví dụ
+不妨|bù fáng|đừng ngại, có thể làm
+位子|wèi zi|chỗ ngồi
+这种|zhè zhǒng|loại này, kiểu này
+上海|shàng hǎi|Thượng Hải
+当成|dàng chéng|coi là, xem như
+五十|wǔ shí|năm mươi
+周五|zhōu wǔ|thứ sáu
+想起|xiǎng qǐ|nhớ ra
+莫过于|mò guò yú|không gì hơn
+固然|gù rán|cố nhiên, đành rằng
+冰|bīng|đá, băng
+微信|wēi xìn|weChat (ứng dụng nhắn tin)
+正好|zhèng hǎo|vừa đúng lúc, vừa khéo
+人事|rén shì|nhân sự
+邻居|lín jū|hàng xóm
+机会|jī huì|cơ hội
+有意思|yǒu yì si|thú vị
+南方|nán fāng|miền Nam
+年龄|nián líng|tuổi tác
+生病|shēng bìng|bị ốm
+不然|bù rán|nếu không thì
+主意|zhǔ yi|ý kiến, chủ ý
+小王|xiǎo wáng|Tiểu Vương (tên người)
+抢|qiǎng|cướp, giành
+打开|dǎ kāi|mở ra
+电|diàn|điện
+安全|ān quán|an toàn
+报告|bào gào|báo cáo
+眼睛|yǎn jing|mắt
+变成|biàn chéng|biến thành
+百分之|bǎi fēn zhī|phần trăm
+收到|shōu dào|nhận được
+西红柿|xī hóng shì|cà chua
+开玩笑|kāi wán xiào|đùa, nói đùa
+脸|liǎn|mặt
+间|jiān|gian, phòng (lượng từ); khoảng giữa
+女儿|nǚ ér|con gái
+方面|fāng miàn|mặt, phương diện
+说明|shuō míng|giải thích, cho thấy
+页|yè|trang
+有关|yǒu guān|có liên quan
+姐|jiě|chị
+哥|gē|anh trai, anh
+几年|jǐ nián|mấy năm
+吃完|chī wán|ăn xong, ăn hết
+想要|xiǎng yào|muốn có, muốn
+每个人|měi gè rén|mỗi người
+才能|cái néng|mới có thể; tài năng
+而是|ér shì|mà là
+正要|zhèng yào|đang định
+落|luò / là|luò: rơi; là: bỏ quên
+姑娘|gū niang|cô gái, cô nương; con gái
+货|huò|hàng hóa
+放心|fàng xīn|yên tâm
+照|zhào|chụp (ảnh); chiếu, soi
+电影|diàn yǐng|phim, điện ảnh
+之前|zhī qián|trước, trước khi
+唱歌|chàng gē|hát
+准|zhǔn|chuẩn, chính xác; Nhất định, chắc chắn
+轻|qīng|nhẹ
+隔壁|gé bì|nhà bên cạnh
+骗|piàn|lừa
+见面|jiàn miàn|gặp mặt
+电脑|diàn nǎo|máy tính
+永远|yǒng yuǎn|mãi mãi, vĩnh viễn
+如果|rú guǒ|nếu
+正常|zhèng cháng|bình thường
+袋子|dài zi|túi, bao, cái túi
+短|duǎn|ngắn
+答应|dā ying|đáp lời; đồng ý, nhận lời, hứa
+受|shòu|chịu, nhận
+吓|xià|dọa, làm sợ
+举|jǔ|giơ lên; nêu (ví dụ)
+研究|yán jiū|nghiên cứu
+发生|fā shēng|xảy ra
+答案|dá àn|đáp án, câu trả lời
+除非|chú fēi|trừ phi
+作为|zuò wéi|coi là, xem như; Với tư cách là, là
+既|jì|đã ... (lại)
+首先|shǒu xiān|trước tiên, trước hết
+所谓|suǒ wèi|cái gọi là
+假如|jiǎ rú|giả như, nếu
+室友|shì yǒu|bạn cùng phòng
+想家|xiǎng jiā|nhớ nhà
+一下子|yí xià zi|trong chốc lát, bỗng chốc
+泡|pào|ngâm, pha (trà); bọt
+剪|jiǎn|cắt (bằng kéo)
+光顾|guāng gù|ghé mua; chỉ mải lo
+以至于|yǐ zhì yú|đến nỗi
+参加|cān jiā|tham gia
+道|dào|đường; (lượng từ) câu, món; đạo lý
+喊|hǎn|hét, la, gọi to
+嘴|zuǐ|miệng
+度|dù|độ
+家庭|jiā tíng|gia đình
+儿子|ér zi|con trai
+早饭|zǎo fàn|bữa sáng
+跳|tiào|nhảy
+管|guǎn|quản lý, trông nom; quan tâm, can thiệp; Ống, ống dẫn; Ống, cây (dùng cho vật hình ống)
+总是|zǒng shì|luôn luôn
+跑步|pǎo bù|chạy bộ
+冰箱|bīng xiāng|tủ lạnh
+值|zhí|đáng giá, trị giá; trực (ca); gặp đúng lúc; Đáng, xứng đáng
+乱|luàn|lộn xộn, bừa bãi
+推|tuī|đẩy; lùi lại (thời gian)
+了解|liǎo jiě|hiểu rõ, tìm hiểu
+小心|xiǎo xīn|cẩn thận
+下面|xià miàn|bên dưới
+酒店|jiǔ diàn|khách sạn
+折|zhé|gấp; giảm giá
+或者|huò zhě|hoặc
+码|mǎ|mã, mã số
+根本|gēn běn|căn bản; hoàn toàn (không)
+趁|chèn|nhân lúc, tranh thủ
+美|měi|đẹp; nước Mỹ
+河|hé|sông
+软件|ruǎn jiàn|phần mềm
+宁可|nìng kě|thà rằng
+强|qiáng|mạnh, khỏe; giỏi, tốt hơn; hơn (một chút)
+甚至|shèn zhì|thậm chí
+出身|chū shēn|xuất thân
+一口|yì kǒu|một miếng, một ngụm
+小事|xiǎo shì|chuyện nhỏ
+找到|zhǎo dào|tìm thấy
+拖|tuō|kéo; trì hoãn; lau (nhà)
+热水|rè shuǐ|nước nóng
+大雨|dà yǔ|mưa to
+做到|zuò dào|làm được
+挑|tiāo / tiǎo|tiāo: chọn, gánh; tiǎo: khêu, khiêu chiến
+搭|dā|vắt, mắc
+海|hǎi|biển
+直|zhí|thẳng
+非常|fēi cháng|vô cùng
+旅游|lǚ yóu|du lịch
+姐姐|jiě jie|chị gái
+戴|dài|đeo, đội
+常|cháng|thường
+图|tú|hình, bản đồ; mưu cầu
+确实|què shí|quả thật, đúng là
+除了|chú le|ngoài ... ra
+墙|qiáng|bức tường
+床|chuáng|giường
+出发|chū fā|xuất phát, khởi hành
+凉|liáng|mát, mát mẻ; nguội; lạnh lẽo
+机场|jī chǎng|sân bay
+空调|kōng tiáo|điều hòa
+尽量|jǐn liàng|cố gắng hết mức
+摔|shuāi|ngã; đánh rơi
+感谢|gǎn xiè|cảm ơn, biết ơn
+故意|gù yì|cố ý
+装|zhuāng|lắp, đựng; giả vờ
+片|piàn|lát, viên, miếng (lượng từ); phim
+从来|cóng lái|từ trước tới nay
+多亏|duō kuī|may nhờ
+树|shù|cây
+鸟|niǎo|chim
+家务|jiā wù|việc nhà
+赶上|gǎn shàng|đuổi kịp, theo kịp; kịp; gặp đúng lúc
+航班|háng bān|chuyến bay
+房|fáng|nhà, phòng
+对方|duì fāng|đối phương, bên kia, người kia
+相信|xiāng xìn|tin tưởng
+明明|míng míng|rõ ràng (là)
+不但|bú dàn|không những
+毕竟|bì jìng|dù sao, rốt cuộc
+一眼|yì yǎn|một cái nhìn
+不太好|bú tài hǎo|không tốt lắm
+哇|wā|oa, chà
+倒是|dào shi|thì lại, cũng (hơi trái với dự đoán)
+豆浆|dòu jiāng|sữa đậu nành
+好不好|hǎo bu hǎo|được không; có tốt không
+免得|miǎn de|để khỏi, để tránh
+轮到|lún dào|đến lượt
+为主|wéi zhǔ|là chính, chủ yếu
+并非|bìng fēi|không phải là
+换句话说|huàn jù huà shuō|nói cách khác
+破|pò|rách, thủng, vỡ
+待|dài / dāi|dài: đối đãi, chờ; dāi: ở lại
+海鲜|hǎi xiān|hải sản
+北方|běi fāng|phương bắc
+所有|suǒ yǒu|tất cả
+首|shǒu|bài (dùng cho bài hát, bài thơ)
+钥匙|yào shi|chìa khóa
+忍不住|rěn bu zhù|không nhịn được
+随时|suí shí|bất cứ lúc nào
+弄|nòng|làm (cho…), xử lý
+淡|dàn|nhạt
+肉|ròu|thịt
+漏|lòu|rò, dột
+特意|tè yì|cố ý, đặc biệt (vì)
+酱油|jiàng yóu|xì dầu
+经验|jīng yàn|kinh nghiệm
+太阳|tài yáng|mặt trời
+费|fèi|phí, chi phí; Tốn, hao, mất (thời gian, tiền…)
+南|nán|phía nam
+桥|qiáo|cây cầu
+公斤|gōng jīn|ki-lô-gam
+建|jiàn|xây dựng
+幸亏|xìng kuī|may mà
+纸|zhǐ|giấy
+那样|nà yàng|như thế kia
+既然|jì rán|đã… thì…
+并|bìng|và; hoàn toàn (không)
+其次|qí cì|thứ hai, tiếp theo
+幸|xìng|may mắn
+开口|kāi kǒu|mở lời, lên tiếng
+六十|liù shí|sáu mươi
+干什么|gàn shén me|làm gì
+恭喜|gōng xǐ|chúc mừng
+下个月|xià gè yuè|tháng sau
+早起|zǎo qǐ|dậy sớm
+熬|áo|thức khuya; ninh; chịu đựng
+到家|dào jiā|về đến nhà
+会不会|huì bu huì|có biết không; liệu có… không
+不该|bù gāi|không nên
+看重|kàn zhòng|coi trọng
+一方面|yì fāng miàn|một mặt
+无非|wú fēi|chẳng qua chỉ là
+不可|bù kě|không được; nhất định phải (非…不可)
+相当于|xiāng dāng yú|tương đương với
+王|wáng|vương (họ)
+李|lǐ|lý (họ)
+正在|zhèng zài|đang
+会计|kuài jì|kế toán
+风|fēng|gió
+普通|pǔ tōng|bình thường, phổ thông, thông thường
+开车|kāi chē|lái xe
+小伙子|xiǎo huǒ zi|chàng trai trẻ
+对象|duì xiàng|người yêu; đối tượng
+虽然|suī rán|tuy, mặc dù
+加油|jiā yóu|cố lên; đổ xăng
+广州|guǎng zhōu|Quảng Châu
+整个|zhěng gè|cả, toàn bộ, toàn thể
+夜|yè|đêm, ban đêm; Đêm
+醒|xǐng|tỉnh dậy, thức giấc
+来不及|lái bu jí|không kịp
+花生|huā shēng|lạc, đậu phộng
+昨晚|zuó wǎn|tối qua
+烟|yān|khói; thuốc lá
+遍|biàn|lượt, lần (từ đầu đến cuối)
+反正|fǎn zhèng|dù sao thì
+再见|zài jiàn|tạm biệt
+后天|hòu tiān|ngày kia
+取消|qǔ xiāo|hủy bỏ, hủy
+围巾|wéi jīn|khăn quàng cổ
+早餐|zǎo cān|bữa sáng
+秒|miǎo|giây
+将|jiāng|đem, lấy (tương tự 把); Sẽ, sắp
+凭|píng|dựa vào
+开会|kāi huì|họp
+愿望|yuàn wàng|nguyện vọng
+害怕|hài pà|sợ hãi
+困难|kùn nan|khó khăn
+旧|jiù|cũ
+学校|xué xiào|trường học
+至于|zhì yú|còn về; đến mức
+回头|huí tóu|lát nữa; quay đầu lại
+看不出|kàn bù chū|không nhìn ra
+调|tiáo / diào|tiáo: chỉnh; diào: điều chuyển, giọng điệu
+周四|zhōu sì|thứ năm
+头疼|tóu téng|đau đầu
+一部分|yí bù fen|một phần
+青菜|qīng cài|rau xanh
+关门|guān mén|đóng cửa
+一种|yì zhǒng|một loại, một kiểu
+谱|pǔ|sự chắc chắn, căn cứ (靠谱, 没谱); bản nhạc
+碰到|pèng dào|gặp phải, tình cờ gặp
+改成|gǎi chéng|đổi thành
+往前|wǎng qián|về phía trước
+坐下|zuò xià|ngồi xuống
+骗子|piàn zi|kẻ lừa đảo
+合得来|hé de lái|hợp nhau
+章|zhāng|con dấu; chương
+感到|gǎn dào|cảm thấy
+主要|zhǔ yào|chủ yếu
+到处|dào chù|khắp nơi
+语言|yǔ yán|ngôn ngữ
+林|lín|rừng
+夏天|xià tiān|mùa hè
+外国|wài guó|nước ngoài
+中间|zhōng jiān|ở giữa
+代|dài|thay; thời đại
+瘦|shòu|gầy
+沙发|shā fā|ghế sô-pha
+传|chuán / zhuàn|chuán: truyền; zhuàn: truyện, tiểu sử
+热闹|rè nao|náo nhiệt
+兴趣|xìng qù|hứng thú, sở thích
+刷牙|shuā yá|đánh răng
+困|kùn|buồn ngủ
+检查|jiǎn chá|kiểm tra
+似的|shì de|giống như, dường như
+这边|zhè biān|bên này
+饱|bǎo|no
+聪明|cōng ming|thông minh
+超市|chāo shì|siêu thị
+线|xiàn|tuyến (tàu, đường); sợi
+合|hé|hợp
+湿|shī|ướt, ẩm
+白天|bái tiān|ban ngày
+租|zū|thuê, cho thuê
+养|yǎng|nuôi, trồng; dưỡng
+扔|rēng|ném, vứt
+方向|fāng xiàng|phương hướng
+机票|jī piào|vé máy bay
+服务|fú wù|phục vụ
+留下|liú xià|để lại, ở lại, giữ lại
+具体|jù tǐ|cụ thể
+星期天|xīng qī tiān|chủ nhật
+随着|suí zhe|cùng với, theo
+过于|guò yú|quá, quá đáng
+呗|bei|thì… thôi, chứ sao (trợ từ)
+显|xiǎn|lộ ra, trông có vẻ
+说来话长|shuō lái huà cháng|chuyện dài lắm
+手里|shǒu lǐ|trong tay
+听到|tīng dào|nghe thấy
+活儿|huó er|việc, công việc
+听起来|tīng qǐ lái|nghe có vẻ
+点菜|diǎn cài|gọi món
+烧|shāo|đốt, đun; sốt; kho
+喝酒|hē jiǔ|uống rượu
+吃不下|chī bú xià|ăn không nổi
+三分|sān fēn|ba phần
+那种|nà zhǒng|loại đó, kiểu đó
+十四|shí sì|mười bốn
+拿走|ná zǒu|lấy đi, mang đi
+三分之一|sān fēn zhī yī|một phần ba
+脆|cuì|giòn
+勺|sháo|cái thìa, muôi
+慌|huāng|hoảng, cuống
+归|guī|về; thuộc về
+反|fǎn|ngược
+工作人员|gōng zuò rén yuán|nhân viên
+补|bǔ|bù, bổ sung; vá
+求|qiú|cầu xin, nhờ
+好不容易|hǎo bù róng yì|mãi mới, vất vả lắm mới
+丢人|diū rén|mất mặt
+上个星期|shàng gè xīng qī|tuần trước
+并不|bìng bù|không hề
+意味|yì wèi|ý nghĩa; có nghĩa là (意味着)
+处于|chǔ yú|ở vào (hoàn cảnh)
+游戏|yóu xì|trò chơi
+怪不得|guài bu de|thảo nào
+啦|la|rồi, nhé (trợ từ)
+云|yún|mây
+爱好|ài hào|sở thích
+处|chù / chǔ|chù: nơi, chỗ; chǔ: ở, xử sự, quan hệ với
+领导|lǐng dǎo|lãnh đạo
+弟弟|dì di|em trai
+左边|zuǒ biān|bên trái
+深|shēn|sâu, sâu sắc
+道理|dào lǐ|đạo lý, lý lẽ
+关系|guān xi|quan hệ
+升|shēng|lên, thăng; lít
+打工|dǎ gōng|làm thêm, làm công
+请客|qǐng kè|mời khách, khao
+摄影|shè yǐng|nhiếp ảnh
+网|wǎng|mạng; lưới
+鼓掌|gǔ zhǎng|vỗ tay
+不少|bù shǎo|không ít, nhiều
+一路|yí lù|suốt dọc đường
+专门|zhuān mén|chuyên, riêng để
+比赛|bǐ sài|cuộc thi đấu
+日常|rì cháng|hằng ngày, thường ngày
+日期|rì qī|ngày, ngày tháng
+包子|bāo zi|bánh bao
+药|yào|thuốc
+觉|jué / jiào|jué: cảm thấy; jiào: giấc ngủ
+低|dī|thấp
+赶紧|gǎn jǐn|nhanh chóng, vội vàng, mau lên
+外卖|wài mài|đồ ăn giao tận nơi
+报|bào|đăng ký (lớp); báo
+牛奶|niú nǎi|sữa bò
+显得|xiǎn de|trông có vẻ
+规定|guī dìng|quy định
+样子|yàng zi|kiểu dáng, dáng vẻ
+忍|rěn|nhịn, chịu đựng
+米|mǐ|mét; gạo
+醋|cù|giấm; ghen
+救|jiù|cứu
+烦|fán|phiền, buồn phiền, bực bội; Làm phiền, phiền (ai)
+进来|jìn lái|vào đây
+棵|kē|cây (lượng từ cho cây)
+根|gēn|rễ; cây, sợi (lượng từ)
+保护|bǎo hù|bảo vệ
+输|shū|thua
+笑话|xiào hua|truyện cười
+汉语|hàn yǔ|tiếng Hán, tiếng Trung
+姑姑|gū gu|cô (em gái bố)
+好听|hǎo tīng|dễ nghe, hay
+赚|zhuàn|kiếm (tiền), lãi
+几岁|jǐ suì|mấy tuổi
+全家|quán jiā|cả nhà
+长得|zhǎng de|trông (ngoại hình)
+打字|dǎ zì|gõ chữ
+小声|xiǎo shēng|nhỏ tiếng
+过得|guò de|sống, trải qua (thế nào)
+急事|jí shì|việc gấp
+不许|bù xǔ|không được phép
+消|xiāo|tiêu tan, mất đi
+最多|zuì duō|nhiều nhất
+偏|piān|cứ, khăng khăng; lệch
+葱|cōng|hành lá
+偏偏|piān piān|cứ, lại đúng lúc
+另一|lìng yī|một… khác
+看成|kàn chéng|coi là; nhìn nhầm thành
+越南语|yuè nán yǔ|tiếng Việt
+星期六|xīng qī liù|thứ bảy
+脑子|nǎo zi|đầu óc
+藏|cáng|giấu, cất
+好事|hǎo shì|chuyện tốt
+总的来说|zǒng de lái shuō|nói chung
+一代|yí dài|một thế hệ
+名|míng|(lượng từ) người, vị; thứ hạng
+聚会|jù huì|tụ họp; buổi họp mặt
+先生|xiān sheng|ông, ngài; chồng
+于|yú|ở, tại; đối với
+项目|xiàng mù|dự án, hạng mục
+设计|shè jì|thiết kế
+推荐|tuī jiàn|giới thiệu, đề cử
+城|chéng|thành phố, thành thị; tường thành
+橘子|jú zi|quả quýt
+孙子|sūn zi|cháu nội (trai)
+耳朵|ěr duo|tai
+清|qīng|trong (nước)
+哥哥|gē ge|anh trai
+懒|lǎn|lười
+职业|zhí yè|nghề nghiệp
+方式|fāng shì|phương thức, cách
+感兴趣|gǎn xìng qù|thấy hứng thú
+此|cǐ|này, đây
+耳机|ěr jī|tai nghe
+比如|bǐ rú|ví dụ như
+装修|zhuāng xiū|sửa sang, trang trí (nhà cửa)
+音乐|yīn yuè|âm nhạc
+客厅|kè tīng|phòng khách
+会议|huì yì|cuộc họp
+碰|pèng|chạm, va; gặp phải
+资料|zī liào|tư liệu, tài liệu
+看病|kàn bìng|khám bệnh
+腿|tuǐ|chân
+飞|fēi|bay
+翻|fān|lật, giở
+服务员|fú wù yuán|nhân viên phục vụ
+壶|hú|ấm, bình
+明显|míng xiǎn|rõ rệt
+讲究|jiǎng jiu|cầu kỳ, chú trọng
+黑色|hēi sè|màu đen
+红色|hóng sè|màu đỏ
+保证|bǎo zhèng|bảo đảm, cam đoan
+词|cí|từ
+至少|zhì shǎo|ít nhất
+船|chuán|thuyền
+朝|cháo / zhāo|cháo: hướng về, triều đại; zhāo: buổi sáng
+街|jiē|phố, đường phố
+绕|rào|đi vòng, quấn
+爬|pá|leo, bò
+显示|xiǎn shì|hiển thị, cho thấy
+骑|qí|cưỡi, đi (xe đạp, xe máy)
+铺|pū / pù|pū: trải; pù: cửa hàng, giường tầng
+一些|yì xiē|một số
+自行车|zì xíng chē|xe đạp
+塔|tǎ|tháp
+如何|rú hé|như thế nào
+自然|zì rán|tự nhiên, thiên nhiên
+何况|hé kuàng|huống hồ
+删|shān|xóa
+难道|nán dào|lẽ nào, chẳng lẽ (câu hỏi tu từ)
+赢|yíng|thắng
+社会|shè huì|xã hội
+愁|chóu|lo, buồn rầu
+本地|běn dì|địa phương, bản địa
+不怕|bú pà|không sợ
+咱俩|zán liǎ|hai đứa mình
+中国人|zhōng guó rén|người Trung Quốc
+脸色|liǎn sè|sắc mặt
+身上|shēn shàng|trên người
+春卷|chūn juǎn|nem cuốn, nem rán
+整天|zhěng tiān|suốt ngày
+要命|yào mìng|chết đi được, kinh khủng
+幸好|xìng hǎo|may mà
+打游戏|dǎ yóu xì|chơi game
+镜头|jìng tóu|ống kính; cảnh quay
+看懂|kàn dǒng|xem hiểu, đọc hiểu
+一号|yī hào|số một; ngày mùng một
+放不下|fàng bú xià|không buông được; không để vừa
+躺下|tǎng xià|nằm xuống
+想睡|xiǎng shuì|buồn ngủ, muốn ngủ
+年前|nián qián|trước Tết; … năm trước
+店员|diàn yuán|nhân viên cửa hàng
+账|zhàng|khoản nợ, sổ sách, tài khoản
+切成|qiē chéng|cắt thành
+咸淡|xián dàn|độ mặn nhạt
+记住|jì zhù|nhớ kỹ, ghi nhớ
+对不对|duì bu duì|đúng không
+百米|bǎi mǐ|trăm mét
+架|jià|cái (máy bay, đàn); đánh nhau, cãi nhau (打架, 吵架)
+学生证|xué sheng zhèng|thẻ sinh viên
+许|xǔ|cho phép; Hứa (họ)
+大事|dà shì|chuyện lớn
+忘不了|wàng bù liǎo|không quên được
+赚钱|zhuàn qián|kiếm tiền
+做完|zuò wán|làm xong
+举手|jǔ shǒu|giơ tay
+坏事|huài shì|chuyện xấu
+赞|zàn|khen; like
+投|tóu|ném; gửi, nộp (hồ sơ)
+不停|bù tíng|không ngừng
+一轮|yì lún|một vòng, một lượt
+哪里|nǎ lǐ|ở đâu
+午饭|wǔ fàn|bữa trưa
+们|men|(hậu tố số nhiều)
+技术|jì shù|kỹ thuật, công nghệ
+严肃|yán sù|nghiêm túc
+经济|jīng jì|kinh tế
+欢迎|huān yíng|hoan nghênh, chào mừng
+细|xì|nhỏ, mảnh, mịn; tỉ mỉ, kỹ càng
+左右|zuǒ yòu|khoảng, chừng
+感情|gǎn qíng|tình cảm
+胖|pàng|béo
+台阶|tái jiē|bậc thềm
+轻松|qīng sōng|thoải mái, nhẹ nhàng
+平安|píng ān|bình an
+市场|shì chǎng|thị trường, chợ
+水平|shuǐ píng|trình độ
+邀请|yāo qǐng|mời
+声|shēng|tiếng
+年底|nián dǐ|cuối năm
+等到|děng dào|đợi đến khi, đến lúc
+被子|bèi zi|chăn
+肚子|dù zi|bụng
+严重|yán zhòng|nghiêm trọng
+散|sàn / sǎn|sàn: tan, giải tán; sǎn: rời, lỏng
+好久|hǎo jiǔ|rất lâu
+齐|qí|đều, đủ
+结账|jié zhàng|thanh toán, tính tiền
+系统|xì tǒng|hệ thống
+套|tào|bộ
+白色|bái sè|màu trắng
+紧|jǐn|chặt; căng
+蓝|lán|xanh lam
+外套|wài tào|áo khoác
+袋|dài|túi
+排队|pái duì|xếp hàng
+箱|xiāng|thùng, hòm
+逛|guàng|đi dạo, đi chơi
+盒子|hé zi|cái hộp
+材料|cái liào|tài liệu, vật liệu
+头发|tóu fa|tóc
+提高|tí gāo|nâng cao
+使用|shǐ yòng|sử dụng
+厚|hòu|dày
+春天|chūn tiān|mùa xuân
+秋天|qiū tiān|mùa thu
+重庆|chóng qìng|trùng Khánh
+好处|hǎo chu|lợi ích, cái lợi
+合作|hé zuò|hợp tác
+周围|zhōu wéi|xung quanh
+万|wàn|vạn, mười nghìn
+数|shǔ / shù|shǔ: đếm; shù: con số
+发票|fā piào|hóa đơn
+错过|cuò guò|bỏ lỡ, lỡ (cơ hội, chuyến tàu)
+地址|dì zhǐ|địa chỉ
+信息|xìn xī|thông tin
+文化|wén huà|văn hóa
+办理|bàn lǐ|làm (thủ tục), giải quyết, xử lý
+亲手|qīn shǒu|tự tay
+失望|shī wàng|thất vọng
+传说|chuán shuō|truyền thuyết
+同|tóng|cùng, giống
+号码|hào mǎ|số (điện thoại…)
+好笑|hǎo xiào|buồn cười, nực cười
+西瓜|xī guā|dưa hấu
+快乐|kuài lè|vui vẻ
+感|gǎn|cảm thấy
+改变|gǎi biàn|thay đổi
+终点|zhōng diǎn|điểm cuối cùng, điểm kết thúc
+表达|biǎo dá|biểu đạt, diễn đạt
+国家|guó jiā|quốc gia
+真正|zhēn zhèng|thật sự, chân chính
+阶段|jiē duàn|giai đoạn
+捡|jiǎn|nhặt
+非|fēi|không phải; phải (非…不可)
+从而|cóng ér|từ đó, nhờ vậy
+翻译|fān yì|phiên dịch viên; bản dịch
+团队|tuán duì|nhóm, đội ngũ
+站起来|zhàn qǐ lái|đứng dậy
+找不到|zhǎo bú dào|không tìm thấy
+灵|líng|hiệu nghiệm; nhanh nhạy
+剥|bāo|bóc, lột
+手艺|shǒu yì|tay nghề
+月底|yuè dǐ|cuối tháng
+手头|shǒu tóu|trong tay; tình hình tiền nong
+雷打不动|léi dǎ bú dòng|cố định, không gì thay đổi được
+星期五|xīng qī wǔ|thứ sáu
+歉|qiàn|áy náy, xin lỗi
+哑|yǎ|khản, câm
+十九|shí jiǔ|mười chín
+撑|chēng|no căng; chống đỡ
+每年|měi nián|hằng năm
+水煮鱼|shuǐ zhǔ yú|cá nấu cay Tứ Xuyên
+单子|dān zi|tờ đơn, danh sách
+排骨|pái gǔ|sườn
+含|hán|chứa, bao gồm; ngậm
+之内|zhī nèi|trong vòng
+绝|jué|tuyệt; tuyệt đối
+看起来|kàn qǐ lái|trông có vẻ
+不值|bù zhí|không đáng
+清单|qīng dān|danh sách
+敲门|qiāo mén|gõ cửa
+台风|tái fēng|bão
+楼上|lóu shàng|tầng trên
+盏|zhǎn|cái (lượng từ của đèn)
+值日|zhí rì|trực nhật
+蓝色|lán sè|màu xanh dương
+进站|jìn zhàn|vào ga
+借过|jiè guo|cho đi nhờ, xin nhường lối
+订单|dìng dān|đơn hàng
+贵重|guì zhòng|quý giá
+多年|duō nián|nhiều năm
+织|zhī|dệt, đan
+愿|yuàn|mong, nguyện
+生日快乐|shēng rì kuài lè|chúc mừng sinh nhật
+开门|kāi mén|mở cửa
+表妹|biǎo mèi|em họ (nữ)
+看不见|kàn bú jiàn|không nhìn thấy
+厂家|chǎng jiā|nhà sản xuất
+变得|biàn de|trở nên
+停电|tíng diàn|mất điện
+非要|fēi yào|cứ đòi, nhất quyết phải
+据|jù|theo, căn cứ vào
+跟不上|gēn bú shàng|không theo kịp
+称|chēng / chèn / chèng|chēng: gọi, cân; chèn: hợp
+礼貌|lǐ mào|lễ phép, lịch sự
+认|rèn|nhận ra, biết (chữ)
+尽快|jǐn kuài|càng sớm càng tốt
+系|xì / jì|xì: khoa, hệ; jì: thắt, buộc
+家乡|jiā xiāng|quê hương, quê nhà
+填|tián|điền
+有名|yǒu míng|nổi tiếng
+屋里|wū lǐ|trong phòng, trong nhà
+苹果|píng guǒ|quả táo
+妹妹|mèi mei|em gái
+眼镜|yǎn jìng|kính mắt
+桌上|zhuō shàng|trên bàn
+经常|jīng cháng|thường xuyên
+夸张|kuā zhāng|khoa trương, phóng đại
+抱怨|bào yuàn|phàn nàn, oán trách
+吉他|jí tā|đàn ghi ta
+菜单|cài dān|thực đơn
+完整|wán zhěng|hoàn chỉnh, nguyên vẹn
+放假|fàng jià|nghỉ lễ, được nghỉ
+保持|bǎo chí|duy trì, giữ
+文件|wén jiàn|văn kiện, tài liệu; tệp (file)
+喂|wèi|alô
+晕|yūn|choáng, chóng mặt
+右边|yòu biān|bên phải
+断|duàn|đứt, gãy
+车站|chē zhàn|bến xe; ga
+欠|qiàn|nợ; thiếu
+米饭|mǐ fàn|cơm
+刮|guā|thổi (gió)
+单独|dān dú|một mình, riêng
+毛衣|máo yī|áo len
+肩膀|jiān bǎng|vai
+婚礼|hūn lǐ|đám cưới
+商品|shāng pǐn|Hàng hóa, sản phẩm
+图片|tú piàn|hình ảnh, bức ảnh
+奇怪|qí guài|kỳ lạ
+期|qī|kỳ, khóa, số (lượng từ)
+整|zhěng|toàn bộ; chỉnh
+帽子|mào zi|mũ
+付款|fù kuǎn|thanh toán, trả tiền
+逗|dòu|trêu, chọc cười
+盘|pán|đĩa
+米粉|mǐ fěn|bún, bánh phở
+之间|zhī jiān|giữa, trong số
+承认|chéng rèn|thừa nhận
+肯|kěn|chịu, bằng lòng
+勇气|yǒng qì|dũng khí
+活|huó|sống; Sống, sinh động, linh hoạt; Công việc, việc làm
+受不了|shòu bu liǎo|không chịu nổi
+椅子|yǐ zi|cái ghế
+电视|diàn shì|ti vi
+阳台|yáng tái|ban công
+东|dōng|phía đông
+辆|liàng|chiếc (xe)
+目前|mù qián|hiện nay, trước mắt
+车厢|chē xiāng|toa xe
+也许|yě xǔ|có lẽ
+抽烟|chōu yān|hút thuốc
+已|yǐ|đã
+重量|zhòng liàng|trọng lượng
+业务|yè wù|nghiệp vụ
+牵|qiān|dắt
+理想|lǐ xiǎng|lý tưởng, ước mơ
+过分|guò fèn|quá đáng
+展览|zhǎn lǎn|triển lãm
+盆|pén|chậu
+生|shēng|sinh; sống; sống (chưa chín)
+爱情|ài qíng|tình yêu (đôi lứa)
+题|tí|câu hỏi, đề bài
+分享|fēn xiǎng|chia sẻ
+上课|shàng kè|lên lớp
+继续|jì xù|tiếp tục
+晚饭|wǎn fàn|bữa tối
+说法|shuō fǎ|cách nói; ý kiến, quan điểm; lời giải thích
+厘米|lí mǐ|xen-ti-mét
+完成|wán chéng|hoàn thành
+伤|shāng|vết thương
+一旦|yí dàn|một khi
+路过|lù guò|đi ngang qua, đi qua
+硬币|yìng bì|đồng xu
+亮|liàng|sáng, sáng sủa; (giọng) vang; Sáng lên, phát sáng; đưa ra, trình ra
+贵姓|guì xìng|quý danh (hỏi họ)
+好久不见|hǎo jiǔ bú jiàn|lâu rồi không gặp
+关照|guān zhào|quan tâm giúp đỡ
+明|míng|sáng; rõ
+请教|qǐng jiào|xin chỉ bảo
+街上|jiē shàng|trên phố
+高寿|gāo shòu|(hỏi người già) cụ bao nhiêu tuổi
+一模一样|yì mú yí yàng|giống y hệt
+发呆|fā dāi|ngẩn người
+别管|bié guǎn|đừng quan tâm; bất kể
+版|bǎn|phiên bản
+香味|xiāng wèi|mùi thơm
+打发时间|dǎ fa shí jiān|giết thời gian
+下雪|xià xuě|tuyết rơi
+答复|dá fù|trả lời, phúc đáp
+几次|jǐ cì|mấy lần
+偷偷|tōu tōu|lén lút
+刚好|gāng hǎo|vừa hay, vừa khéo
+配|pèi|phối, đi kèm; xứng
+穿着|chuān zhe|đang mặc
+付钱|fù qián|trả tiền
+可贵|kě guì|đáng quý
+回到|huí dào|trở về
+烤肉|kǎo ròu|thịt nướng
+盖子|gài zi|cái nắp
+扣|kòu|trừ; cài (khuy)
+水池|shuǐ chí|bồn rửa; bể nước
+过马路|guò mǎ lù|sang đường
+下一站|xià yí zhàn|trạm tiếp theo
+稳|wěn|vững, chắc
+过道|guò dào|lối đi
+低头|dī tóu|cúi đầu
+每人|měi rén|mỗi người
+砖|zhuān|gạch
+本人|běn rén|bản thân, chính người đó
+报警|bào jǐng|báo cảnh sát
+动不动|dòng bu dòng|hở tí là
+三明治|sān míng zhì|bánh sandwich
+倾向于|qīng xiàng yú|thiên về, có xu hướng
+赵|zhào|Triệu (họ)
+另一方面|lìng yì fāng miàn|mặt khác
+骂人|mà rén|mắng người
+叔|shū|chú
+练|liàn|luyện
+农村|nóng cūn|nông thôn
+哈尔滨|hā ěr bīn|cáp Nhĩ Tân
+离开|lí kāi|rời khỏi
+吹|chuī|thổi; khoe khoang, khoác lác; đổ bể, thất bại
+唯一|wéi yī|duy nhất
+不客气|bú kè qi|không có gì
+高级|gāo jí|cao cấp
+必须|bì xū|phải, bắt buộc
+倍|bèi|lần, gấp (… lần)
+简历|jiǎn lì|sơ yếu lý lịch, CV
+内容|nèi róng|nội dung
+讨厌|tǎo yàn|ghét, không ưa
+总算|zǒng suàn|cuối cùng thì
+小孩儿|xiǎo hái er|trẻ con
+胃|wèi|dạ dày
+打扫|dǎ sǎo|quét dọn
+晚安|wǎn ān|chúc ngủ ngon
+鸽子|gē zi|chim bồ câu
+腰|yāo|eo, thắt lưng
+那些|nà xiē|những cái kia
+另外|lìng wài|ngoài ra
+短信|duǎn xìn|tin nhắn
+优惠|yōu huì|ưu đãi
+流行|liú xíng|thịnh hành, được ưa chuộng
+裤子|kù zi|quần
+顶|dǐng|đỉnh; cái (mũ)
+批|pī|lô, đợt, tốp
+摸|mō|sờ, chạm
+篮子|lán zi|cái giỏ, cái làn
+区|qū|khu, khu vực, vùng; quận
+斤|jīn|cân (0,5 kg)
+卷|juǎn / juàn|juǎn: cuộn; cạnh tranh khốc liệt; juàn: bài thi
+酸|suān|chua
+亲自|qīn zì|tự mình, đích thân
+代替|dài tì|thay thế
+预报|yù bào|dự báo
+雪|xuě|tuyết
+快要|kuài yào|sắp
+可惜|kě xī|đáng tiếc
+地点|dì diǎn|địa điểm
+袜子|wà zi|tất, vớ
+地图|dì tú|bản đồ
+圈|quān|vòng, vòng tròn
+火车站|huǒ chē zhàn|ga tàu
+司机|sī jī|tài xế
+本子|běn zi|quyển vở
+评|píng|bình luận, đánh giá
+封|fēng|bức (thư)
+扶|fú|đỡ, dìu
+公交车|gōng jiāo chē|xe buýt
+滴|dī|giọt; nhỏ giọt
+全部|quán bù|toàn bộ
+院子|yuàn zi|sân, sân nhà
+团|tuán|đoàn; nắm, cục
+多数|duō shù|đa số, phần lớn
+可怜|kě lián|đáng thương
+博物馆|bó wù guǎn|bảo tàng
+玻璃|bō li|thủy tinh, kính
+宝贝|bǎo bèi|bảo bối, cục cưng
+敲|qiāo|gõ
+共同|gòng tóng|chung, cùng nhau
+交际|jiāo jì|giao tiếp, giao thiệp
+孤单|gū dān|cô đơn, lẻ loi
+手表|shǒu biǎo|đồng hồ đeo tay
+蜡烛|là zhú|nến
+量|liàng / liáng|liàng: lượng; liáng: đo
+女朋友|nǚ péng you|bạn gái
+抱|bào|ôm, bế
+羡慕|xiàn mù|ngưỡng mộ, thèm muốn (sắc thái tích cực)
+方法|fāng fǎ|phương pháp, cách
+真实|zhēn shí|chân thực
+响|xiǎng|kêu, reo
+一切|yí qiè|tất cả, mọi thứ
+效果|xiào guǒ|hiệu quả
+反映|fǎn yìng|phản ánh
+完美|wán měi|hoàn mỹ
+表演|biǎo yǎn|biểu diễn, trình diễn
+价钱|jià qián|giá tiền, giá cả
+受到|shòu dào|nhận được, bị/được
+工厂|gōng chǎng|nhà máy, công xưởng
+溜|liū / liù|liū: chuồn, lẻn; liù: thành thạo
+敏|mǐn|nhanh nhạy; Mẫn (tên)
+剧|jù|phim, kịch
+可不是|kě bú shì|đúng thế còn gì
+上台|shàng tái|lên sân khấu
+桂林|guì lín|Quế Lâm
+暖气|nuǎn qì|hệ thống sưởi
+十八|shí bā|mười tám
+亲|qīn|thân; hôn; tự mình
+说来说去|shuō lái shuō qù|nói đi nói lại
+天下|tiān xià|thiên hạ
+过一会儿|guò yí huì er|một lát nữa
+哄|hǒng|dỗ dành
+动词|dòng cí|động từ
+四次|sì cì|bốn lần
+放进|fàng jìn|cho vào
+菜市场|cài shì chǎng|chợ
+早晚|zǎo wǎn|sớm muộn; sáng tối
+典型|diǎn xíng|điển hình
+二号|èr hào|số hai; ngày mùng hai
+自然醒|zì rán xǐng|ngủ đến khi tự tỉnh
+救命|jiù mìng|cứu mạng, cứu với
+周一|zhōu yī|thứ hai
+另一半|lìng yí bàn|một nửa kia; nửa kia (người yêu)
+单|dān|đơn, lẻ; hóa đơn, đơn hàng
+放下|fàng xià|đặt xuống; buông bỏ
+退回|tuì huí|trả lại
+原价|yuán jià|giá gốc
+一周|yì zhōu|một tuần
+买东西|mǎi dōng xi|mua đồ
+二百五|èr bǎi wǔ|hai trăm rưỡi; đồ ngốc
+小店|xiǎo diàn|quán nhỏ, cửa hàng nhỏ
+酥|sū|giòn xốp
+炸|zhá / zhà|zhá: chiên, rán; zhà: nổ
+国外|guó wài|nước ngoài
+腻|nì|ngấy, ngán
+大火|dà huǒ|lửa to
+盛|chéng / shèng|chéng: múc, đơm; shèng: thịnh
+嫌弃|xián qì|chê, ghét bỏ
+闷|mēn / mèn|mēn: oi, bí; mèn: buồn chán
+流水|liú shuǐ|nước chảy
+押|yā|đặt cọc
+听得见|tīng de jiàn|nghe thấy được
+天花板|tiān huā bǎn|trần nhà
+水管|shuǐ guǎn|ống nước
+分担|fēn dān|chia sẻ, gánh chung
+上周|shàng zhōu|tuần trước
+保安|bǎo ān|bảo vệ
+走错|zǒu cuò|đi nhầm
+闪|shǎn|lóe, chớp; né
+老奶奶|lǎo nǎi nai|bà cụ
+截图|jié tú|chụp màn hình
+谢|xiè|cảm ơn; Tạ (họ)
+塞|sāi|nhét, bịt
+栋|dòng|tòa (lượng từ của nhà)
+算账|suàn zhàng|tính tiền; tính sổ
+朋友圈|péng you quān|Moments (bảng tin WeChat); vòng bạn bè
+膝盖|xī gài|đầu gối
+影|yǐng|bóng; phim ảnh
+弄丢|nòng diū|làm mất
+凌晨|líng chén|rạng sáng, sau nửa đêm
+新年快乐|xīn nián kuài lè|chúc mừng năm mới
+送终|sòng zhōng|lo hậu sự
+怎么回事|zěn me huí shì|chuyện gì vậy
+仓库|cāng kù|nhà kho
+读研|dú yán|học cao học
+争|zhēng|tranh, giành
+一时|yì shí|nhất thời
+结|jié|kết, nút thắt
+往心里去|wǎng xīn lǐ qù|để bụng
+弄坏|nòng huài|làm hỏng
+玩笑|wán xiào|trò đùa, lời đùa
+留给|liú gěi|để lại cho
+粥|zhōu|cháo
+屋顶|wū dǐng|mái nhà
+班长|bān zhǎng|lớp trưởng
+培训|péi xùn|đào tạo, bồi dưỡng
+招呼|zhāo hu|chào hỏi
+巧|qiǎo|khéo, khéo léo; khéo thay, trùng hợp
+周到|zhōu dào|chu đáo
+招聘|zhāo pìn|tuyển dụng
+汉字|hàn zì|chữ Hán
+凉快|liáng kuai|mát mẻ
+小学|xiǎo xué|tiểu học
+北|běi|phía bắc
+普通话|pǔ tōng huà|tiếng phổ thông
+秘密|mì mì|bí mật
+姥姥|lǎo lao|bà ngoại
+行业|háng yè|ngành nghề
+招|zhāo|tuyển (người)
+整理|zhěng lǐ|sắp xếp, dọn dẹp
+瞎|xiā|mù; bừa
+报名|bào míng|đăng ký, ghi danh
+规则|guī zé|quy tắc
+说不定|shuō bu dìng|không chừng
+作业|zuò yè|bài tập về nhà
+停止|tíng zhǐ|dừng lại, ngừng
+各位|gè wèi|các vị, quý vị, mọi người
+胃口|wèi kǒu|khẩu vị, sự thèm ăn
+咳|ké|ho
+面对|miàn duì|đối mặt, đối diện
+酒|jiǔ|rượu
+办公室|bàn gōng shì|văn phòng
+洒|sǎ|rắc, vẩy; làm đổ
+桌|zhuō|bàn
+想象|xiǎng xiàng|tưởng tượng
+饭店|fàn diàn|nhà hàng, khách sạn
+做生意|zuò shēng yi|làm ăn, kinh doanh
+云南|yún nán|tỉnh Vân Nam
+路边|lù biān|ven đường
+点头|diǎn tóu|gật đầu
+衬衫|chèn shān|áo sơ mi
+暂时|zàn shí|tạm thời
+脱|tuō|cởi
+淋|lín|rải, rưới, đổ vào
+灰|huī|tro; màu xám
+组|zǔ|tổ, nhóm; Tổ chức, lập; Bộ, nhóm, tổ
+牌子|pái zi|biển, bảng hiệu; nhãn hiệu, thương hiệu
+葡萄|pú tao|quả nho
+桶|tǒng|thùng, xô
+位置|wèi zhì|vị trí
+豆腐|dòu fu|đậu phụ
+商场|shāng chǎng|trung tâm thương mại
+错误|cuò wù|sai lầm; lỗi
+扫码|sǎo mǎ|quét mã
+唉|āi / ài|haiz, ôi (thở dài)
+夹|jiā|kẹp, gắp
+丝|sī|sợi
+居然|jū rán|vậy mà, không ngờ
+温度|wēn dù|nhiệt độ
+通知|tōng zhī|thông báo
+身份证|shēn fèn zhèng|chứng minh nhân dân, căn cước
+马路|mǎ lù|đường cái
+宠物|chǒng wù|thú cưng
+洗衣机|xǐ yī jī|máy giặt
+踩|cǎi|giẫm, đạp
+摩托车|mó tuō chē|xe máy
+停车|tíng chē|dừng xe, đỗ xe
+者|zhě|người (hậu tố)
+国庆节|guó qìng jié|quốc khánh (TQ 1/10)
+西安|xī ān|tây An
+住院|zhù yuàn|nằm viện
+出示|chū shì|xuất trình
+物品|wù pǐn|đồ vật, đồ đạc
+登记|dēng jì|đăng ký
+承担|chéng dān|gánh vác, đảm nhận
+歇|xiē|nghỉ
+参观|cān guān|tham quan
+收费|shōu fèi|thu phí, tính phí
+单元|dān yuán|đơn nguyên; bài (sách)
+银行卡|yín háng kǎ|thẻ ngân hàng
+危险|wēi xiǎn|nguy hiểm
+记录|jì lù|ghi chép; biên bản
+其中|qí zhōng|trong đó
+交流|jiāo liú|giao lưu, trao đổi
+疯|fēng|điên, phát điên
+顺利|shùn lì|thuận lợi, suôn sẻ
+恋爱|liàn ài|yêu đương
+串|chuàn|xâu, chuỗi, đời
+开业|kāi yè|khai trương
+无法|wú fǎ|không thể, không có cách
+软|ruǎn|mềm
+反应|fǎn yìng|phản ứng
+铃|líng|chuông
+台|tái|chiếc, cái (máy móc)
+人生|rén shēng|đời người, cuộc đời
+复杂|fù zá|phức tạp
+土|tǔ|đất, bụi; Quê mùa, lỗi thời; địa phương
+保留|bǎo liú|giữ lại, bảo lưu
+距离|jù lí|khoảng cách
+出现|chū xiàn|xuất hiện
+引起|yǐn qǐ|gây ra, dẫn đến
+增长|zēng zhǎng|tăng trưởng, tăng lên
+嫁|jià|lấy chồng
+抽屉|chōu ti|ngăn kéo
+增加|zēng jiā|tăng thêm
+有限|yǒu xiàn|có hạn
+辣椒|là jiāo|ớt
+高中|gāo zhōng|cấp ba, trung học phổ thông
+直播|zhí bō|phát sóng trực tiếp
+世界|shì jiè|thế giới
+盘子|pán zi|cái đĩa
+签字|qiān zì|ký tên
+王老师|wáng lǎo shī|cô Vương, thầy Vương
+假装|jiǎ zhuāng|giả vờ
+文章|wén zhāng|bài văn, bài viết
+晚会|wǎn huì|dạ hội, đêm liên hoan
+青|qīng|xanh
+状态|zhuàng tài|trạng thái
+这位|zhè wèi|vị này
+提起|tí qǐ|nhắc đến
+自我介绍|zì wǒ jiè shào|tự giới thiệu
+哪里哪里|nǎ lǐ nǎ lǐ|đâu có đâu có (khiêm tốn)
+兔|tù|thỏ
+栏|lán|cột, mục; lan can
+广西|guǎng xī|Quảng Tây
+哎哟|āi yō|ối, ôi chao
+虾|xiā|tôm
+孙|sūn|cháu; Tôn (họ)
+闹|nào|ồn ào; làm ầm; (bụng) khó chịu
+老两口|lǎo liǎng kǒu|hai ông bà già
+操|cāo|(操心) lo lắng; thao tác
+钓鱼|diào yú|câu cá
+不合|bù hé|không hợp
+往外|wǎng wài|ra phía ngoài
+难处|nán chu|chỗ khó, nỗi khó
+心里有数|xīn lǐ yǒu shù|trong lòng hiểu rõ
+画画|huà huà|vẽ tranh
+充|chōng|nạp, sạc
+骑车|qí chē|đi xe đạp, xe máy
+周三|zhōu sān|thứ tư
+病假|bìng jià|nghỉ ốm
+狠|hěn|ác, mạnh tay
+时间不早了|shí jiān bù zǎo le|muộn rồi
+筵席|yán xí|tiệc
+落地|luò dì|chạm đất, hạ cánh
+活着|huó zhe|còn sống
+端|duān|bưng, bê
+续|xù|thêm, châm thêm (nước); tiếp tục
+咖啡馆|kā fēi guǎn|quán cà phê
+茶壶|chá hú|ấm trà
+好喝|hǎo hē|ngon (đồ uống)
+款|kuǎn|kiểu, mẫu; khoản tiền
+起球|qǐ qiú|xù lông (vải)
+稍等|shāo děng|đợi chút
+七十|qī shí|bảy mươi
+小包|xiǎo bāo|gói nhỏ, túi nhỏ
+薯片|shǔ piàn|khoai tây lát chiên
+趁热|chèn rè|tranh thủ lúc còn nóng
+退钱|tuì qián|hoàn tiền
+进门|jìn mén|vào cửa, vào nhà
+抹|mǒ|bôi, lau
+真心|zhēn xīn|thật lòng
+凑|còu|gom, góp; ghé lại gần
+三条|sān tiáo|ba cái (vật dài); ba điều
+顺|shùn|thuận, suôn sẻ
+红烧肉|hóng shāo ròu|thịt kho tàu
+蒜|suàn|tỏi
+柠檬|níng méng|chanh
+粘|zhān / nián|zhān: dính, dán; nián: dẻo dính
+走开|zǒu kāi|tránh ra, đi chỗ khác
+翻车|fān chē|lật xe; thất bại, hỏng việc
+不准|bù zhǔn|không cho phép; không chính xác
+羽绒服|yǔ róng fú|áo phao lông vũ
+这几天|zhè jǐ tiān|mấy ngày nay
+布置|bù zhì|bày biện, bố trí
+印|yìn|in; dấu
+省心|shěng xīn|đỡ lo
+凶|xiōng|dữ, hung
+扫地|sǎo dì|quét nhà
+一堆|yì duī|một đống
+角落|jiǎo luò|góc
+收回|shōu huí|thu lại, rút lại
+大楼|dà lóu|tòa nhà lớn
+定位|dìng wèi|định vị
+转圈|zhuàn quān|đi vòng quanh
+小路|xiǎo lù|đường nhỏ
+拿到|ná dào|nhận được, lấy được
+五号|wǔ hào|số năm; ngày mùng năm
+心疼|xīn téng|xót, thương
+中转|zhōng zhuǎn|trung chuyển
+火车票|huǒ chē piào|vé tàu
+随|suí|theo, tùy
+明早|míng zǎo|sáng mai
+温泉|wēn quán|suối nước nóng
+令人|lìng rén|khiến người ta
+爱上|ài shàng|yêu, đem lòng thích
+人际关系|rén jì guān xi|quan hệ xã giao
+气死|qì sǐ|tức chết
+饭桌|fàn zhuō|bàn ăn
+每逢|měi féng|mỗi khi, mỗi dịp
+面馆|miàn guǎn|quán mì
+当年|dāng nián|năm đó, hồi đó
+空白|kòng bái|trống, khoảng trống
+一面|yí miàn|một mặt; vừa
+开头|kāi tóu|mở đầu
+早点|zǎo diǎn|sớm một chút; bữa sáng
+敬|jìng|kính, mời (rượu)
+卖关子|mài guān zi|úp mở, làm ra vẻ bí mật
+教会|jiāo huì|dạy cho biết
+西藏|xī zàng|Tây Tạng
+雪山|xuě shān|núi tuyết
+回国|huí guó|về nước
+第一步|dì yī bù|bước đầu tiên
+写下|xiě xià|viết ra
+赚得|zhuàn de|kiếm được
+同一|tóng yī|cùng một
+争吵|zhēng chǎo|cãi nhau
+地板|dì bǎn|sàn nhà
+据我所知|jù wǒ suǒ zhī|theo tôi biết
+秒钟|miǎo zhōng|giây
+豆花|dòu huā|tào phớ
+偏要|piān yào|cứ muốn, nhất định đòi
+生活方式|shēng huó fāng shì|lối sống
+停水|tíng shuǐ|mất nước
+村里|cūn lǐ|trong làng
+关掉|guān diào|tắt đi
+一次又一次|yí cì yòu yí cì|hết lần này đến lần khác
+听得懂|tīng de dǒng|nghe hiểu
+分开|fēn kāi|tách ra, chia tay
+抬头|tái tóu|ngẩng đầu; có xu hướng tăng lên, ngóc đầu dậy
+没意思|méi yì si|không thú vị, chán
+锻炼|duàn liàn|rèn luyện, tập thể dục
+销售|xiāo shòu|tiêu thụ, bán hàng
+旁|páng|bên cạnh
+命令|mìng lìng|mệnh lệnh
+小姐|xiǎo jiě|cô (gọi phụ nữ trẻ)
+读|dú|đọc
+饭馆|fàn guǎn|quán ăn
+同时|tóng shí|đồng thời
+当地|dāng dì|địa phương, bản địa
+出生|chū shēng|sinh ra, ra đời
+沙滩|shā tān|bãi cát, bãi biển
+矛盾|máo dùn|mâu thuẫn
+身边|shēn biān|bên cạnh, bên mình
+父亲|fù qin|cha, bố
+员工|yuán gōng|nhân viên
+降|jiàng|giảm, hạ xuống, rơi xuống
+达到|dá dào|đạt được, đạt tới
+散步|sàn bù|đi dạo
+踢|tī|đá
+局|jú|ván
+组织|zǔ zhī|tổ chức
+弹|tán / dàn|tán: đánh (đàn); dàn: đạn
+球|qiú|bóng
+国际|guó jì|quốc tế
+毛病|máo bìng|tật xấu; trục trặc
+戒|jiè|cai, bỏ
+键盘|jiàn pán|bàn phím
+机|jī|máy
+猪|zhū|con lợn
+稍微|shāo wēi|hơi, một chút
+新闻|xīn wén|tin tức
+常常|cháng cháng|thường xuyên
+抽|chōu|rút ra, hút, bơm
+十分|shí fēn|rất, hết sức
+聚|jù|tụ tập, tập hợp, gom lại
+请假|qǐng jià|xin nghỉ phép
+其他|qí tā|khác, còn lại
+滑|huá|trơn; trượt
+表示|biǎo shì|biểu thị, bày tỏ
+餐厅|cān tīng|nhà hàng, phòng ăn
+减|jiǎn|giảm, bớt; trừ (phép tính)
+烫|tàng|bỏng, nóng; uốn (tóc)
+痛快|tòng kuai|sảng khoái, vui vẻ
+往往|wǎng wǎng|thường thường, hay
+草|cǎo|cỏ
+浅|qiǎn|nông; nhạt
+身|shēn|thân thể
+脚|jiǎo|bàn chân
+缺|quē|thiếu, khuyết
+生产|shēng chǎn|sản xuất
+酸奶|suān nǎi|sữa chua
+砍|kǎn|chặt, đốn
+景区|jǐng qū|khu du lịch, khu thắng cảnh
+吃亏|chī kuī|chịu thiệt
+生意|shēng yi|việc buôn bán, kinh doanh
+面条|miàn tiáo|mì sợi
+玩|wán|chơi
+外地|wài dì|nơi khác, tỉnh khác
+美食|měi shí|món ngon, ẩm thực
+传统|chuán tǒng|truyền thống
+基本|jī běn|cơ bản, căn bản; Về cơ bản
+黄|huáng|vàng
+烂|làn|nát, thối; mềm nhừ
+掌握|zhǎng wò|nắm vững
+恨|hèn|hận, ghét
+空气|kōng qì|không khí
+骨头|gǔ tou|xương
+季节|jì jié|mùa
+薄|báo / bó|mỏng; ít ỏi
+通过|tōng guò|thông qua, nhờ
+卫生间|wèi shēng jiān|phòng vệ sinh
+明确|míng què|rõ ràng, xác định rõ
+从头到尾|cóng tóu dào wěi|từ đầu đến cuối
+闹钟|nào zhōng|đồng hồ báo thức
+汽车|qì chē|ô tô
+窗|chuāng|cửa sổ
+书店|shū diàn|hiệu sách
+层|céng|tầng
+高峰|gāo fēng|đỉnh cao, cao điểm
+平|píng|phẳng, bằng
+图书馆|tú shū guǎn|thư viện
+跳舞|tiào wǔ|nhảy múa
+通|tōng|thông, đi qua; hiểu rõ, thông thạo; liên lạc; Thông suốt, trôi chảy; Cuộc, bức (dùng cho cuộc gọi, thư, điện báo)
+西|xī|phía tây
+劳驾|láo jià|làm phiền, xin phép
+不得不|bù dé bù|đành phải, buộc phải
+以上|yǐ shàng|trở lên, trên đây
+柜台|guì tái|quầy
+超过|chāo guò|vượt quá
+到达|dào dá|đến nơi
+邮件|yóu jiàn|thư (điện tử)
+味|wèi|mùi vị, vị; mùi; hứng thú
+元|yuán|đồng (tiền tệ)
+商店|shāng diàn|cửa hàng
+黄山|huáng shān|núi Hoàng Sơn
+江|jiāng|Sông, dòng sông
+洞|dòng|cái lỗ, hang
+主|zhǔ|chủ
+现场|xiàn chǎng|hiện trường, nơi, chỗ
+幸运|xìng yùn|may mắn
+了不起|liǎo bu qǐ|giỏi giang, phi thường
+上门|shàng mén|đến nhà, đến tận nơi
+过程|guò chéng|quá trình
+说明书|shuō míng shū|sách hướng dẫn, bản hướng dẫn sử dụng
+安装|ān zhuāng|lắp đặt, cài đặt
+证明|zhèng míng|chứng minh
+人民币|rén mín bì|nhân dân tệ
+警察|jǐng chá|cảnh sát
+懂得|dǒng de|hiểu được
+洗澡|xǐ zǎo|tắm
+提到|tí dào|nhắc đến, đề cập đến
+楼梯|lóu tī|cầu thang
+暖和|nuǎn huo|ấm áp
+浪漫|làng màn|lãng mạn
+女孩儿|nǚ hái er|con gái (nhỏ)
+分数|fēn shù|điểm số, điểm; phân số
+改正|gǎi zhèng|sửa chữa (lỗi)
+牛|niú|bò
+提出|tí chū|đưa ra, đề xuất; rút (tiền)
+早晨|zǎo chen|buổi sáng sớm
+年级|nián jí|lớp, khối (năm học)
+研究生|yán jiū shēng|nghiên cứu sinh, học viên cao học
+用户|yòng hù|người dùng
+课|kè|bài học, tiết học
+回复|huí fù|trả lời, hồi âm, phản hồi
+补充|bǔ chōng|bổ sung
+在乎|zài hu|để ý, quan tâm
+复习|fù xí|ôn tập
+存在|cún zài|tồn tại
+维护|wéi hù|bảo vệ, giữ gìn
+雨衣|yǔ yī|áo mưa
+颗|kē|viên, hạt (lượng từ)
+理|lǐ|lý; để ý
+篇|piān|bài, thiên (bài văn, bài báo)
+要不然|yào bù rán|nếu không thì
+行动|xíng dòng|Hành động
+如|rú|như
+戒指|jiè zhi|nhẫn
+心理|xīn lǐ|tâm lý
+任务|rèn wu|nhiệm vụ
+大方|dà fang|hào phóng; tự nhiên
+进行|jìn xíng|tiến hành
+之|zhī|của (văn viết, nối định ngữ)
+读者|dú zhě|độc giả, người đọc
+游泳|yóu yǒng|bơi
+朵|duǒ|bông, đóa (lượng từ)
+数学|shù xué|toán học
+干杯|gān bēi|cạn chén, nâng ly
+偷|tōu|ăn trộm, lấy cắp
+判断|pàn duàn|phán đoán, đánh giá
+李老师|lǐ lǎo shī|cô Lý, thầy Lý
+镜子|jìng zi|cái gương
+歪|wāi|lệch, xiêu
+草地|cǎo dì|bãi cỏ
+速度|sù dù|tốc độ
+兔子|tù zi|con thỏ
+初一|chū yī|mùng một
+功夫|gōng fu|võ thuật, kung fu; công sức
+犯|fàn|phạm (sai lầm, tội...)
+结论|jié lùn|kết luận
+总之|zǒng zhī|tóm lại
+见到|jiàn dào|gặp được
+碰上|pèng shàng|gặp phải
+浩|hào|Hạo (tên); to lớn
+躲|duǒ|trốn, tránh
+胡志明市|hú zhì míng shì|Thành phố Hồ Chí Minh
+备注|bèi zhù|ghi chú
+免|miǎn|miễn, khỏi
+拿手|ná shǒu|sở trường, giỏi
+睡懒觉|shuì lǎn jiào|ngủ nướng
+往后|wǎng hòu|về sau; lùi về sau
+新人|xīn rén|người mới; cô dâu chú rể
+人事部|rén shì bù|phòng nhân sự
+绿豆|lǜ dòu|đậu xanh
+糕|gāo|bánh ngọt
+中部|zhōng bù|miền Trung
+邻座|lín zuò|ghế bên cạnh
+全家福|quán jiā fú|ảnh cả nhà
+隔|gé|cách, ngăn
+福气|fú qi|phúc, có phúc
+外企|wài qǐ|công ty nước ngoài
+代码|dài mǎ|mã, code
+表面上|biǎo miàn shàng|ngoài mặt
+打杂|dǎ zá|làm việc vặt
+辞|cí|từ chức, từ chối
+私下|sī xià|riêng tư, sau lưng
+接下来|jiē xià lái|tiếp theo
+率|lǜ|tỉ lệ
+路线|lù xiàn|tuyến đường
+迷|mí|lạc; say mê
+烤箱|kǎo xiāng|lò nướng
+一刻|yí kè|mười lăm phút; khoảnh khắc
+逼|bī|ép
+缓|huǎn|chậm lại, hoãn; hồi lại
+用完|yòng wán|dùng hết, dùng xong
+记不住|jì bú zhù|không nhớ nổi
+受得了|shòu de liǎo|chịu được
+素质|sù zhì|tố chất, ý thức
+看书|kàn shū|đọc sách
+一晃|yí huàng|thoáng cái
+不见不散|bú jiàn bú sàn|không gặp không về
+管用|guǎn yòng|có tác dụng
+要紧|yào jǐn|quan trọng, nghiêm trọng
+交接|jiāo jiē|bàn giao
+气色|qì sè|thần sắc
+烧烤|shāo kǎo|đồ nướng
+麻|má|tê; vừng, gai
+抖|dǒu|run, rũ
+叙|xù|trò chuyện, ôn chuyện
+撤|chè|rút, lui
+上车|shàng chē|lên xe
+一早|yì zǎo|sáng sớm
+跤|jiāo|cú ngã (摔跤: ngã)
+正宗|zhèng zōng|chính gốc, chuẩn vị
+麻婆豆腐|má pó dòu fu|đậu phụ Ma Bà
+包间|bāo jiān|phòng riêng (quán ăn)
+味精|wèi jīng|mì chính
+分量|fèn liàng|lượng, khẩu phần; sức nặng
+四川|sì chuān|Tứ Xuyên
+糖醋|táng cù|chua ngọt
+歉意|qiàn yì|sự áy náy
+犯困|fàn kùn|buồn ngủ
+堂食|táng shí|ăn tại quán
+咖啡因|kā fēi yīn|caffeine
+花香|huā xiāng|hương hoa
+莲花|lián huā|hoa sen
+靴子|xuē zi|bốt, giày cao cổ
+衬|chèn|(衬衫) áo sơ mi; làm nổi, tôn lên
+原|yuán|vốn, gốc
+买不起|mǎi bù qǐ|không mua nổi
+洗发水|xǐ fà shuǐ|dầu gội
+囤|tún|tích trữ
+亏|kuī|lỗ, thiệt; may mà
+搁|gē|đặt, để
+讨价还价|tǎo jià huán jià|mặc cả
+宰|zǎi|chặt chém; giết mổ
+开张|kāi zhāng|khai trương
+吉利|jí lì|may mắn, cát lợi
+超|chāo|vượt; siêu
+瓷|cí|sứ
+老板娘|lǎo bǎn niáng|bà chủ
+哟|yō|ồ, ái chà
+牛肉|niú ròu|thịt bò
+服|fú|phục; quần áo
+臭豆腐|chòu dòu fu|đậu phụ thối
+米线|mǐ xiàn|bún gạo
+汁|zhī|nước ép, nước cốt
+管够|guǎn gòu|bao no, đủ dùng thoải mái
+深夜|shēn yè|đêm khuya
+一层|yì céng|một tầng, một lớp
+打散|dǎ sǎn|đánh tan (trứng)
+炒鸡蛋|chǎo jī dàn|trứng xào
+糟了|zāo le|thôi chết, hỏng rồi
+天黑|tiān hēi|trời tối
+备用|bèi yòng|dự phòng
+照样|zhào yàng|vẫn như thường
+租客|zū kè|người thuê nhà
+打呼噜|dǎ hū lu|ngáy
+拎包|līn bāo|xách túi (拎包入住: chỉ việc dọn vào ở)
+水电|shuǐ diàn|điện nước
+热水器|rè shuǐ qì|bình nóng lạnh
+地上|dì shàng|trên mặt đất, dưới sàn
+花店|huā diàn|tiệm hoa
+便利店|biàn lì diàn|cửa hàng tiện lợi
+问路|wèn lù|hỏi đường
+后座|hòu zuò|ghế sau
+闭|bì|nhắm, đóng
+嘞|lei|trợ từ (giống 了, 啦)
+五星|wǔ xīng|năm sao
+入迷|rù mí|mê mẩn
+公交|gōng jiāo|xe buýt
+大姐|dà jiě|chị cả; chị (gọi phụ nữ lớn hơn)
+超时|chāo shí|quá giờ
+一等|yì děng|hạng nhất
+站票|zhàn piào|vé đứng
+手指头|shǒu zhǐ tou|ngón tay
+字头|zì tóu|đầu chữ, đầu mã
+命|mìng|mạng; số mệnh
+误|wù|lỡ, nhầm
+鱿鱼|yóu yú|mực (炒鱿鱼: đuổi việc)
+前一天|qián yì tiān|hôm trước
+最高|zuì gāo|cao nhất
+楼层|lóu céng|tầng
+玩法|wán fǎ|cách chơi
+庙|miào|miếu, chùa
+唐|táng|nhà Đường; Đường (họ)
+化|huà|hóa, tan
+售票|shòu piào|bán vé
+沿着|yán zhe|dọc theo
+好几|hǎo jǐ|mấy, nhiều
+单号|dān hào|mã vận đơn; số lẻ
+三五|sān wǔ|ba năm (vài)
+开箱|kāi xiāng|mở hộp, đập hộp
+账号|zhàng hào|tài khoản
+窗口|chuāng kǒu|cửa sổ; quầy
+补办|bǔ bàn|làm lại (giấy tờ)
+拿出|ná chū|lấy ra
+合不来|hé bù lái|không hợp nhau
+嘴严|zuǐ yán|kín miệng
+新郎|xīn láng|chú rể
+驾照|jià zhào|bằng lái
+兴|xìng / xīng|xìng: hứng thú; xīng: thịnh, thịnh hành
+添|tiān|thêm
+碗筷|wǎn kuài|bát đũa
+偷吃|tōu chī|ăn vụng
+拆开|chāi kāi|tháo ra, bóc ra
+领|lǐng|nhận, lĩnh; dẫn
+交给|jiāo gěi|giao cho
+不成|bù chéng|không được; không thành
+报喜不报忧|bào xǐ bú bào yōu|chỉ kể chuyện vui, giấu chuyện buồn
+演讲|yǎn jiǎng|diễn thuyết
+长久|cháng jiǔ|lâu dài
+何止|hé zhǐ|đâu chỉ
+大喊|dà hǎn|hét to
+晕倒|yūn dǎo|ngất xỉu
+停下来|tíng xià lái|dừng lại
+对事不对人|duì shì bú duì rén|nhằm vào việc chứ không nhằm vào người
+人工|rén gōng|nhân công, thủ công
+当场|dāng chǎng|ngay tại chỗ
+理发师|lǐ fà shī|thợ cắt tóc
+惹|rě|chọc, gây
+顾|gù|lo, để ý
+婚|hūn|cưới, hôn nhân
+人品|rén pǐn|nhân phẩm
+想通|xiǎng tōng|nghĩ thông
+塌|tā|sập, xẹp
+进度|jìn dù|tiến độ
+百万|bǎi wàn|triệu
+甜头|tián tou|lợi lộc, vị ngọt
+生活费|shēng huó fèi|sinh hoạt phí
+菜地|cài dì|vườn rau
+蔫|niān|héo; ỉu xìu
+搬走|bān zǒu|chuyển đi
+吃瓜|chī guā|hóng chuyện; ăn dưa
+小猫|xiǎo māo|mèo con
+净|jìng|sạch; toàn là
+协商|xié shāng|thương lượng
+下棋|xià qí|đánh cờ
+柳|liǔ|liễu
+老伴儿|lǎo bàn er|bạn đời (lúc già)
+省事|shěng shì|đỡ việc, tiện
+梯子|tī zi|cái thang
+原点|yuán diǎn|điểm xuất phát
+等一等|děng yi děng|đợi một chút
+原图|yuán tú|ảnh gốc
+说谎|shuō huǎng|nói dối
+证书|zhèng shū|chứng chỉ
+累垮|lèi kuǎ|mệt gục
+比不上|bǐ bú shàng|không bằng
+不懂装懂|bù dǒng zhuāng dǒng|không hiểu còn làm ra vẻ hiểu
+萤火虫|yíng huǒ chóng|đom đóm
+听不懂|tīng bù dǒng|nghe không hiểu
+浪|làng|sóng
+善意的谎言|shàn yì de huǎng yán|lời nói dối thiện ý
+例外|lì wài|ngoại lệ
+辩|biàn|tranh luận
+鞠|jū|(鞠躬) cúi người chào
+成为|chéng wéi|trở thành
+亲切|qīn qiè|thân thiết, thân mật
+估计|gū jì|ước tính, đoán chừng
+前年|qián nián|năm kia
+表格|biǎo gé|bảng biểu, mẫu đơn
+厨师|chú shī|đầu bếp
+所|suǒ|nơi; cái mà
+热心|rè xīn|nhiệt tình, sốt sắng
+食堂|shí táng|nhà ăn, căng tin
+东北|dōng běi|đông bắc
+售货员|shòu huò yuán|nhân viên bán hàng
+刻|kè|khắc (15 phút)
+严|yán|nghiêm
+干活儿|gàn huó er|làm việc, làm lụng
+分析|fēn xī|phân tích
+部|bù|bộ, ngành; bộ phận, phần; Bộ (dùng cho tác phẩm, phim, máy móc)
+集|jí|tập (phim)
+相反|xiāng fǎn|ngược lại
+教室|jiào shì|lớp học
+按时|àn shí|đúng giờ, đúng hạn
+邮箱|yóu xiāng|hộp thư
+小气|xiǎo qi|keo kiệt
+盖|gài|đắp, đậy; xây
+内科|nèi kē|khoa nội
+皮肤|pí fū|da
+啤酒|pí jiǔ|bia
+程度|chéng dù|mức độ, trình độ
+微|wēi|nhỏ, hơi
+数量|shù liàng|số lượng
+女士|nǚ shì|bà, cô (lịch sự)
+开放|kāi fàng|mở cửa
+大厅|dà tīng|Đại sảnh, sảnh lớn
+绿茶|lǜ chá|trà xanh
+办公|bàn gōng|làm việc (văn phòng), làm công vụ
+暖|nuǎn|ấm
+产品|chǎn pǐn|sản phẩm
+裙子|qún zi|váy
+抬|tái|nâng, nhấc lên
+胳膊|gē bo|cánh tay
+以内|yǐ nèi|trong vòng, trong phạm vi
+食品|shí pǐn|thực phẩm
+队|duì|đội, nhóm; hàng (người); Đội, đoàn
+会员|huì yuán|hội viên, thành viên
+巧克力|qiǎo kè lì|sô-cô-la
+降低|jiàng dī|hạ thấp, giảm
+游客|yóu kè|du khách
+手工|shǒu gōng|thủ công
+做法|zuò fǎ|cách làm, phương pháp
+臭|chòu|thối, hôi
+焦|jiāo|bị cháy
+食物|shí wù|đồ ăn, thức ăn, thực phẩm
+土豆|tǔ dòu|khoai tây
+粗|cū|thô, to, dày; ráp, sần; thô lỗ, cẩu thả
+屋|wū|nhà, phòng
+可怕|kě pà|đáng sợ
+照常|zhào cháng|như thường lệ
+现实|xiàn shí|hiện thực
+沉|chén|chìm, lặn
+能干|néng gàn|giỏi giang, tháo vát
+瓶子|píng zi|cái chai, lọ
+危机|wēi jī|sự khủng hoảng
+自觉|zì jué|tự giác
+药店|yào diàn|hiệu thuốc
+绿|lǜ|xanh lá
+高速|gāo sù|cao tốc, tốc độ cao; đường cao tốc
+乘客|chéng kè|Hành khách
+精力|jīng lì|sức lực, tinh lực
+动物园|dòng wù yuán|sở thú
+内|nèi|trong, bên trong
+孙女|sūn nǚ|cháu gái (con của con trai)
+商务|shāng wù|thương mại, công việc kinh doanh
+证件|zhèng jiàn|giấy tờ, giấy tờ tùy thân
+售票员|shòu piào yuán|nhân viên bán vé
+余|yú|dư, thừa
+遗憾|yí hàn|đáng tiếc, tiếc nuối
+加上|jiā shàng|thêm vào đó, cộng thêm
+大哥|dà gē|anh cả; anh (cách gọi thân mật)
+出院|chū yuàn|xuất viện
+现金|xiàn jīn|tiền mặt
+无|wú|không có
+绳子|shéng zi|sợi dây thừng
+牌|pái|biển hiệu, tấm biển; nhãn hiệu, thương hiệu; bài, quân bài
+登机|dēng jī|lên máy bay
+手续|shǒu xù|thủ tục
+派|pài|phái, cử
+毛巾|máo jīn|khăn mặt, khăn lau
+元旦|yuán dàn|Tết Dương lịch
+工人|gōng rén|công nhân
+详细|xiáng xì|chi tiết, tường tận
+制定|zhì dìng|đặt ra, xây dựng (kế hoạch)
+哪些|nǎ xiē|những cái nào
+禁止|jìn zhǐ|cấm
+光线|guāng xiàn|ánh sáng, tia sáng
+生动|shēng dòng|sinh động
+战争|zhàn zhēng|chiến tranh
+馆|guǎn|quán; nhà (công cộng)
+咨询|zī xún|tư vấn
+输入|shū rù|nhập (dữ liệu)
+保|bǎo|bảo đảm, giữ
+结实|jiē shi|chắc chắn; khỏe mạnh
+愉快|yú kuài|vui vẻ
+角|jiǎo|hào (tiền); góc
+锁|suǒ|khóa
+申请|shēn qǐng|xin, nộp đơn
+相|xiāng / xiàng|xiāng: lẫn nhau; xiàng: tướng mạo, ảnh
+挣|zhèng|kiếm (tiền)
+厕所|cè suǒ|nhà vệ sinh
+疯狂|fēng kuáng|điên cuồng
+文字|wén zì|văn tự, chữ viết
+冒|mào|bốc lên, toát ra, phả ra
+烤|kǎo|nướng; hơ (lửa), sưởi
+吃惊|chī jīng|giật mình, ngạc nhiên
+即使|jí shǐ|cho dù, dù cho
+意|yì|ý
+屋子|wū zi|căn phòng
+日历|rì lì|lịch
+控制|kòng zhì|khống chế, kiểm soát
+男生|nán shēng|nam sinh
+男人|nán rén|đàn ông
+退步|tuì bù|thụt lùi
+骄傲|jiāo ào|kiêu ngạo; tự hào
+整体|zhěng tǐ|tổng thể
+得意|dé yì|đắc ý, hả hê
+完善|wán shàn|hoàn thiện
+表情|biǎo qíng|biểu cảm, nét mặt
+赞美|zàn měi|ca ngợi
+毛|máo|lông
+忽然|hū rán|bỗng nhiên, đột nhiên
+证|zhèng|giấy chứng nhận, thẻ, chứng chỉ
+重点|zhòng diǎn|trọng điểm
+枕头|zhěn tou|cái gối
+黄色|huáng sè|màu vàng
+勇敢|yǒng gǎn|dũng cảm
+练习|liàn xí|luyện tập; bài tập
+追求|zhuī qiú|theo đuổi
+做梦|zuò mèng|nằm mơ; mơ mộng
+级|jí|cấp, bậc
+发展|fā zhǎn|phát triển
+科学|kē xué|khoa học
+正确|zhèng què|đúng, chính xác
+专家|zhuān jiā|chuyên gia
+观察|guān chá|quan sát
+读书|dú shū|đọc sách; đi học
+棒|bàng|giỏi, tuyệt
+营养|yíng yǎng|dinh dưỡng
+调查|diào chá|điều tra, khảo sát
+缩小|suō xiǎo|thu nhỏ
+法|fǎ|Pháp luật, luật; phương pháp, cách
+电池|diàn chí|pin
+傻|shǎ|ngốc
+损失|sǔn shī|tổn thất
+不便|bú biàn|bất tiện, không tiện; Khó (làm gì), không tiện (làm gì)
+人数|rén shù|số người
+列|liè|xếp, bày ra, liệt kê; Đoàn, chuyến (dùng cho tàu hỏa), hàng, dãy
+零件|líng jiàn|linh kiện
+大衣|dà yī|áo khoác dài
+作品|zuò pǐn|tác phẩm
+修理|xiū lǐ|sửa chữa
+无论|wú lùn|bất kể, dù
+娶|qǔ|lấy vợ
+律师|lǜ shī|luật sư
+尽力|jìn lì|cố hết sức
+笔|bǐ|bút
+分之|fēn zhī|phần (phân số: 三分之一)
+孩子们|hái zi men|bọn trẻ
+游|yóu|bơi; chơi, du ngoạn
+青蛙|qīng wā|ếch, nhái
+摘|zhāi|hái, tháo
+尊敬|zūn jìng|tôn kính
+钓|diào|câu (cá)
+阅读|yuè dú|đọc (hiểu)
+人类|rén lèi|loài người, nhân loại
+夜晚|yè wǎn|ban đêm, buổi tối
+浇|jiāo|tưới
+感受|gǎn shòu|cảm nhận
+提供|tí gōng|cung cấp
+流|liú|chảy; lưu truyền, lan truyền
+饼干|bǐng gān|bánh quy
+缝|féng / fèng|féng: khâu; fèng: khe hở
+部分|bù fen|bộ phận, phần
+报道|bào dào|đưa tin, bản tin
+力气|lì qi|sức lực
+走廊|zǒu láng|Hành lang, hàng hiên
+坏处|huài chù|tác hại, chỗ hại, điều xấu
+寻找|xún zhǎo|tìm kiếm
+标准|biāo zhǔn|tiêu chuẩn; chuẩn
+村|cūn|làng, thôn
+信号|xìn hào|tín hiệu, sóng (điện thoại)
+现代|xiàn dài|hiện đại
+相机|xiàng jī|máy ảnh
+工具|gōng jù|công cụ
+外语|wài yǔ|ngoại ngữ
+杭州|háng zhōu|Hàng Châu
+媒体|méi tǐ|truyền thông, phương tiện truyền thông
+网络|wǎng luò|mạng (Internet), mạng lưới
+互联网|hù lián wǎng|internet
+新年|xīn nián|năm mới
+圆|yuán|tròn
+相当|xiāng dāng|khá, tương đối; tương đương
+声调|shēng diào|thanh điệu
+穷|qióng|nghèo
+王子|wáng zǐ|hoàng tử
+差异|chā yì|sự khác biệt
+木头|mù tou|gỗ
+名片|míng piàn|danh thiếp
+琴|qín|đàn (nhạc cụ); đàn cổ cầm
+地球|dì qiú|trái Đất
+垃圾桶|lā jī tǒng|thùng rác
+星星|xīng xīng|ngôi sao
+青年|qīng nián|thanh niên, tuổi trẻ
+绿色|lǜ sè|màu xanh lá
+成立|chéng lì|thành lập
+目的|mù dì|mục đích
+待会儿|dāi huì er|lát nữa
+好友|hǎo yǒu|bạn thân
+嗨|hāi|này, hi; hứng khởi
+下半场|xià bàn chǎng|hiệp hai
+啥|shá|gì, cái gì (khẩu ngữ)
+高远|gāo yuǎn|Cao Viễn (tên người); cao xa
+接风|jiē fēng|mời cơm đón người mới đến
+有些人|yǒu xiē rén|một số người
+小城|xiǎo chéng|thành phố nhỏ
+岘港|xiàn gǎng|Đà Nẵng
+奔四|bèn sì|sắp bốn mươi
+广东|guǎng dōng|Quảng Đông
+深圳|shēn zhèn|Thâm Quyến
+提示|tí shì|gợi ý, nhắc
+边境|biān jìng|biên giới
+高楼|gāo lóu|nhà cao tầng
+大半|dà bàn|quá nửa
+一手|yì shǒu|một tay; hàng mới
+三代|sān dài|ba đời
+兄弟姐妹|xiōng dì jiě mèi|anh chị em
+高个子|gāo gè zi|người cao
+嘴硬心软|zuǐ yìng xīn ruǎn|miệng cứng lòng mềm
+混|hùn|trộn; sống qua ngày
+惦记|diàn jì|nhớ, canh cánh
+家家有本难念的经|jiā jiā yǒu běn nán niàn de jīng|nhà nào cũng có nỗi khó riêng
+录|lù|ghi, thu
+喘不过气来|chuǎn bú guò qì lái|thở không ra hơi
+加薪|jiā xīn|tăng lương
+裁|cái|cắt giảm; cắt (vải)
+频繁|pín fán|thường xuyên, liên tục
+早安|zǎo ān|chào buổi sáng
+实至名归|shí zhì míng guī|danh xứng với thực
+散伙饭|sàn huǒ fàn|bữa cơm chia tay
+白吃|bái chī|ăn không, ăn chùa
+新手|xīn shǒu|người mới, tay mơ
+上手|shàng shǒu|bắt tay vào làm, quen việc
+同好|tóng hào|người cùng sở thích
+山顶|shān dǐng|đỉnh núi
+它们|tā men|chúng nó
+动心|dòng xīn|rung động, động lòng
+磨叽|mò ji|lề mề
+坚持下去|jiān chí xià qù|kiên trì tiếp
+夜宵|yè xiāo|bữa khuya
+全场|quán chǎng|cả khán phòng; toàn bộ cửa hàng
+见好就收|jiàn hǎo jiù shōu|được rồi thì nên dừng
+赖|lài|đổ lỗi; ỷ, chây ì
+搞定|gǎo dìng|giải quyết xong
+小狗|xiǎo gǒu|chó con
+吵醒|chǎo xǐng|làm ồn thức giấc
+冲突|chōng tū|xung đột, trùng lịch
+一动不动|yí dòng bu dòng|không nhúc nhích
+预计|yù jì|dự kiến
+闲|xián|rảnh rỗi
+撞车|zhuàng chē|đâm xe; trùng lịch
+浑身|hún shēn|khắp người
+劲|jìn|sức, hứng
+夜里|yè lǐ|ban đêm
+疹子|zhěn zi|nốt phát ban
+费劲|fèi jìn|tốn sức
+急诊|jí zhěn|cấp cứu
+换季|huàn jì|giao mùa
+硬朗|yìng lǎng|(người già) khỏe mạnh
+血脂|xuè zhī|mỡ máu
+沙拉|shā lā|salad
+早日康复|zǎo rì kāng fù|mau khỏe nhé
+形容词|xíng róng cí|tính từ
+说不出话来|shuō bù chū huà lái|không nói nên lời
+八度|bā dù|tám độ
+倔强|jué jiàng|bướng bỉnh, ngang ngạnh
+整整|zhěng zhěng|tròn, trọn
+俗话说|sú huà shuō|tục ngữ có câu
+后会有期|hòu huì yǒu qī|hẹn ngày gặp lại
+鸡腿|jī tuǐ|đùi gà
+拜拜|bái bái|tạm biệt
+永别|yǒng bié|vĩnh biệt
+当天|dāng tiān|ngay hôm đó
+制|zhì|chế, làm; chế độ
+川菜|chuān cài|món Tứ Xuyên
+荤|hūn|đồ mặn (có thịt)
+素|sù|đồ chay; nhạt, giản dị
+牛肉面|niú ròu miàn|mì bò
+可乐|kě lè|coca
+回锅肉|huí guō ròu|thịt xào hai lửa
+番茄|fān qié|cà chua
+做东|zuò dōng|làm chủ tiệc, mời khách
+一道|yí dào|một món, một (câu hỏi); cùng nhau
+拿铁|ná tiě|latte
+水温|shuǐ wēn|nhiệt độ nước
+解|jiě|giải, cởi, làm giảm
+福建|fú jiàn|Phúc Kiến
+冰美式|bīng měi shì|Americano đá
+珍珠奶茶|zhēn zhū nǎi chá|trà sữa trân châu
+股|gǔ|luồng, làn (mùi, sức); cổ phần
+几分|jǐ fēn|mấy phần; mấy điểm, mấy phút
+普洱|pǔ ěr|Phổ Nhĩ
+炼乳|liàn rǔ|sữa đặc
+考验|kǎo yàn|thử thách
+双手|shuāng shǒu|hai tay
+竖|shù|dựng đứng, dọc
+显白|xiǎn bái|tôn da, trông trắng hơn
+新款|xīn kuǎn|mẫu mới
+纯棉|chún mián|cotton nguyên chất
+料子|liào zi|chất vải
+无理|wú lǐ|vô lý
+博主|bó zhǔ|blogger, KOL
+袖子|xiù zi|tay áo
+松|sōng|lỏng, nới; thông
+逛逛|guàng guang|dạo quanh
+穿过|chuān guo|đi xuyên qua; từng mặc
+宽松|kuān sōng|rộng rãi
+新娘子|xīn niáng zi|cô dâu
+店长|diàn zhǎng|cửa hàng trưởng
+链接|liàn jiē|đường link
+发型|fà xíng|kiểu tóc
+一套|yí tào|một bộ; một căn
+眼光|yǎn guāng|mắt nhìn, gu
+忽悠|hū you|lừa phỉnh, dụ
+今日|jīn rì|hôm nay
+自助|zì zhù|tự phục vụ
+洗衣液|xǐ yī yè|nước giặt
+十几|shí jǐ|mười mấy
+货比三家不吃亏|huò bǐ sān jiā bù chī kuī|so giá vài nơi thì không thiệt
+九十|jiǔ shí|chín mươi
+超出|chāo chū|vượt quá
+样品|yàng pǐn|hàng mẫu
+全世界|quán shì jiè|cả thế giới
+预期|yù qī|dự tính, kỳ vọng
+外皮|wài pí|lớp vỏ ngoài
+嚼劲|jiáo jìn|độ dai
+料|liào|nguyên liệu; nhân, topping; đoán
+比起|bǐ qǐ|so với
+开胃|kāi wèi|khai vị, kích thích ăn ngon
+多汁|duō zhī|mọng nước
+生菜|shēng cài|rau xà lách
+拌|bàn|trộn
+盒饭|hé fàn|cơm hộp
+差一点儿|chà yì diǎn er|suýt nữa
+放毒|fàng dú|khoe đồ ăn làm người khác thèm; bỏ độc
+类似|lèi sì|tương tự
+咦|yí|ơ, ủa
+背锅|bēi guō|chịu tội thay
+长短|cháng duǎn|dài ngắn
+铲|chǎn|xẻng, sạn nấu ăn
+油烟|yóu yān|khói dầu mỡ
+有待|yǒu dài|còn cần phải
+岳母|yuè mǔ|mẹ vợ
+土豆丝|tǔ dòu sī|khoai tây thái sợi
+左手|zuǒ shǒu|tay trái
+着手|zhuó shǒu|bắt tay vào
+回南天|huí nán tiān|trời nồm ẩm
+涂|tú|bôi, tô
+四季如春|sì jì rú chūn|bốn mùa như xuân
+看样子|kàn yàng zi|xem ra
+五度|wǔ dù|năm độ
+秋裤|qiū kù|quần giữ nhiệt
+下个星期|xià gè xīng qī|tuần sau
+十月|shí yuè|tháng mười
+盼|pàn|mong ngóng
+船票|chuán piào|vé tàu thủy
+齐全|qí quán|đầy đủ
+临街|lín jiē|mặt phố
+最少|zuì shǎo|ít nhất
+水龙头|shuǐ lóng tóu|vòi nước
+报销|bào xiāo|thanh toán lại chi phí
+公交站|gōng jiāo zhàn|trạm xe buýt
+噪音|zào yīn|tiếng ồn
+平米|píng mǐ|mét vuông
+维修|wéi xiū|sửa chữa, bảo trì
+居住|jū zhù|cư trú, ở
+洗碗机|xǐ wǎn jī|máy rửa bát
+呃|è|ờ, ừm
+瘫|tān|nằm bẹp; liệt
+设|shè|đặt, thiết lập
+斜对|xié duì|chếch đối diện
+巷子|xiàng zi|ngõ, hẻm
+修路|xiū lù|sửa đường
+路痴|lù chī|người mù đường
+过头|guò tóu|quá mức
+后海|hòu hǎi|Hậu Hải (hồ ở Bắc Kinh)
+石|shí|đá
+喽|lou|trợ từ cuối câu (nhé, rồi)
+糖葫芦|táng hú lu|kẹo hồ lô
+十万|shí wàn|một trăm nghìn
+掉头|diào tóu|quay đầu xe
+剑|jiàn|kiếm
+湖|hú|hồ
+男孩|nán hái|con trai, cậu bé
+指路|zhǐ lù|chỉ đường
+十三|shí sān|mười ba
+拼车|pīn chē|đi chung xe
+晕车|yùn chē|say xe
+够呛|gòu qiàng|đủ mệt, khó mà được
+天津|tiān jīn|Thiên Tân
+网约车|wǎng yuē chē|xe công nghệ
+西直门|xī zhí mén|Tây Trực Môn (Bắc Kinh)
+早班|zǎo bān|ca sáng, chuyến sớm
+不稳|bù wěn|không vững
+孕妇|yùn fù|phụ nữ mang thai
+厅|tīng|sảnh, phòng lớn
+躲开|duǒ kāi|tránh ra
+天安门|tiān ān mén|Thiên An Môn
+国贸|guó mào|Quốc Mậu (khu ở Bắc Kinh)
+风波|fēng bō|sóng gió, rắc rối
+武汉|wǔ hàn|Vũ Hán
+二八|èr bā|hai mươi tám (phần sau); chia 2-8
+不用谢|bú yòng xiè|không cần cảm ơn
+边检|biān jiǎn|kiểm tra xuất nhập cảnh
+充电宝|chōng diàn bǎo|sạc dự phòng
+毫升|háo shēng|mililit
+国内|guó nèi|trong nước
+绑|bǎng|buộc, trói
+毯子|tǎn zi|chăn mỏng
+口红|kǒu hóng|son môi
+订房|dìng fáng|đặt phòng
+通融|tōng róng|linh động, châm chước
+钻机|zuàn jī|máy khoan
+提议|tí yì|đề nghị
+落汤鸡|luò tāng jī|ướt như chuột lột
+团建|tuán jiàn|hoạt động gắn kết nhóm
+较|jiào|khá, tương đối; so
+纯|chún|thuần, nguyên chất
+老街|lǎo jiē|phố cổ
+小船|xiǎo chuán|thuyền nhỏ
+大部分|dà bù fen|phần lớn
+百年|bǎi nián|trăm năm
+南边|nán biān|phía nam
+联|lián|liên kết, nối
+导|dǎo|dẫn, hướng dẫn
+城门|chéng mén|cổng thành
+文|wén|văn, chữ viết
+〇|líng|số không
+旅游景点|lǚ yóu jǐng diǎn|điểm du lịch
+易|yì|dễ
+摔坏|shuāi huài|rơi hỏng
+取款机|qǔ kuǎn jī|cây ATM
+定期|dìng qī|định kỳ; có kỳ hạn
+吞|tūn|nuốt
+核实|hé shí|xác minh
+额度|é dù|hạn mức
+不对劲|bú duì jìn|không ổn, có gì đó sai sai
+背面|bèi miàn|mặt sau
+缘|yuán|duyên
+广|guǎng|rộng; Quảng
+知心|zhī xīn|tri kỷ, hiểu lòng nhau
+拓展|tuò zhǎn|mở rộng
+外星人|wài xīng rén|người ngoài hành tinh
+十万八千里|shí wàn bā qiān lǐ|xa cách một trời một vực
+此事|cǐ shì|việc này
+惊讶|jīng yà|kinh ngạc
+奶油|nǎi yóu|kem, bơ sữa
+室内|shì nèi|trong nhà
+不知|bù zhī|không biết
+丰盛|fēng shèng|thịnh soạn
+打哈欠|dǎ hā qian|ngáp
+闭上|bì shàng|nhắm lại, ngậm lại
+嫌|xián|chê, ngại
+音|yīn|âm, tiếng
+撕掉|sī diào|xé bỏ
+珍贵|zhēn guì|quý giá
+阳历|yáng lì|dương lịch
+长命百岁|cháng mìng bǎi suì|sống lâu trăm tuổi
+记性|jì xing|trí nhớ
+恋|liàn|yêu, luyến
+前男友|qián nán yǒu|bạn trai cũ
+喜酒|xǐ jiǔ|rượu mừng, cỗ cưới
+异地|yì dì|nơi khác; (yêu) xa
+大声|dà shēng|to tiếng
+马屁|mǎ pì|lời nịnh (拍马屁: nịnh bợ)
+白菜|bái cài|cải thảo
+低调|dī diào|kín tiếng, khiêm tốn
+真棒|zhēn bàng|giỏi quá, tuyệt quá
+天才|tiān cái|thiên tài
+第二次|dì èr cì|lần thứ hai
+红酒|hóng jiǔ|rượu vang đỏ
+嫂子|sǎo zi|chị dâu
+亲耳|qīn ěr|tận tai
+灭|miè|tắt, dập tắt
+钻|zuān / zuàn|zuān: chui, khoan; zuàn: kim cương
+如此|rú cǐ|như thế
+派出所|pài chū suǒ|đồn công an
+看清|kàn qīng|nhìn rõ
+乱说|luàn shuō|nói bừa
+讲述|jiǎng shù|kể lại
+总得|zǒng děi|kiểu gì cũng phải
+逃跑|táo pǎo|bỏ chạy
+鼓起|gǔ qǐ|lấy (dũng khí); phồng lên
+犯错|fàn cuò|phạm lỗi
+把手|bǎ shǒu|tay nắm
+从头|cóng tóu|từ đầu
+捧场|pěng chǎng|ủng hộ, cổ vũ
+短期|duǎn qī|ngắn hạn
+预祝|yù zhù|chúc trước
+消除|xiāo chú|xóa bỏ, loại bỏ
+一概而论|yí gài ér lùn|vơ đũa cả nắm
+打酱油|dǎ jiàng yóu|đi mua xì dầu; người ngoài cuộc
+杠精|gàng jīng|người thích cãi, thánh cãi
+达成|dá chéng|đạt được
+异议|yì yì|ý kiến khác
+恕|shù|thứ lỗi
+供应商|gōng yìng shāng|nhà cung cấp
+舍|shě / shè|shě: bỏ, nỡ; shè: nhà ở (宿舍)
+失|shī|mất, lỡ
+流程|liú chéng|quy trình
+核对|hé duì|đối chiếu, kiểm tra lại
+鬼|guǐ|ma, quỷ
+平台|píng tái|nền tảng, sàn
+坑人|kēng rén|lừa, chơi xỏ người khác
+口水|kǒu shuǐ|nước miếng
+星|xīng|sao
+新娘|xīn niáng|cô dâu
+全班|quán bān|cả lớp
+依靠|yī kào|dựa vào
+二话不说|èr huà bù shuō|chẳng nói hai lời, làm ngay
+三观|sān guān|thế giới quan, giá trị quan, nhân sinh quan
+老公|lǎo gōng|chồng
+求婚|qiú hūn|cầu hôn
+辈子|bèi zi|đời, cuộc đời
+观|guān|nhìn; quan điểm
+日益|rì yì|ngày càng
+惨|cǎn|thảm, tệ hại
+攒|zǎn|dành dụm, tích cóp
+放手|fàng shǒu|buông tay
+分期|fēn qī|trả góp
+舍得|shě de|nỡ, chịu (bỏ ra)
+不愉快|bù yú kuài|không vui
+收益|shōu yì|lợi nhuận, thu lợi
+看不懂|kàn bù dǒng|xem không hiểu
+分步骤|fēn bù zhòu|chia từng bước
+分成|fēn chéng|chia thành
+白费|bái fèi|uổng công, phí hoài
+离不开|lí bù kāi|không rời được, không thể thiếu
+扎|zhā|châm, đâm; buộc
+试一试|shì yi shì|thử xem
+柿子|shì zi|quả hồng
+罢了|bà le|mà thôi; thôi vậy
+代际|dài jì|giữa các thế hệ
+鞋带|xié dài|dây giày
+宝|bǎo|bảo bối, quý
+鞠躬|jū gōng|cúi chào
+子女|zǐ nǚ|con cái
+福|fú|phúc
+乐|lè / yuè|lè: vui; yuè: nhạc
+站队|zhàn duì|chọn phe; xếp hàng
+打住|dǎ zhù|dừng lại, thôi
+遥控器|yáo kòng qì|điều khiển từ xa
+冰棍儿|bīng gùn er|kem que
+当局|dāng jú|người trong cuộc (当局者迷); nhà chức trách
+抛|pāo|ném, vứt bỏ
+愣|lèng|ngẩn ra
+水饺|shuǐ jiǎo|sủi cảo
+拍电影|pāi diàn yǐng|quay phim
+节哀顺变|jié āi shùn biàn|xin nén đau thương
+打雷|dǎ léi|sấm
+考砸|kǎo zá|thi trượt, thi hỏng
+善意|shàn yì|thiện ý
+利于|lì yú|có lợi cho
+扔掉|rēng diào|vứt đi
+字体|zì tǐ|kiểu chữ
+论据|lùn jù|luận cứ
+豆子|dòu zi|hạt đậu
+游乐园|yóu lè yuán|công viên trò chơi
+举起|jǔ qǐ|giơ lên, nâng lên
+场面|chǎng miàn|cảnh tượng
+地洞|dì dòng|cái hang, lỗ dưới đất
+受欢迎|shòu huān yíng|được ưa chuộng
+应对|yìng duì|ứng phó
+凑合|còu he|tạm được, tạm bợ
+四月|sì yuè|tháng tư
+胡|hú|Hồ (họ); bừa bãi
+手臂|shǒu bì|cánh tay
+大小便|dà xiǎo biàn|đại tiểu tiện
+养老|yǎng lǎo|dưỡng già
+秦|qín|Tần (họ, triều đại)
+小提琴|xiǎo tí qín|đàn violin
+握|wò|nắm, bắt (tay)
+权限|quán xiàn|quyền hạn, quyền truy cập
+手电筒|shǒu diàn tǒng|đèn pin
+屏幕|píng mù|màn hình
+后续|hòu xù|tiếp theo, về sau
+裤腿|kù tuǐ|ống quần
+端午节|duān wǔ jié|Tết Đoan Ngọ
+春联|chūn lián|câu đối Tết
+桃花|táo huā|hoa đào
+餐桌|cān zhuō|bàn ăn
+德国人|dé guó rén|người Đức
+跨文化|kuà wén huà|liên văn hóa
+第一轮|dì yī lún|vòng một
+不甘心|bù gān xīn|không cam lòng
+公务员|gōng wù yuán|công chức
+心服口服|xīn fú kǒu fú|tâm phục khẩu phục
+倒数|dào shǔ|đếm ngược; tính từ dưới lên
+还清|huán qīng|trả hết (nợ)
+饼|bǐng|bánh
+写信|xiě xìn|viết thư
+庆功|qìng gōng|mừng công
+宴|yàn|tiệc
+蓝天|lán tiān|trời xanh
+餐具|cān jù|bộ đồ ăn
+且|qiě|hãy tạm; hơn nữa
+无关|wú guān|không liên quan
+染|rǎn|nhuộm; lây
+主业|zhǔ yè|nghề chính
+拜|bài|lạy, vái; thăm
+徒弟|tú dì|học trò, đồ đệ
+放得下|fàng de xià|buông được; để vừa
+摸鱼|mō yú|lười việc, làm việc riêng trong giờ
+爽|shuǎng|sướng, đã
+丢掉|diū diào|vứt đi, đánh mất
+谎话|huǎng huà|lời nói dối
+练习本|liàn xí běn|vở bài tập
+一年半|yì nián bàn|một năm rưỡi
+躬|gōng|cúi người (鞠了一躬: cúi chào một cái)
+槽|cáo|máng, rãnh; (吐槽) than phiền, cà khịa
+教授|jiào shòu|giáo sư
+允许|yǔn xǔ|cho phép
+令|lìng|khiến, làm cho
+姓名|xìng míng|họ tên
+区分|qū fēn|phân biệt
+粉|fěn|bột; bún, phở
+龙|lóng|con rồng
+体重|tǐ zhòng|cân nặng, trọng lượng cơ thể
+外公|wài gōng|ông ngoại
+姐妹|jiě mèi|chị em gái
+问候|wèn hòu|hỏi thăm
+基本上|jī běn shàng|về cơ bản, nhìn chung
+成长|chéng zhǎng|trưởng thành, lớn lên
+彻底|chè dǐ|triệt để, hoàn toàn
+健身|jiàn shēn|tập thể dục, rèn luyện sức khỏe, tập thể hình
+缓解|huǎn jiě|giảm bớt, làm dịu
+全程|quán chéng|toàn bộ chặng đường
+收藏|shōu cáng|sưu tầm, thu thập
+足球|zú qiú|bóng đá
+球场|qiú chǎng|sân bóng
+看不起|kàn bu qǐ|coi thường
+装饰|zhuāng shì|trang trí
+帅|shuài|đẹp trai, phong độ
+篮球|lán qiú|bóng rổ
+月亮|yuè liang|mặt trăng
+麦克风|mài kè fēng|micro
+梦|mèng|giấc mơ
+今后|jīn hòu|từ nay về sau, sau này
+立刻|lì kè|ngay lập tức
+播放|bō fàng|phát (chương trình), phát sóng; mở, chiếu (video, nhạc)
+有效|yǒu xiào|có hiệu lực, có hiệu quả
+回信|huí xìn|hồi âm, trả lời thư; Thư trả lời
+传染|chuán rǎn|lây nhiễm
+舅舅|jiù jiu|cậu (anh em trai của mẹ)
+科|kē|khoa
+睁|zhēng|mở (mắt)
+接待|jiē dài|tiếp đón
+捂|wǔ|bịt, che kín
+汗|hàn|mồ hôi
+甩|shuǎi|vung, quăng; bỏ rơi
+符合|fú hé|phù hợp với
+购买|gòu mǎi|mua, mua sắm
+饮料|yǐn liào|đồ uống
+烤鸭|kǎo yā|vịt quay
+家常|jiā cháng|việc thường ngày
+渴|kě|khát
+鼻子|bí zi|mũi
+时髦|shí máo|mốt, thời thượng
+风格|fēng gé|phong cách
+窗帘|chuāng lián|rèm cửa
+恢复|huī fù|hồi phục, khôi phục
+加入|jiā rù|gia nhập, tham gia; thêm vào
+牙膏|yá gāo|kem đánh răng
+蔬菜|shū cài|rau
+性|xìng|tính (hậu tố, vd 重要性 tính quan trọng); tính cách, bản tính; giới tính
+统一|tǒng yī|thống nhất
+空间|kōng jiān|không gian
+萝卜|luó bo|cây củ cải, củ cải
+动物|dòng wù|động vật
+黄瓜|huáng gua|dưa chuột
+丁|dīng|đinh (thứ tư); hạt lựu (thái)
+硬|yìng|cứng
+候|hòu|chờ; lúc
+弯|wān|cong; khúc quanh
+指导|zhǐ dǎo|chỉ đạo, hướng dẫn
+季|jì|mùa
+阴|yīn|trời râm
+手套|shǒu tào|găng tay
+气温|qì wēn|nhiệt độ không khí
+伸|shēn|duỗi, vươn
+傍晚|bàng wǎn|chập tối, chiều tối
+晴|qíng|trời nắng
+出租|chū zū|cho thuê
+二手|èr shǒu|đã qua sử dụng, second-hand
+护士|hù shi|Y tá
+眼|yǎn|mắt; cái liếc nhìn
+老实|lǎo shi|thật thà
+清清楚楚|qīng qīng chu chǔ|rõ ràng, rõ mồn một
+公共|gōng gòng|công cộng, chung
+自从|zì cóng|từ khi
+眼里|yǎn lǐ|trong mắt
+勤劳|qín láo|cần cù
+轮|lún|đến lượt, luân phiên
+窄|zhǎi|hẹp
+建筑|jiàn zhù|kiến trúc, công trình
+人民|rén mín|nhân dân
+布|bù|vải
+底下|dǐ xia|bên dưới, phía dưới
+道路|dào lù|đường, con đường, đường sá
+等候|děng hòu|chờ đợi
+咱|zán|chúng ta, chúng mình
+可爱|kě ài|đáng yêu
+尾巴|wěi ba|cái đuôi
+电影院|diàn yǐng yuàn|rạp chiếu phim
+行李箱|xíng li xiāng|va li
+弱|ruò|yếu
+爱心|ài xīn|lòng nhân ái, tấm lòng yêu thương
+共享单车|gòng xiǎng dān chē|xe đạp công cộng (quét mã thuê)
+拥挤|yōng jǐ|chen chúc, đông đúc
+乘|chéng|đi, ngồi (tàu, xe, máy bay); tận dụng, nhân (cơ hội)
+购|gòu|mua
+南京|nán jīng|nam Kinh
+田野|tián yě|đồng ruộng
+兄弟|xiōng dì|Anh em
+打印|dǎ yìn|in (tài liệu)
+答|dá|trả lời, đáp
+补偿|bǔ cháng|đền bù, bổ khuyết
+必需|bì xū|cần thiết (phải có)
+开机|kāi jī|bật máy
+起飞|qǐ fēi|cất cánh
+插|chā|cắm, cài
+购物|gòu wù|mua sắm
+网站|wǎng zhàn|trang web
+豪华|háo huá|xa hoa, sang trọng
+特色|tè sè|đặc sắc, nét đặc trưng
+健身房|jiàn shēn fáng|phòng tập gym, phòng thể hình
+长城|cháng chéng|Vạn Lý Trường Thành
+景色|jǐng sè|cảnh sắc, phong cảnh
+背包|bēi bāo|ba lô, túi đeo lưng
+吐|tǔ / tù|tǔ: nhổ; tù: nôn
+服从|fú cóng|phục tùng, tuân theo
+岛|dǎo|hòn đảo
+雷|léi|sấm
+雾|wù|sương mù
+著名|zhù míng|nổi tiếng
+即|jí|tức là, chính là; ngay
+复制|fù zhì|sao chép
+横|héng|ngang
+故宫|gù gōng|cố Cung (Bắc Kinh)
+古代|gǔ dài|cổ đại, thời xưa
+皇帝|huáng dì|hoàng đế
+好运|hǎo yùn|vận may
+查询|chá xún|tìm kiếm, tra cứu
+运输|yùn shū|vận chuyển
+木|mù|gỗ, cây
+零钱|líng qián|tiền lẻ
+社区|shè qū|phường xã, khu vực, phố
+资金|zī jīn|vốn, tiền vốn
+被动|bèi dòng|bị động
+积累|jī lěi|tích lũy
+伙伴|huǒ bàn|bạn đồng hành, đối tác
+以外|yǐ wài|ngoài ra, ngoài
+微笑|wēi xiào|mỉm cười
+结束|jié shù|kết thúc
+是否|shì fǒu|có… hay không
+能否|néng fǒu|có thể… hay không
+发表|fā biǎo|đăng, công bố
+无所谓|wú suǒ wèi|không quan tâm, sao cũng được
+洗手间|xǐ shǒu jiān|nhà vệ sinh
+果汁|guǒ zhī|nước ép trái cây
+感激|gǎn jī|cảm kích, biết ơn
+牛肉粉|niú ròu fěn|phở bò
+梨|lí|quả lê
+脖子|bó zi|cổ
+纪念|jì niàn|kỷ niệm
+束|shù|bó (hoa)
+活跃|huó yuè|sôi nổi, năng động
+咬|yǎo|cắn
+迟|chí|muộn, trễ, chậm
+直到|zhí dào|mãi đến khi
+遇见|yù jiàn|gặp, tình cờ gặp
+搞|gǎo|làm
+递|dì|đưa, chuyển
+和平|hé píng|hòa bình
+电视剧|diàn shì jù|phim truyền hình
+低落|dī luò|sa sút, chán nản (tâm trạng)
+血|xiě / xuè|máu
+表扬|biǎo yáng|khen ngợi, biểu dương
+粗心|cū xīn|cẩu thả, sơ ý
+发音|fā yīn|phát âm
+幽默|yōu mò|hài hước
+无聊|wú liáo|buồn chán, vô vị
+酒吧|jiǔ bā|quán bar
+出席|chū xí|có mặt, dự (họp)
+停车场|tíng chē chǎng|bãi đỗ xe
+前后|qián hòu|trước sau; khoảng (thời gian); từ đầu đến cuối
+交警|jiāo jǐng|cảnh sát giao thông
+电动车|diàn dòng chē|xe điện (xe đạp điện, xe máy điện, ô tô điện)
+印象|yìn xiàng|ấn tượng
+美好|měi hǎo|tốt đẹp, tươi đẹp
+记忆|jì yì|trí nhớ, ký ức
+出国|chū guó|ra nước ngoài
+形容|xíng róng|hình dung, miêu tả
+石头|shí tou|hòn đá
+景|jǐng|cảnh
+刺激|cì jī|kích thích, kích động
+不安|bù ān|bất an
+克服|kè fú|khắc phục
+志愿者|zhì yuàn zhě|tình nguyện viên
+将来|jiāng lái|tương lai
+之后|zhī hòu|sau khi, sau đó
+全面|quán miàn|toàn diện
+欣赏|xīn shǎng|thưởng thức, ngắm nhìn
+确定|què dìng|xác định, chắc chắn
+理论|lǐ lùn|lý luận, lý thuyết
+综合|zōng hé|tổng hợp
+矮|ǎi|thấp
+高速公路|gāo sù gōng lù|đường cao tốc
+关闭|guān bì|đóng cửa, tắt
+时刻|shí kè|thời khắc; luôn luôn
+评价|píng jià|đánh giá
+亲爱|qīn ài|thân yêu
+对于|duì yú|đối với
+产生|chǎn shēng|sinh ra, nảy sinh, xuất hiện; tạo ra, gây ra
+缺少|quē shǎo|thiếu
+冰激凌|bīng jī líng|kem
+绝对|jué duì|tuyệt đối
+温柔|wēn róu|dịu dàng
+跟踪|gēn zōng|theo dõi, theo sát
+正式|zhèng shì|chính thức, trang trọng
+实际|shí jì|thực tế
+诚实|chéng shí|thật thà, trung thực
+背|bēi / bèi|bēi: đeo, cõng; bèi: lưng, học thuộc
+一生|yì shēng|một đời, cả đời
+子|zǐ|con; (hậu tố danh từ)
+老婆|lǎo po|vợ (khẩu ngữ)
+夫妻|fū qī|vợ chồng
+压|yā|đè, ép, nén; kìm chế, áp chế
+加快|jiā kuài|đẩy nhanh, tăng tốc
+伤害|shāng hài|làm tổn thương, gây hại
+私人|sī rén|tư nhân, riêng tư
+光荣|guāng róng|vẻ vang
+休假|xiū jià|nghỉ phép
+另|lìng|khác; Riêng, khác
+中心|zhōng xīn|trung tâm
+李经理|lǐ jīng lǐ|giám đốc Lý
+粮食|liáng shi|lương thực
+学费|xué fèi|học phí
+比例|bǐ lì|tỉ lệ
+女生|nǚ shēng|nữ sinh
+馒头|mán tou|bánh bao chay, màn thầu
+寒假|hán jià|kỳ nghỉ đông
+决心|jué xīn|quyết tâm
+轻易|qīng yì|dễ dàng; tùy tiện
+纪录|jì lù|kỷ lục
+奖金|jiǎng jīn|tiền thưởng
+呆|dāi|ngẩn ra; ở lại
+作文|zuò wén|viết văn, làm văn; Bài văn, bài tập làm văn
+日记|rì jì|Nhật ký
+支|zhī|cây, chiếc (bút); chi nhánh
+教练|jiào liàn|huấn luyện viên
+动作|dòng zuò|động tác
+胜利|shèng lì|thắng lợi
+街道|jiē dào|đường phố
+开花|kāi huā|nở hoa
+青春|qīng chūn|tuổi thanh xuân
+则|zé|thì (văn viết)
+害羞|hài xiū|xấu hổ, ngại ngùng
+应|yīng / yìng|yīng: nên; yìng: đáp lại
+书包|shū bāo|cặp sách
+观众|guān zhòng|khán giả
+高考|gāo kǎo|kỳ thi đại học (thi tuyển sinh đại học)
+走神|zǒu shén|lơ đãng, mất tập trung
+善良|shàn liáng|lương thiện, tốt bụng
+校园|xiào yuán|khuôn viên trường
+老虎|lǎo hǔ|con hổ
+撕|sī|xé
+出版|chū bǎn|xuất bản
+实|shí|thật
+男孩儿|nán hái er|con trai (nhỏ)
+重视|zhòng shì|coi trọng
+熊|xióng|con gấu
+降价|jiàng jià|giảm giá, hạ giá
+重复|chóng fù|lặp lại
+双方|shuāng fāng|hai bên
+吸|xī|hút, hít; hấp thụ
+下降|xià jiàng|hạ xuống, giảm xuống, sụt giảm
+头盔|tóu kuī|mũ bảo hiểm
+运动|yùn dòng|vận động, thể thao
+巨大|jù dà|to lớn
+打扮|dǎ ban|trang điểm, ăn diện
+蹲|dūn|ngồi xổm
+母亲|mǔ qin|mẹ, người mẹ
+作者|zuò zhě|tác giả
+男|nán|nam
+修改|xiū gǎi|sửa đổi
+友好|yǒu hǎo|thân thiện, hữu hảo
+力量|lì liang|sức mạnh
+怀疑|huái yí|nghi ngờ
+信心|xìn xīn|lòng tin, tự tin
+特殊|tè shū|đặc thù, đặc biệt
+费用|fèi yòng|chi phí, phí tổn
+看望|kàn wàng|thăm
+上网|shàng wǎng|lên mạng
+杀|shā|giết
+演|yǎn|diễn, biểu diễn, đóng (vai)
+糊涂|hú tu|hồ đồ, lú lẫn
+物|wù|vật, đồ
+儿童|ér tóng|trẻ em, nhi đồng
+简直|jiǎn zhí|quả thực, đúng là
+打印机|dǎ yìn jī|máy in
+经典|jīng diǎn|kinh điển
+底|dǐ|đáy
+发抖|fā dǒu|run rẩy
+设计师|shè jì shī|nhà thiết kế
+手术|shǒu shù|phẫu thuật
+丰富|fēng fù|phong phú
+男朋友|nán péng you|bạn trai
+妇女|fù nǚ|phụ nữ
+总共|zǒng gòng|tổng cộng
+主持|zhǔ chí|chủ trì, dẫn chương trình
+宿舍|sù shè|ký túc xá
+常见|cháng jiàn|thường gặp
+冷淡|lěng dàn|lạnh nhạt, thờ ơ
+准确|zhǔn què|chính xác
+曲子|qǔ zi|bản nhạc
+支付|zhī fù|chi trả, thanh toán
+合格|hé gé|đạt tiêu chuẩn
+人员|rén yuán|nhân viên, nhân sự
+画家|huà jiā|họa sĩ
+深刻|shēn kè|sâu sắc
+忽视|hū shì|xem nhẹ, lơ là
+成熟|chéng shú|chín; trưởng thành
+句子|jù zi|câu
+节|jié|tiết (học)
+传播|chuán bō|truyền bá, lan truyền
+念|niàn|đọc; nhớ
+祖先|zǔ xiān|tổ tiên
+灵魂|líng hún|linh hồn, tâm hồn
+节日|jié rì|ngày lễ
+农业|nóng yè|nông nghiệp
+抓|zhuā|bắt, nắm, tóm
+老鼠|lǎo shǔ|con chuột
+熊猫|xióng māo|gấu trúc
+除夕|chú xī|đêm giao thừa
+内部|nèi bù|bên trong, nội bộ
+客|kè|khách
+赶快|gǎn kuài|mau, nhanh lên, ngay lập tức
+笨|bèn|ngốc, vụng về
+职位|zhí wèi|chức vụ
+笔试|bǐ shì|thi viết
+敌人|dí rén|kẻ thù
+祝贺|zhù hè|chúc mừng
+赢得|yíng dé|giành được, đạt được
+硕士|shuò shì|thạc sĩ
+整齐|zhěng qí|ngay ngắn, gọn gàng
+分辨|fēn biàn|phân biệt
+实验|shí yàn|thí nghiệm
+发挥|fā huī|phát huy
+关机|guān jī|tắt máy
+摔倒|shuāi dǎo|ngã, té
+获得|huò dé|đạt được, giành được
+等待|děng dài|chờ đợi
+同样|tóng yàng|giống như vậy
+任何|rèn hé|bất kỳ
+便|biàn / pián|biàn: liền, thì; tiện; pián: (便宜) rẻ
+亿|yì|trăm triệu
+政府|zhèng fǔ|chính phủ
+老百姓|lǎo bǎi xìng|dân thường
+珍珠|zhēn zhū|ngọc trai, trân châu
+银|yín|bạc
+餐|cān|bữa ăn
+树林|shù lín|rừng cây, khu rừng nhỏ
+渔网|yú wǎng|lưới đánh cá
+管理|guǎn lǐ|quản lý
+当代|dāng dài|đương đại
+时期|shí qī|thời kỳ
+创造|chuàng zào|sáng tạo, tạo ra
+难题|nán tí|câu hỏi khó, vấn đề nan giải
+意义|yì yì|ý nghĩa
+报纸|bào zhǐ|báo
+物质|wù zhì|vật chất
+宣传|xuān chuán|tuyên truyền, quảng bá
+扣子|kòu zi|cúc áo
+发言|fā yán|phát biểu
+平等|píng děng|bình đẳng
+女|nǚ|nữ
+假设|jiǎ shè|giả sử, giả thiết
+病人|bìng rén|bệnh nhân
+纸巾|zhǐ jīn|khăn giấy
+宣布|xuān bù|tuyên bố
+疑问|yí wèn|nghi vấn, thắc mắc
+胡说|hú shuō|nói bậy
+痛苦|tòng kǔ|đau khổ
+八成|bā chéng|hầu như, chắc chắn
+基础|jī chǔ|nền tảng, cơ sở
+思维|sī wéi|tư duy; suy nghĩ
+耳熟|ěr shú|nghe quen tai
+人士|rén shì|nhân sĩ, người (giới nào đó)
+社交恐惧症|shè jiāo kǒng jù zhèng|chứng sợ giao tiếp
+第一眼|dì yī yǎn|cái nhìn đầu tiên
+英文|yīng wén|tiếng Anh
+听清|tīng qīng|nghe rõ
+浩大|hào dà|to lớn
+展会|zhǎn huì|hội chợ, triển lãm
+进出口|jìn chū kǒu|xuất nhập khẩu
+便饭|biàn fàn|bữa cơm thường
+开朗|kāi lǎng|cởi mở, vui vẻ
+咖啡机|kā fēi jī|máy pha cà phê
+绰号|chuò hào|biệt danh
+资深|zī shēn|thâm niên, kỳ cựu
+大海|dà hǎi|biển cả
+对应|duì yìng|tương ứng
+上进心|shàng jìn xīn|chí tiến thủ
+北京大学|běi jīng dà xué|Đại học Bắc Kinh
+各种各样|gè zhǒng gè yàng|đủ loại
+洪亮|hóng liàng|vang, sang sảng
+会议室|huì yì shì|phòng họp
+同龄人|tóng líng rén|người cùng tuổi
+籍贯|jí guàn|quê quán
+国人|guó rén|người trong nước
+近海|jìn hǎi|gần biển
+长知识|zhǎng zhī shi|mở mang kiến thức
+小妹妹|xiǎo mèi mei|em gái nhỏ
+数词|shù cí|số từ
+无权|wú quán|không có quyền
+海风|hǎi fēng|gió biển
+喜糖|xǐ táng|kẹo cưới
+姥爷|lǎo ye|ông ngoại
+远房|yuǎn fáng|(họ hàng) xa
+小姨|xiǎo yí|dì út
+堂|táng|nhà, sảnh; tiết (lượng từ); anh em họ nội
+那阵子|nà zhèn zi|dạo đó
+模子|mú zi|khuôn
+别扭|biè niu|khó chịu, gượng gạo
+转头|zhuǎn tóu|quay đầu
+一年到头|yì nián dào tóu|quanh năm
+靠得住|kào de zhù|đáng tin
+小两口|xiǎo liǎng kǒu|đôi vợ chồng trẻ
+老人家|lǎo rén jiā|cụ, người già (kính trọng)
+姨|yí|dì
+心思|xīn si|tâm tư, ý nghĩ
+反过来|fǎn guò lái|ngược lại
+老爷子|lǎo ye zi|ông cụ
+转达|zhuǎn dá|chuyển lời
+令尊令堂|lìng zūn lìng táng|bố mẹ của anh/chị (kính trọng)
+种花|zhòng huā|trồng hoa
+顾不上|gù bú shàng|không lo xuể, không kịp để ý
+眼圈|yǎn quān|quầng mắt, vành mắt
+直属|zhí shǔ|trực thuộc, trực tiếp
+汇报|huì bào|báo cáo
+福利|fú lì|phúc lợi
+主管|zhǔ guǎn|người phụ trách, quản lý
+辞退|cí tuì|cho thôi việc
+团团转|tuán tuán zhuàn|cuống cuồng, bận tối mắt
+送货|sòng huò|giao hàng
+风光|fēng guāng|phong cảnh; vẻ vang
+华南|huá nán|Hoa Nam
+龙虾|lóng xiā|tôm hùm
+社保|shè bǎo|bảo hiểm xã hội
+工作流程|gōng zuò liú chéng|quy trình làm việc
+繁忙|fán máng|bận rộn
+老子|lǎo zi|ông đây; Lão Tử
+补贴|bǔ tiē|trợ cấp
+离合词|lí hé cí|từ li hợp
+跳过|tiào guò|bỏ qua
+打杂的|dǎ zá de|người làm việc vặt
+不是滋味|bú shì zī wèi|khó chịu trong lòng
+大批|dà pī|hàng loạt
+留意|liú yì|để ý
+招来|zhāo lái|gọi đến, chuốc lấy
+本钱|běn qián|vốn
+考勤|kǎo qín|chấm công
+离职|lí zhí|nghỉ việc
+皱眉|zhòu méi|nhíu mày
+物价|wù jià|vật giá
+薪|xīn|lương
+播客|bō kè|podcast
+宅男|zhái nán|trai thích ở nhà
+宅女|zhái nǚ|gái thích ở nhà
+小白|xiǎo bái|người mới, chưa biết gì
+乐器|yuè qì|nhạc cụ
+天生|tiān shēng|bẩm sinh
+邮票|yóu piào|tem
+烧钱|shāo qián|đốt tiền, tốn kém
+饶|ráo|tha; thêm cho
+养花|yǎng huā|trồng hoa
+满满|mǎn mǎn|đầy ắp
+跑步机|pǎo bù jī|máy chạy bộ
+真爱|zhēn ài|tình yêu đích thực
+浓厚|nóng hòu|đậm, sâu đậm
+抵抗力|dǐ kàng lì|sức đề kháng
+精通|jīng tōng|thông thạo
+面粉|miàn fěn|bột mì
+友人|yǒu rén|bạn bè
+副歌|fù gē|điệp khúc
+跑调|pǎo diào|lạc điệu
+息|xī|nghỉ; hơi thở, tin tức
+倒时差|dǎo shí chā|điều chỉnh lệch múi giờ
+用品|yòng pǐn|đồ dùng
+洗脸|xǐ liǎn|rửa mặt
+午觉|wǔ jiào|giấc trưa
+眯|mī|chợp mắt; nheo mắt
+一清二楚|yì qīng èr chǔ|rõ ràng rành mạch
+静音|jìng yīn|tắt tiếng
+天哪|tiān na|trời ơi
+祖宗|zǔ zong|tổ tiên, ông tổ
+摘下|zhāi xià|hái xuống, tháo xuống
+抽时间|chōu shí jiān|dành thời gian
+排满|pái mǎn|kín lịch
+环|huán|vòng
+天使|tiān shǐ|thiên thần
+爆米花|bào mǐ huā|bỏng ngô
+堵死|dǔ sǐ|tắc cứng
+脚不沾地|jiǎo bù zhān dì|bận không kịp thở (chân không chạm đất)
+及|jí|và; kịp
+星期四|xīng qī sì|thứ năm
+睡过头|shuì guò tóu|ngủ quên
+终点站|zhōng diǎn zhàn|ga cuối
+自带|zì dài|tự mang theo
+运动鞋|yùn dòng xié|giày thể thao
+补给|bǔ jǐ|tiếp tế
+利索|lì suo|nhanh nhẹn, gọn gàng
+喉咙|hóu lóng|cổ họng
+咽喉|yān hóu|yết hầu, họng
+高烧|gāo shāo|sốt cao
+恶心|ě xin|buồn nôn; ghê tởm
+事假|shì jià|nghỉ việc riêng
+伤口|shāng kǒu|vết thương
+咽|yàn / yān|yàn: nuốt; yān: họng
+颈椎|jǐng zhuī|đốt sống cổ
+尿酸|niào suān|axit uric
+脂肪肝|zhī fáng gān|gan nhiễm mỡ
+吓坏|xià huài|sợ hết hồn
+打太极|dǎ tài jí|tập thái cực; đùn đẩy khéo
+炸鸡|zhá jī|gà rán
+腹部|fù bù|vùng bụng
+疼痛|téng tòng|đau đớn
+疼死|téng sǐ|đau chết đi được
+针扎|zhēn zhā|kim châm
+部位|bù wèi|bộ phận, chỗ
+主谓|zhǔ wèi|chủ vị
+谓语|wèi yǔ|vị ngữ
+腿脚|tuǐ jiǎo|chân cẳng, việc đi lại
+万寿无疆|wàn shòu wú jiāng|vạn thọ vô cương
+盯|dīng|nhìn chằm chằm
+量体温|liáng tǐ wēn|đo nhiệt độ
+懒得|lǎn de|lười, chẳng buồn
+二话没说|èr huà méi shuō|không nói hai lời
+白粥|bái zhōu|cháo trắng
+坏东西|huài dōng xi|đồ hỏng; đồ xấu xa
+右下|yòu xià|phía dưới bên phải
+腹|fù|bụng
+阑尾炎|lán wěi yán|viêm ruột thừa
+月球|yuè qiú|mặt trăng
+先走一步|xiān zǒu yí bù|về trước, đi trước một bước
+消食|xiāo shí|cho tiêu cơm
+未|wèi|chưa
+甚是|shèn shì|rất là (văn viết)
+自责|zì zé|tự trách
+够得着|gòu de zháo|với tới được
+出声|chū shēng|lên tiếng, phát ra tiếng
+开除|kāi chú|đuổi việc, đuổi học
+全城|quán chéng|cả thành phố
+妆|zhuāng|lớp trang điểm
+笨蛋|bèn dàn|đồ ngốc
+特|tè|rất, đặc biệt
+重口味|zhòng kǒu wèi|khẩu vị đậm
+担担面|dàn dàn miàn|mì Đam Đam
+饭菜|fàn cài|cơm canh, thức ăn
+搞错|gǎo cuò|nhầm
+欢迎光临|huān yíng guāng lín|kính chào quý khách
+炒蛋|chǎo dàn|trứng xào
+宫保鸡丁|gōng bǎo jī dīng|gà xào Cung Bảo
+到齐|dào qí|đến đủ
+账单|zhàng dān|hóa đơn
+鱼片|yú piàn|cá lát
+人均|rén jūn|bình quân đầu người
+避开|bì kāi|tránh
+屏风|píng fēng|bình phong
+隔开|gé kāi|ngăn ra
+茶水|chá shuǐ|nước trà
+甜品|tián pǐn|đồ ngọt, tráng miệng
+美式|měi shì|Americano; kiểu Mỹ
+沏茶|qī chá|pha trà
+中药|zhōng yào|thuốc bắc
+涩|sè|chát
+普洱茶|pǔ ěr chá|trà Phổ Nhĩ
+细细|xì xì|kỹ càng, mảnh
+燕麦|yàn mài|yến mạch
+奶|nǎi|sữa
+回味|huí wèi|dư vị, hồi tưởng
+红枣|hóng zǎo|táo đỏ
+功夫茶|gōng fu chá|trà công phu
+咽下|yàn xià|nuốt xuống
+嗓子眼儿|sǎng zi yǎn er|cổ họng
+香气|xiāng qì|mùi thơm
+扑鼻|pū bí|(mùi) xộc vào mũi
+回味无穷|huí wèi wú qióng|dư vị khó quên
+看不惯|kàn bú guàn|không vừa mắt
+凳子|dèng zi|ghế đẩu
+茶具|chá jù|bộ đồ trà
+有学问|yǒu xué wèn|có học vấn; có nhiều điều để học
+茶杯|chá bēi|chén trà
+铁观音|tiě guān yīn|trà Thiết Quan Âm
+产|chǎn|sản xuất; sinh
+太原|tài yuán|Thái Nguyên (Sơn Tây)
+中号|zhōng hào|cỡ vừa
+西装|xī zhuāng|âu phục
+条纹|tiáo wén|kẻ sọc
+艳|yàn|sặc sỡ
+同款|tóng kuǎn|cùng mẫu
+色|sè|màu
+搭配|dā pèi|phối hợp, phối đồ
+永不|yǒng bù|không bao giờ
+拔|bá|nhổ
+剁|duò|băm, chặt
+长度|cháng dù|chiều dài
+缩|suō|co lại
+机洗|jī xǐ|giặt máy
+一身|yì shēn|một bộ (quần áo); đầy người
+配件|pèi jiàn|phụ kiện
+得体|dé tǐ|đúng mực, phù hợp
+戴上|dài shàng|đeo vào, đội vào
+挨|āi / ái|āi: sát, kề; ái: bị, chịu
+不正确|bú zhèng què|không đúng
+实物|shí wù|vật thật
+双十一|shuāng shí yī|ngày hội mua sắm 11/11
+柜子|guì zi|cái tủ
+有气质|yǒu qì zhì|có khí chất
+生鲜|shēng xiān|đồ tươi sống
+收银员|shōu yín yuán|thu ngân
+自助餐|zì zhù cān|buffet
+过冬|guò dōng|qua mùa đông
+小袋|xiǎo dài|túi nhỏ
+会员卡|huì yuán kǎ|thẻ thành viên
+卷纸|juǎn zhǐ|giấy cuộn
+一口价|yì kǒu jià|giá chốt
+划痕|huá hén|vết xước
+真丝|zhēn sī|lụa tơ tằm
+手感|shǒu gǎn|cảm giác khi sờ
+诀窍|jué qiào|bí quyết
+偏高|piān gāo|hơi cao
+抹零|mǒ líng|bớt số lẻ
+爽快|shuǎng kuài|thẳng thắn, dứt khoát; sảng khoái
+尖|jiān|nhọn; thính, tinh
+不止|bù zhǐ|không chỉ
+生意兴隆|shēng yi xīng lóng|buôn may bán đắt
+大饭店|dà fàn diàn|khách sạn, nhà hàng lớn
+不厌|bú yàn|không chán
+百听不厌|bǎi tīng bú yàn|nghe trăm lần không chán
+凉菜|liáng cài|món nguội
+冰淇淋|bīng qí lín|kem
+红烧|hóng shāo|kho tàu, om xì dầu
+论|lùn|bàn về; tính theo
+油条|yóu tiáo|quẩy
+皮|pí|da, vỏ; nghịch
+介于|jiè yú|nằm giữa
+榴莲|liú lián|sầu riêng
+有所|yǒu suǒ|có phần
+八九不离十|bā jiǔ bù lí shí|gần đúng, tám chín phần mười
+腥|xīng|tanh
+色香味俱全|sè xiāng wèi jù quán|đủ cả sắc, hương, vị
+煎蛋|jiān dàn|trứng rán
+肝|gān|gan
+酱|jiàng|tương, sốt
+臭臭|chòu chòu|hôi hôi
+清爽|qīng shuǎng|thanh mát, gọn gàng
+酸甜|suān tián|chua ngọt
+刁|diāo|kén chọn; xảo quyệt
+猪肉|zhū ròu|thịt lợn
+木耳|mù ěr|mộc nhĩ
+粉丝|fěn sī|miến; người hâm mộ
+口福|kǒu fú|có lộc ăn
+方子|fāng zi|đơn thuốc, công thức
+油盐酱醋|yóu yán jiàng cù|dầu muối tương giấm
+金黄|jīn huáng|vàng ruộm
+放水|fàng shuǐ|cho nước; nhường (thi đấu)
+汤汁|tāng zhī|nước dùng, nước sốt
+盖上|gài shàng|đậy lại
+焖|mèn|om, hầm
+洗手|xǐ shǒu|rửa tay
+端菜|duān cài|bưng món
+出汁|chū zhī|ra nước
+锅底|guō dǐ|nước lẩu; đáy nồi
+端上|duān shàng|bưng lên
+恩人|ēn rén|ân nhân
+厨艺|chú yì|tài nấu nướng
+焦香|jiāo xiāng|thơm cháy cạnh
+匀|yún|đều
+剩饭|shèng fàn|cơm thừa
+独家|dú jiā|độc quyền
+黑椒|hēi jiāo|tiêu đen
+刀工|dāo gōng|kỹ thuật dao thớt
+指头|zhǐ tou|ngón tay
+冒烟|mào yān|bốc khói
+负|fù|âm; vác, chịu; thua
+升温|shēng wēn|tăng nhiệt
+回暖|huí nuǎn|ấm trở lại
+加湿器|jiā shī qì|máy tạo ẩm
+预警|yù jǐng|cảnh báo sớm
+淹|yān|ngập
+打伞|dǎ sǎn|che ô
+吹风|chuī fēng|hóng gió; sấy
+冻死|dòng sǐ|rét chết đi được
+一年四季|yì nián sì jì|quanh năm bốn mùa
+分明|fēn míng|rõ ràng
+几乎不|jī hū bù|hầu như không
+旱季|hàn jì|mùa khô
+雨季|yǔ jì|mùa mưa
+梅雨|méi yǔ|mưa dầm (đầu hè)
+花粉过敏|huā fěn guò mǐn|dị ứng phấn hoa
+短袖|duǎn xiù|áo cộc tay
+围|wéi|vây, quấn quanh
+潮|cháo|ẩm; thủy triều; hợp mốt
+静电|jìng diàn|tĩnh điện
+昆明|kūn míng|Côn Minh
+骤降|zhòu jiàng|giảm đột ngột
+寒风刺骨|hán fēng cì gǔ|gió rét cắt da
+近期|jìn qī|thời gian gần đây
+保暖|bǎo nuǎn|giữ ấm
+没法儿|méi fǎ er|không có cách nào
+戴帽子|dài mào zi|đội mũ
+二月|èr yuè|tháng hai
+下毛毛雨|xià máo mao yǔ|mưa phùn
+防水|fáng shuǐ|chống nước
+湖边|hú biān|bờ hồ
+停航|tíng háng|ngừng tàu, ngừng bay
+上船|shàng chuán|lên thuyền
+房客|fáng kè|khách thuê
+漆|qī|sơn
+麻雀|má què|chim sẻ
+虽|suī|tuy
+五脏|wǔ zàng|ngũ tạng
+俱全|jù quán|đầy đủ cả
+阴天|yīn tiān|trời râm
+晴天|qíng tiān|trời nắng
+传来|chuán lái|truyền đến
+主持人|zhǔ chí rén|người dẫn chương trình
+有一套|yǒu yí tào|có nghề, có cách hay
+钉子|dīng zi|cái đinh
+居所|jū suǒ|nơi ở
+雅致|yǎ zhì|trang nhã
+品位|pǐn wèi|gu thẩm mỹ
+金|jīn|vàng; Kim (họ)
+制冷|zhì lěng|làm lạnh
+滴水|dī shuǐ|nhỏ giọt
+怎么搞的|zěn me gǎo de|làm ăn kiểu gì thế
+游泳池|yóu yǒng chí|bể bơi
+裂|liè|nứt
+总开关|zǒng kāi guān|công tắc tổng, van tổng
+开关|kāi guān|công tắc
+水槽|shuǐ cáo|bồn rửa
+基金|jī jīn|quỹ
+远亲不如近邻|yuǎn qīn bù rú jìn lín|bán anh em xa mua láng giềng gần
+顺手|shùn shǒu|tiện tay
+保姆|bǎo mǔ|người giúp việc
+三个和尚没水喝|sān gè hé shàng méi shuǐ hē|ba nhà sư không có nước uống (cha chung không ai khóc)
+床单|chuáng dān|ga giường
+洗洁精|xǐ jié jīng|nước rửa bát
+惩罚|chéng fá|trừng phạt
+皱|zhòu|nhăn
+井井有条|jǐng jǐng yǒu tiáo|ngăn nắp đâu ra đấy
+弄脏|nòng zāng|làm bẩn
+滑倒|huá dǎo|trượt ngã
+几样|jǐ yàng|mấy thứ
+每周|měi zhōu|mỗi tuần
+管家|guǎn jiā|quản gia
+左转|zuǒ zhuǎn|rẽ trái
+丁字|dīng zì|hình chữ T (丁字路口: ngã ba)
+转角|zhuǎn jiǎo|góc rẽ
+弄堂|lòng táng|ngõ (Thượng Hải)
+标志性|biāo zhì xìng|mang tính biểu tượng
+德|dé|đức
+百度|bǎi dù|Baidu; tra Baidu
+绕圈子|rào quān zi|vòng vo
+东南西北|dōng nán xī běi|đông nam tây bắc
+右转|yòu zhuǎn|rẽ phải
+呜呜|wū wū|hu hu
+蹲下|dūn xià|ngồi xổm xuống
+旋转木马|xuán zhuǎn mù mǎ|vòng quay ngựa gỗ
+制服|zhì fú|đồng phục
+响起|xiǎng qǐ|vang lên
+滴滴|dī dī|Didi (ứng dụng gọi xe)
+峰|fēng|đỉnh, cao điểm
+大路|dà lù|đường lớn
+车费|chē fèi|tiền xe
+赶时间|gǎn shí jiān|vội
+拥堵|yōng dǔ|ùn tắc
+看着办|kàn zhe bàn|tự liệu mà làm
+售票处|shòu piào chù|chỗ bán vé
+病残|bìng cán|người ốm, tàn tật
+孕|yùn|mang thai
+专|zhuān|chuyên
+包夹|bāo jiā|kẹp hai bên
+环线|huán xiàn|tuyến vành đai
+苑|yuàn|vườn, khu (tên khu nhà)
+惠|huì|ưu đãi, ơn
+哥们儿|gē men er|anh em, chiến hữu
+长队|cháng duì|hàng dài
+强迫|qiǎng pò|ép buộc
+哼|hēng|hừ; ngân nga
+懂事|dǒng shì|hiểu chuyện
+年纪轻轻|nián jì qīng qīng|còn trẻ
+返|fǎn|trở về
+旺|wàng|đông khách, thịnh
+售完|shòu wán|bán hết
+大幅|dà fú|mức lớn, mạnh
+上涨|shàng zhǎng|tăng giá
+头等舱|tóu děng cāng|khoang hạng nhất
+市里|shì lǐ|trong thành phố
+手提|shǒu tí|xách tay
+到期|dào qī|hết hạn
+通道|tōng dào|lối đi
+携带|xié dài|mang theo
+易碎|yì suì|dễ vỡ
+手提包|shǒu tí bāo|túi xách
+座椅|zuò yǐ|ghế ngồi
+背调|bèi diào|kiểm tra lý lịch
+凭票入场|píng piào rù chǎng|vào cửa bằng vé
+因|yīn|vì; nguyên nhân
+安家|ān jiā|lập gia đình, an cư
+真空|zhēn kōng|chân không
+预定|yù dìng|đặt trước
+装满|zhuāng mǎn|chứa đầy
+寄存处|jì cún chù|chỗ gửi đồ
+好玩|hǎo wán|vui, thú vị
+无线|wú xiàn|không dây
+延|yán|kéo dài, hoãn
+优雅|yōu yǎ|thanh lịch
+鼻炎|bí yán|viêm mũi
+米粥|mǐ zhōu|cháo
+大堂|dà táng|sảnh lớn
+骗人|piàn rén|lừa người
+顶层|dǐng céng|tầng trên cùng
+如画|rú huà|đẹp như tranh
+高原|gāo yuán|cao nguyên
+泡脚|pào jiǎo|ngâm chân
+百倍|bǎi bèi|gấp trăm lần
+日落|rì luò|hoàng hôn
+海景|hǎi jǐng|cảnh biển
+潮水|cháo shuǐ|thủy triều
+国庆|guó qìng|Quốc khánh
+商业化|shāng yè huà|thương mại hóa
+秀丽|xiù lì|đẹp, thanh tú
+流连忘返|liú lián wàng fǎn|lưu luyến quên về
+木偶戏|mù ǒu xì|múa rối
+宁|níng|yên; Ninh
+下龙湾|xià lóng wān|vịnh Hạ Long
+田|tián|ruộng
+咖啡豆|kā fēi dòu|hạt cà phê
+江边|jiāng biān|bờ sông
+不知不觉|bù zhī bù jué|lúc nào không hay
+放晴|fàng qíng|trời hửng nắng
+揉|róu|dụi, xoa, nhào
+营业时间|yíng yè shí jiān|giờ mở cửa
+地陪|dì péi|hướng dẫn viên địa phương
+宋朝|sòng cháo|nhà Tống
+遗址|yí zhǐ|di chỉ
+宋|sòng|Tống (triều đại, họ)
+免票|miǎn piào|miễn vé
+闪光灯|shǎn guāng dēng|đèn flash
+渺小|miǎo xiǎo|nhỏ bé
+城墙|chéng qiáng|tường thành
+明朝|míng cháo|nhà Minh
+工匠|gōng jiàng|thợ thủ công
+城楼|chéng lóu|lầu thành
+团体|tuán tǐ|đoàn thể, nhóm
+气势宏伟|qì shì hóng wěi|khí thế hùng vĩ
+震撼|zhèn hàn|choáng ngợp, chấn động
+白跑一趟|bái pǎo yí tàng|mất công đi một chuyến
+千年|qiān nián|nghìn năm
+石碑|shí bēi|bia đá
+考中|kǎo zhòng|thi đỗ
+进士|jìn shì|tiến sĩ (thời xưa)
+会安|huì ān|Hội An
+古城|gǔ chéng|phố cổ, thành cổ
+港口|gǎng kǒu|bến cảng
+日本人|rì běn rén|người Nhật
+家家户户|jiā jiā hù hù|nhà nhà
+挂起|guà qǐ|treo lên
+灯笼|dēng long|đèn lồng
+展|zhǎn|triển lãm, mở ra
+青花|qīng huā|gốm sứ hoa lam
+瓷器|cí qì|đồ sứ
+小哥|xiǎo gē|anh (shipper, thanh niên)
+外卖员|wài mài yuán|người giao đồ ăn
+驿站|yì zhàn|điểm nhận bưu kiện
+气泡膜|qì pào mó|màng bọc bong bóng
+燃|rán|cháy
+畅通|chàng tōng|thông suốt
+密封|mì fēng|bịt kín
+缠|chán|quấn
+三倍|sān bèi|gấp ba
+手巧|shǒu qiǎo|khéo tay
+调头|diào tóu|quay đầu
+柜|guì|tủ, quầy
+损坏|sǔn huài|hư hỏng
+予以|yǔ yǐ|dành cho, tiến hành
+渣|zhā|bã, vụn; tồi (渣男)
+打碎|dǎ suì|đánh vỡ
+店主|diàn zhǔ|chủ quán
+补发|bǔ fā|gửi bù
+城东|chéng dōng|phía đông thành phố
+路费|lù fèi|tiền đi lại
+恩师|ēn shī|ân sư
+余额|yú é|số dư
+取款|qǔ kuǎn|rút tiền
+活期|huó qī|không kỳ hạn
+兑换|duì huàn|đổi (tiền, quà)
+网点|wǎng diǎn|chi nhánh, điểm giao dịch
+越南盾|yuè nán dùn|đồng Việt Nam
+利率|lì lǜ|lãi suất
+储蓄卡|chǔ xù kǎ|thẻ tiết kiệm, thẻ ghi nợ
+借记卡|jiè jì kǎ|thẻ ghi nợ
+等一会儿|děng yí huì er|đợi một lát
+防止|fáng zhǐ|phòng ngừa
+样本|yàng běn|mẫu
+拼音|pīn yīn|pinyin
+设置|shè zhì|cài đặt
+柜员|guì yuán|giao dịch viên
+职员|zhí yuán|nhân viên
+险|xiǎn|nguy hiểm; bảo hiểm
+吃土|chī tǔ|cháy túi (ăn đất)
+验证|yàn zhèng|xác minh
+接通|jiē tōng|kết nối (điện thoại)
+借条|jiè tiáo|giấy vay nợ
+不善|bú shàn|không giỏi
+缓缓|huǎn huan|từ từ; hoãn lại chút
+尬|gà|gượng, ngại
+退出|tuì chū|thoát ra, rút lui
+一觉醒来|yí jiào xǐng lái|ngủ dậy một giấc
+插话|chā huà|xen lời
+沉重|chén zhòng|nặng nề
+嘴快|zuǐ kuài|mau miệng
+大嘴巴|dà zuǐ ba|người hay lộ chuyện
+发言权|fā yán quán|quyền phát biểu
+动不动就生气|dòng bu dòng jiù shēng qì|hở tí là giận
+舞|wǔ|múa, nhảy
+只管|zhǐ guǎn|cứ việc
+夜市|yè shì|chợ đêm
+野餐垫|yě cān diàn|thảm dã ngoại
+陶艺|táo yì|nghệ thuật gốm
+反悔|fǎn huǐ|nuốt lời, đổi ý
+展览馆|zhǎn lǎn guǎn|nhà triển lãm
+攀岩|pān yán|leo núi đá
+山脚|shān jiǎo|chân núi
+垫子|diàn zi|tấm đệm, thảm
+公筷|gōng kuài|đũa chung (để gắp)
+承蒙|chéng méng|được (ai) ưu ái
+款待|kuǎn dài|thết đãi
+不胜|bú shèng|vô cùng; không chịu nổi
+炸鱼|zhá yú|cá rán
+礼品|lǐ pǐn|quà tặng
+送礼|sòng lǐ|tặng quà
+礼尚往来|lǐ shàng wǎng lái|có đi có lại
+用得上|yòng de shàng|dùng đến được
+分离|fēn lí|chia lìa, tách ra
+卡片|kǎ piàn|tấm thiệp
+绿植|lǜ zhí|cây xanh
+喜庆|xǐ qìng|vui tươi, không khí hỷ
+薄礼|bó lǐ|chút quà mọn
+敬意|jìng yì|lòng kính trọng
+喏|nuò|này, đây này
+有良心|yǒu liáng xīn|có lương tâm
+不值钱|bù zhí qián|không đáng tiền
+教师节|jiào shī jié|ngày Nhà giáo
+害|hài|hại; hầy
+安|ān|yên, an
+静|jìng|yên tĩnh
+八月|bā yuè|tháng tám
+福如东海|fú rú dōng hǎi|phúc như Đông Hải
+寿比南山|shòu bǐ nán shān|thọ tỷ Nam Sơn
+星座|xīng zuò|cung hoàng đạo
+罚|fá|phạt
+芒果|máng guǒ|xoài
+气球|qì qiú|bóng bay
+拉长脸|lā cháng liǎn|xị mặt
+恭祝|gōng zhù|kính chúc
+生辰|shēng chén|sinh nhật
+万事|wàn shì|mọi việc
+顺意|shùn yì|như ý
+转眼|zhuǎn yǎn|chớp mắt
+得知|dé zhī|biết được
+见谅|jiàn liàng|thông cảm, lượng thứ
+赔罪|péi zuì|tạ lỗi
+花瓶|huā píng|lọ hoa
+单恋|dān liàn|yêu đơn phương
+自在|zì zai|thoải mái
+嫉妒|jí dù|ghen tị
+异国|yì guó|nước ngoài, xứ lạ
+前女友|qián nǚ yǒu|bạn gái cũ
+爱慕|ài mù|ái mộ
+心动|xīn dòng|rung động
+看得见|kàn de jiàn|nhìn thấy được
+隔夜|gé yè|để qua đêm
+大餐|dà cān|bữa thịnh soạn
+憋屈|biē qū|ấm ức
+出气|chū qì|trút giận
+负能量|fù néng liàng|năng lượng tiêu cực
+静一静|jìng yi jìng|yên tĩnh một chút
+大男人|dà nán rén|đàn ông con trai
+倔|juè|cộc cằn, bướng
+心绪不佳|xīn xù bù jiā|tâm trạng không tốt
+复活|fù huó|sống lại
+忧|yōu|lo buồn
+出题|chū tí|ra đề
+经|jīng|trải qua; kinh
+嘴甜|zuǐ tián|khéo miệng
+假话|jiǎ huà|lời nói dối
+修车|xiū chē|sửa xe
+经验丰富|jīng yàn fēng fù|giàu kinh nghiệm
+过誉|guò yù|quá khen
+夸奖|kuā jiǎng|khen ngợi
+稳重|wěn zhòng|chững chạc
+亮眼|liàng yǎn|nổi bật
+边界|biān jiè|ranh giới
+这阵子|zhè zhèn zi|dạo này
+酒精|jiǔ jīng|cồn
+丫头|yā tou|con bé
+因故|yīn gù|vì có việc
+考完|kǎo wán|thi xong
+剧透|jù tòu|tiết lộ nội dung phim, spoil
+警报|jǐng bào|báo động
+怪事|guài shì|chuyện lạ
+搞笑|gǎo xiào|hài hước
+简单地说|jiǎn dān de shuō|nói đơn giản
+大致|dà zhì|đại khái
+道别|dào bié|từ biệt
+口袋|kǒu dài|túi (áo, quần)
+虚惊|xū jīng|hú vía
+红灯|hóng dēng|đèn đỏ
+背着|bēi zhe / bèi zhe|bēi zhe: đeo, cõng; bèi zhe: giấu, sau lưng
+下山|xià shān|xuống núi
+手心|shǒu xīn|lòng bàn tay
+出汗|chū hàn|ra mồ hôi
+半辈子|bàn bèi zi|nửa đời người
+家乡话|jiā xiāng huà|tiếng quê
+雪地|xuě dì|nền tuyết
+半山腰|bàn shān yāo|lưng chừng núi
+下一步|xià yí bù|bước tiếp theo
+情|qíng|tình cảm
+终生|zhōng shēng|suốt đời
+勇|yǒng|dũng cảm
+西边|xī biān|phía tây
+车窗|chē chuāng|cửa sổ xe
+跑者|pǎo zhě|người chạy bộ
+喘气|chuǎn qì|thở hổn hển
+前景|qián jǐng|triển vọng
+十成|shí chéng|mười phần
+当中|dāng zhōng|trong số, ở giữa
+八字还没一撇|bā zì hái méi yì piě|chưa đâu vào đâu
+发财|fā cái|phát tài
+扎实|zhā shi|vững chắc
+瞒|mán|giấu
+大意|dà yi|sơ ý
+猜测|cāi cè|phỏng đoán
+指正|zhǐ zhèng|chỉ ra chỗ sai
+划得来|huá de lái|đáng, có lợi
+笔者|bǐ zhě|tác giả (người viết)
+商榷|shāng què|bàn bạc thêm
+女孩子|nǚ hái zi|con gái
+沾光|zhān guāng|được thơm lây
+不休|bù xiū|không dứt
+不在乎|bú zài hu|không bận tâm
+共同点|gòng tóng diǎn|điểm chung
+过瘾|guò yǐn|đã, đã đời
+赞同|zàn tóng|tán thành
+吸引力|xī yǐn lì|sức hút
+小量|xiǎo liàng|lượng nhỏ
+劣势|liè shì|thế yếu, nhược điểm
+当初|dāng chū|hồi đầu
+耐用|nài yòng|bền
+偏爱|piān ài|thiên vị, thích hơn
+除以|chú yǐ|chia cho
+二者|èr zhě|cả hai
+伯|bó|bác; anh cả
+仲|zhòng|thứ hai (trong anh em)
+半斤八两|bàn jīn bā liǎng|kẻ tám lạng người nửa cân
+千金难买|qiān jīn nán mǎi|nghìn vàng khó mua
+乐意|lè yì|vui lòng, sẵn lòng
+小数点|xiǎo shù diǎn|dấu phẩy thập phân
+睡眠|shuì mián|giấc ngủ
+大雾|dà wù|sương mù dày
+抢修|qiǎng xiū|sửa gấp
+归根结底|guī gēn jié dǐ|rốt cuộc, suy cho cùng
+连锁店|lián suǒ diàn|chuỗi cửa hàng
+白开水|bái kāi shuǐ|nước đun sôi để nguội, nước lọc
+备份|bèi fèn|sao lưu
+原来如此|yuán lái rú cǐ|hóa ra là thế
+破案|pò àn|phá án
+水滴|shuǐ dī|giọt nước
+人们|rén men|mọi người
+商家|shāng jiā|nhà bán hàng
+接到|jiē dào|nhận được
+有权|yǒu quán|có quyền
+踢皮球|tī pí qiú|đá bóng trách nhiệm, đùn đẩy
+不合理|bù hé lǐ|không hợp lý
+依法|yī fǎ|theo pháp luật
+权益|quán yì|quyền lợi
+订单号|dìng dān hào|mã đơn hàng
+如实|rú shí|đúng sự thật
+贵方|guì fāng|quý công ty, bên quý vị
+敬请|jìng qǐng|kính mời
+协助|xié zhù|hỗ trợ
+剪头发|jiǎn tóu fa|cắt tóc
+师父|shī fu|sư phụ, thầy
+越描越黑|yuè miáo yuè hēi|càng thanh minh càng tệ
+冤枉钱|yuān wang qián|tiền oan
+随口|suí kǒu|buột miệng
+背后|bèi hòu|sau lưng
+心结|xīn jié|khúc mắc trong lòng
+绝交|jué jiāo|tuyệt giao
+钩|gōu|cái móc
+言归于好|yán guī yú hǎo|làm hòa
+咖|kā|(từ dùng trong 咖啡, 大咖)
+在意|zài yì|để tâm
+仇|chóu|thù hận
+重做|chóng zuò|làm lại
+放在心上|fàng zài xīn shàng|để trong lòng
+扯平|chě píng|huề nhau
+添乱|tiān luàn|gây thêm phiền
+傻子|shǎ zi|đồ ngốc
+谨|jǐn|kính (văn viết); cẩn thận
+此致|cǐ zhì|kính thư
+诚挚|chéng zhì|chân thành
+言重|yán zhòng|nói quá lời
+方能|fāng néng|mới có thể
+修好|xiū hǎo|sửa xong
+走散|zǒu sàn|đi lạc nhau, xa nhau dần
+梅|méi|hoa mai; mơ
+挚友|zhì yǒu|bạn chí cốt
+铁哥们儿|tiě gē men er|anh em chí cốt
+闺蜜|guī mì|bạn thân (nữ)
+渐行渐远|jiàn xíng jiàn yuǎn|ngày càng xa cách
+情谊|qíng yì|tình nghĩa
+肉麻|ròu má|sến, sởn da gà
+疏|shū|xa cách, thưa
+男女|nán nǚ|nam nữ
+下辈子|xià bèi zi|kiếp sau
+冷暖自知|lěng nuǎn zì zhī|sướng khổ tự mình biết
+责任心|zé rèn xīn|tinh thần trách nhiệm
+一回事|yì huí shì|một chuyện; giống nhau
+百年好合|bǎi nián hǎo hé|trăm năm hạnh phúc
+永|yǒng|mãi mãi
+同心|tóng xīn|đồng lòng
+经济发展|jīng jì fā zhǎn|phát triển kinh tế
+白头|bái tóu|đầu bạc
+生孩子|shēng hái zi|sinh con
+遇|yù|gặp
+原样|yuán yàng|nguyên trạng
+车贷|chē dài|khoản vay mua xe
+扛|káng|vác; gánh, chịu đựng
+失控|shī kòng|mất kiểm soát
+崩|bēng|sụp, vỡ
+劳累|láo lèi|vất vả, mệt nhọc
+现代人|xiàn dài rén|người hiện đại
+上厕所|shàng cè suǒ|đi vệ sinh
+尽|jìn / jǐn|jìn: hết, dốc hết; jǐn: cố hết mức
+天亮|tiān liàng|trời sáng
+占用|zhàn yòng|chiếm dụng
+事业|shì yè|sự nghiệp
+兼职|jiān zhí|làm thêm
+居家|jū jiā|ở nhà
+休|xiū|nghỉ
+过劳死|guò láo sǐ|chết vì làm việc quá sức
+主次|zhǔ cì|chính phụ
+冒着|mào zhe|bất chấp; bốc lên
+上坟|shàng fén|đi tảo mộ
+为例|wéi lì|làm ví dụ
+耽|dān|(耽误) làm lỡ
+财务|cái wù|tài chính, kế toán
+支出|zhī chū|chi tiêu, khoản chi
+急用|jí yòng|cần gấp
+超支|chāo zhī|chi quá mức
+每月|měi yuè|mỗi tháng
+救急|jiù jí|giúp lúc khẩn cấp
+宽裕|kuān yù|dư dả
+救急不救穷|jiù jí bú jiù qióng|giúp lúc ngặt chứ không giúp mãi cái nghèo
+万能|wàn néng|vạn năng
+万万|wàn wàn|tuyệt đối (không)
+节俭|jié jiǎn|tiết kiệm
+铁公鸡|tiě gōng jī|kẻ keo kiệt
+一毛不拔|yì máo bù bá|vắt cổ chày ra nước
+天上不会掉馅饼|tiān shàng bú huì diào xiàn bǐng|không có gì tự nhiên từ trên trời rơi xuống
+虚荣|xū róng|hư vinh, sĩ diện
+社团|shè tuán|câu lạc bộ
+动机|dòng jī|động cơ
+跑鞋|pǎo xié|giày chạy bộ
+六月|liù yuè|tháng sáu
+模拟|mó nǐ|mô phỏng, (thi) thử
+县城|xiàn chéng|huyện lỵ
+行百里者半九十|xíng bǎi lǐ zhě bàn jiǔ shí|đi trăm dặm thì chín mươi mới là nửa đường (đoạn cuối khó nhất)
+切莫|qiè mò|chớ có
+晚期|wǎn qī|giai đoạn cuối
+收工|shōu gōng|hết giờ làm, xong việc
+骤|zhòu|đột ngột
+游泳馆|yóu yǒng guǎn|nhà bơi
+退群|tuì qún|rời nhóm chat
+安全感|ān quán gǎn|cảm giác an toàn
+过度|guò dù|quá mức
+下决心|xià jué xīn|hạ quyết tâm
+传给|chuán gěi|truyền cho
+新城区|xīn chéng qū|khu đô thị mới
+盆花|pén huā|hoa chậu
+通则|tōng zé|quy tắc chung
+土路|tǔ lù|đường đất
+大街|dà jiē|phố lớn
+适|shì|thích hợp
+树枝|shù zhī|cành cây
+浇水|jiāo shuǐ|tưới nước
+晚辈|wǎn bèi|bậc con cháu
+老头儿|lǎo tóu er|ông già
+父辈|fù bèi|thế hệ cha chú
+叮咛|dīng níng|dặn dò
+念经|niàn jīng|tụng kinh; lải nhải
+收音机|shōu yīn jī|đài radio
+折腾|zhē teng|giày vò, làm đi làm lại
+溺|nì|chìm; nuông chiều quá (溺爱)
+辅导班|fǔ dǎo bān|lớp học thêm
+职|zhí|chức vụ, nghề
+急性子|jí xìng zi|người nóng tính
+体罚|tǐ fá|phạt đòn
+试试看|shì shi kàn|thử xem
+立|lì|đứng, lập
+累坏|lèi huài|mệt lử
+捏|niē|nặn, véo
+泥人|ní rén|tượng đất
+何|hé|gì, sao (văn viết)
+费心|fèi xīn|nhọc lòng
+拉钩|lā gōu|ngoắc tay hứa
+耐|nài|chịu được, bền
+河边|hé biān|bờ sông
+安安|ān ān|An An (tên người)
+装病|zhuāng bìng|giả ốm
+财务自由|cái wù zì yóu|tự do tài chính
+整整齐齐|zhěng zhěng qí qí|ngăn nắp, đông đủ
+灾|zāi|tai họa
+出名|chū míng|nổi tiếng
+岁月|suì yuè|năm tháng
+静好|jìng hǎo|êm đềm
+现世|xiàn shì|đời này
+安稳|ān wěn|yên ổn
+美滋滋|měi zī zī|khoái chí, sướng rơn
+有余|yǒu yú|dư dả
+一直以来|yì zhí yǐ lái|từ trước đến nay
+踏|tā / tà|tā: (踏实) yên tâm; tà: giẫm
+上流|shàng liú|thượng lưu
+闺女|guī nü|con gái
+副驾驶|fù jià shǐ|ghế phụ
+理性|lǐ xìng|lý trí
+约定|yuē dìng|giao hẹn, lời hẹn
+稿子|gǎo zi|bản thảo
+犯规|fàn guī|phạm quy
+流血|liú xuè|chảy máu
+创可贴|chuāng kě tiē|băng cá nhân
+吃枪药|chī qiāng yào|nói năng gắt gỏng (như ăn thuốc súng)
+海阔天空|hǎi kuò tiān kōng|biển rộng trời cao
+宇|yǔ|Vũ (tên); vũ trụ
+技巧|jì qiǎo|kỹ xảo
+收养|shōu yǎng|nhận nuôi
+猫砂|māo shā|cát mèo
+一身汗|yì shēn hàn|mồ hôi đầm đìa
+烦心事|fán xīn shì|chuyện phiền lòng
+青岛|qīng dǎo|Thanh Đảo
+崂山|láo shān|núi Lao Sơn
+点子|diǎn zi|ý tưởng
+滋味|zī wèi|mùi vị, cảm giác
+指指点点|zhǐ zhǐ diǎn diǎn|chỉ trỏ, bàn tán
+专业人士|zhuān yè rén shì|người có chuyên môn
+花光|huā guāng|tiêu sạch
+弯路|wān lù|đường vòng
+棋|qí|cờ
+评估|píng gū|đánh giá
+超纲|chāo gāng|ngoài chương trình
+喜|xǐ|vui, thích
+少块肉|shǎo kuài ròu|mất miếng thịt nào (không thiệt gì)
+初二|chū èr|mùng hai; lớp tám
+安慰奖|ān wèi jiǎng|giải khuyến khích
+离世|lí shì|qua đời
+逝世|shì shì|từ trần
+抱抱|bào bào|ôm một cái
+亲人|qīn rén|người thân
+遛|liú|dắt đi dạo
+拿起|ná qǐ|cầm lên
+拨|bō|gọi, quay (số); gạt
+惊|jīng|giật mình, kinh ngạc
+噩耗|è hào|tin dữ
+哀悼|āi dào|thương tiếc
+望|wàng|nhìn, mong
+泪|lèi|nước mắt
+无能|wú néng|bất tài
+力|lì|sức
+听取|tīng qǔ|lắng nghe (ý kiến)
+犯罪|fàn zuì|phạm tội
+刺|cì|đâm, chọc; gai
+难以|nán yǐ|khó mà
+忠言逆耳|zhōng yán nì ěr|lời thật mất lòng
+扎心|zhā xīn|đau lòng, trúng tim đen
+良药|liáng yào|thuốc hay
+录像|lù xiàng|quay video
+从众|cóng zhòng|theo số đông
+反问句|fǎn wèn jù|câu hỏi tu từ
+持|chí|giữ, cầm
+空口无凭|kōng kǒu wú píng|nói miệng không bằng chứng
+所知|suǒ zhī|điều biết được
+据报道|jù bào dào|theo tin đưa
+大雪|dà xuě|tuyết lớn
+闭嘴|bì zuǐ|im miệng
+打圆场|dǎ yuán chǎng|nói đỡ, giảng hòa
+场所|chǎng suǒ|nơi chốn
+笔误|bǐ wù|viết nhầm
+穿反|chuān fǎn|mặc ngược
+岁岁平安|suì suì píng ān|năm năm bình an (nói khi làm vỡ đồ)
+空着手|kōng zhe shǒu|đi tay không
+大叔|dà shū|chú, ông chú
+演戏|yǎn xì|diễn kịch
+社死|shè sǐ|quê độ, xấu hổ chết
+机敏|jī mǐn|nhanh trí
+化解|huà jiě|hóa giải
+救场|jiù chǎng|cứu nguy, cứu sân khấu
+深呼吸|shēn hū xī|hít thở sâu
+发奖|fā jiǎng|trao giải
+奖品|jiǎng pǐn|phần thưởng
+限度|xiàn dù|giới hạn
+心硬|xīn yìng|lòng dạ cứng rắn
+吴|wú|Ngô (họ)
+没分寸|méi fēn cun|không biết chừng mực
+对付|duì fu|đối phó; tạm dùng
+风平浪静|fēng píng làng jìng|sóng yên biển lặng
+莫|mò|đừng, chớ
+无人|wú rén|không có ai
+喝醉|hē zuì|say rượu
+寸|cùn|tấc
+吼|hǒu|gào, quát
+管理员|guǎn lǐ yuán|quản trị viên
+姜|jiāng|gừng; Khương (họ)
+用不着|yòng bu zháo|không cần
+一天到晚|yì tiān dào wǎn|suốt từ sáng đến tối
+扇|shàn / shān|shàn: cái quạt, cánh (cửa); shān: quạt, tát
+兰花|lán huā|hoa lan
+移|yí|dời, chuyển
+楼顶|lóu dǐng|nóc nhà
+手头紧|shǒu tóu jǐn|kẹt tiền
+启齿|qǐ chǐ|mở miệng nói
+贵庚|guì gēng|quý tuổi (hỏi tuổi lịch sự)
+挣得|zhèng de|kiếm được
+介|jiè|(介意) để bụng; ở giữa
+管得着|guǎn de zháo|có quyền quản
+递给|dì gěi|đưa cho
+冰块|bīng kuài|đá viên
+敷|fū|chườm, đắp
+热线|rè xiàn|đường dây nóng
+可行性|kě xíng xìng|tính khả thi
+折衷|zhé zhōng|dung hòa
+塑料布|sù liào bù|tấm ni lông
+共识|gòng shí|nhận thức chung
+爪子|zhuǎ zi|móng vuốt, chân (thú)
+议题|yì tí|chủ đề bàn
+逐一|zhú yī|lần lượt từng cái
+议|yì|bàn bạc
+事由|shì yóu|lý do
+第三声|dì sān shēng|thanh ba
+插嘴|chā zuǐ|xen mồm
+电费|diàn fèi|tiền điện
+日本|rì běn|Nhật Bản
+纸条|zhǐ tiáo|mẩu giấy
+村子|cūn zi|làng
+数字化|shù zì huà|số hóa
+人情|rén qíng|tình người, ân tình
+城里人|chéng lǐ rén|người thành phố
+公正|gōng zhèng|công bằng
+邻里|lín lǐ|hàng xóm láng giềng
+凡事|fán shì|mọi việc
+怀旧|huái jiù|hoài cổ
+早出晚归|zǎo chū wǎn guī|đi sớm về khuya
+户|hù|hộ, nhà
+近年来|jìn nián lái|những năm gần đây
+呈|chéng|hiện ra, trình
+上升趋势|shàng shēng qū shì|xu hướng tăng
+串门儿|chuàn mén er|sang nhà chơi
+学界|xué jiè|giới học thuật
+尚无|shàng wú|vẫn chưa có
+定论|dìng lùn|kết luận chắc chắn
+一言难尽|yì yán nán jìn|khó nói hết trong một lời
+都市|dū shì|đô thị
+便捷|biàn jié|tiện lợi nhanh chóng
+疏离|shū lí|xa cách
+套路|tào lù|chiêu trò, bài bản
+心慌|xīn huāng|hồi hộp, tim đập loạn
+载|zài / zǎi|zài: chở; zǎi: năm, ghi chép
+按钮|àn niǔ|nút bấm
+字调|zì diào|thanh điệu của chữ
+删掉|shān diào|xóa đi
+通顺|tōng shùn|trôi chảy
+泪水|lèi shuǐ|nước mắt
+雨水|yǔ shuǐ|nước mưa
+错别字|cuò bié zì|chữ sai
+异常|yì cháng|bất thường
+死机|sǐ jī|treo máy
+重启|chóng qǐ|khởi động lại
+包治百病|bāo zhì bǎi bìng|chữa bách bệnh
+不容|bù róng|không cho phép
+双刃|shuāng rèn|hai lưỡi
+伸出|shēn chū|chìa ra
+没法|méi fǎ|không thể
+返回|fǎn huí|quay lại
+与此同时|yǔ cǐ tóng shí|đồng thời
+评论区|píng lùn qū|phần bình luận
+遭到|zāo dào|gặp phải, bị
+暴力|bào lì|bạo lực
+取消关注|qǔ xiāo guān zhù|bỏ theo dõi
+黑名单|hēi míng dān|danh sách đen
+统计|tǒng jì|thống kê
+标题|biāo tí|tiêu đề
+白白|bái bái|uổng công; trắng trắng
+石膏|shí gāo|thạch cao, bó bột
+教养|jiào yǎng|sự giáo dưỡng
+错怪|cuò guài|trách nhầm
+适度|shì dù|vừa phải
+回归|huí guī|trở về
+尚未|shàng wèi|vẫn chưa
+证实|zhèng shí|xác nhận
+攻击|gōng jī|công kích
+不理|bù lǐ|không thèm để ý
+以至|yǐ zhì|cho đến
+门铃|mén líng|chuông cửa
+装睡|zhuāng shuì|giả vờ ngủ
+笑脸|xiào liǎn|mặt cười
+你看着办吧|nǐ kàn zhe bàn ba|bạn tự xem mà làm nhé
+粽|zòng|bánh chưng, bánh ú (粽子)
+两国|liǎng guó|hai nước
+越南文|yuè nán wén|tiếng Việt (chữ viết)
+黄梅|huáng méi|mơ chín; mùa mưa dầm
+拉丁字母|lā dīng zì mǔ|chữ cái Latinh
+三角|sān jiǎo|tam giác
+元宝|yuán bǎo|thỏi vàng, thỏi bạc
+兔年|tù nián|năm Mão
+陷阱|xiàn jǐng|cạm bẫy
+祭|jì|cúng tế
+比喻|bǐ yù|ví von, ẩn dụ
+恭贺新禧|gōng hè xīn xǐ|cung chúc tân xuân
+万事如意|wàn shì rú yì|vạn sự như ý
+恭喜发财|gōng xǐ fā cái|chúc phát tài
+贵国|guì guó|quý quốc
+每逢佳节倍思亲|měi féng jiā jié bèi sī qīn|mỗi dịp lễ tết lại càng nhớ người thân
+华里|huá lǐ|dặm Trung Quốc (500 m)
+肖|xiào|giống (生肖: con giáp)
+整夜|zhěng yè|cả đêm
+金橘|jīn jú|quất
+国王|guó wáng|vua
+金子|jīn zi|vàng
+老太太|lǎo tài tai|bà cụ
+间接|jiàn jiē|gián tiếp
+弦外之音|xián wài zhī yīn|ẩn ý
+眼色|yǎn sè|ánh mắt ra hiệu
+打破|dǎ pò|phá vỡ
+乘以|chéng yǐ|nhân với
+卢卡斯|lú kǎ sī|Lucas (tên người)
+德国|dé guó|nước Đức
+稀客|xī kè|khách quý ít khi đến
+绕弯子|rào wān zi|vòng vo
+美国|měi guó|nước Mỹ
+求救|qiú jiù|cầu cứu
+笑容|xiào róng|nụ cười
+妙|miào|tuyệt, khéo
+相框|xiàng kuàng|khung ảnh
+文凭|wén píng|bằng cấp
+上半场|shàng bàn chǎng|hiệp một
+自卑|zì bēi|tự ti
+公|gōng|công, chung; (con) đực
+物竞天择|wù jìng tiān zé|chọn lọc tự nhiên
+适者生存|shì zhě shēng cún|thích nghi thì sống sót
+贵公司|guì gōng sī|quý công ty
+专业户|zhuān yè hù|hộ chuyên; "chuyên gia" (làm gì)
+汰|tài|đào thải
+淘|táo|lọc, đãi; săn đồ
+不怎么样|bù zěn me yàng|không ra gì, xoàng
+领奖|lǐng jiǎng|nhận giải
+拼命|pīn mìng|liều mạng, hết sức
+面试官|miàn shì guān|người phỏng vấn
+高学历|gāo xué lì|học vấn cao
+像样|xiàng yàng|ra hồn
+债|zhài|nợ
+起落|qǐ luò|lên xuống
+大饼|dà bǐng|bánh nướng to (画大饼: vẽ bánh, hứa hão)
+亏得|kuī de|may nhờ
+可笑|kě xiào|nực cười
+眼熟|yǎn shú|trông quen
+不负|bú fù|không phụ
+有心人|yǒu xīn rén|người có lòng
+可喜可贺|kě xǐ kě hè|đáng mừng
+乃|nǎi|là, chính là (văn viết)
+母|mǔ|mẹ
+瞎猫碰上死耗子|xiā māo pèng shàng sǐ hào zi|chó ngáp phải ruồi
+失败是成功之母|shī bài shì chéng gōng zhī mǔ|thất bại là mẹ thành công
+事不过三|shì bú guò sān|quá tam ba bận
+清高|qīng gāo|thanh cao
+锯|jù|cưa
+台下|tái xià|dưới sân khấu
+讲话|jiǎng huà|nói chuyện, phát biểu
+掌|zhǎng|bàn tay, nắm giữ
+下台|xià tái|xuống sân khấu; mất chức
+投影|tóu yǐng|máy chiếu, trình chiếu
+口号|kǒu hào|khẩu hiệu
+环境保护|huán jìng bǎo hù|bảo vệ môi trường
+回收|huí shōu|thu gom, tái chế
+浇花|jiāo huā|tưới hoa
+清洁|qīng jié|vệ sinh, sạch sẽ
+野生动物|yě shēng dòng wù|động vật hoang dã
+省电|shěng diàn|tiết kiệm điện
+厨余|chú yú|rác nhà bếp
+上游|shàng yóu|thượng nguồn
+吸管|xī guǎn|ống hút
+绿水|lǜ shuǐ|nước biếc
+青山|qīng shān|núi xanh
+金山|jīn shān|núi vàng
+乱扔|luàn rēng|vứt bừa bãi
+极端|jí duān|cực đoan
+往年|wǎng nián|những năm trước
+两步路|liǎng bù lù|vài bước chân, rất gần
+劳|láo|lao động; làm phiền
+小吃店|xiǎo chī diàn|quán ăn vặt
+整条|zhěng tiáo|cả con, cả dải
+饭盒|fàn hé|hộp cơm
+小树林|xiǎo shù lín|rừng cây nhỏ
+路灯|lù dēng|đèn đường
+黑暗|hēi àn|bóng tối
+抓住|zhuā zhù|nắm lấy, bắt được
+光说不做|guāng shuō bú zuò|chỉ nói mà không làm
+卷起|juǎn qǐ|cuộn lên, xắn lên
+大桶|dà tǒng|thùng lớn
+下一代|xià yí dài|thế hệ sau
+九零后|jiǔ líng hòu|thế hệ 9x
+敢于|gǎn yú|dám
+泡面|pào miàn|mì tôm
+蛋|dàn|trứng
+服务器|fú wù qì|máy chủ
+楠|nán|Nam (tên người)
+醒来|xǐng lái|tỉnh dậy
+空空|kōng kōng|trống không
+朝气蓬勃|zhāo qì péng bó|tràn đầy sức trẻ
+肩负|jiān fù|gánh vác
+重任|zhòng rèn|trọng trách
+随缘|suí yuán|tùy duyên
+担|dān / dàn|dān: gánh vác; dàn: gánh (danh từ)
+煤|méi|than đá
+年表|nián biǎo|niên biểu
+抬起|tái qǐ|nhấc lên
+老茧|lǎo jiǎn|vết chai
+瓜子|guā zǐ|hạt dưa
+裁判|cái pàn|trọng tài
+谎|huǎng|lời nói dối
+推翻|tuī fān|lật đổ, bác bỏ
+稿|gǎo|bản thảo
+懵|měng|ngơ ngác
+友|yǒu|bạn
+综上所述|zōng shàng suǒ shù|tóm lại những điều trên
+受益匪浅|shòu yì fěi qiǎn|được lợi rất nhiều
+战|zhàn|chiến đấu, trận
+全天|quán tiān|cả ngày
+奢侈|shē chǐ|xa xỉ
+翻开|fān kāi|mở ra (sách)
+需求|xū qiú|nhu cầu
+社会关系|shè huì guān xi|quan hệ xã hội
+深度|shēn dù|chiều sâu
+情境|qíng jìng|tình huống, bối cảnh
+高阶|gāo jiē|bậc cao
+肿|zhǒng|sưng
+终|zhōng|cuối
+自|zì|từ (thời điểm, nơi chốn)
+末|mò|cuối, cuối cùng (tuần, tháng, năm); bột, vụn
+市|shì|thành phố
+时|shí|lúc, khi
+室|shì|phòng
+奖|jiǎng|giải thưởng, phần thưởng; Thưởng, khen thưởng
+入|rù|vào
+项|xiàng|hạng mục, điều, khoản (dùng cho công việc, nhiệm vụ, quy định…)
+技|jì|kỹ thuật
+国|guó|nước, quốc gia
+般|bān|giống nhau, tựa như
+夏|xià|mùa hè
+些|xiē|một số, những
+体|tǐ|thân thể; thể
+冬|dōng|mùa đông
+员|yuán|nhân viên
+共|gòng|tổng cộng, cả thảy; cùng nhau
+阵|zhèn|trận, cơn
+春|chūn|mùa xuân
+马|mǎ|ngựa
+任|rèn|mặc kệ; nhiệm vụ
+需|xū|cần
+式|shì|kiểu
+指|zhǐ|chỉ, ám chỉ
+除|chú|trừ, ngoài
+副|fù|phó, phụ
+克|kè|gam (g)
+牙|yá|răng
+稍|shāo|hơi, một chút
+临|lín|sắp, lúc sắp; gần kề
+医|yī|y, chữa bệnh
+极|jí|cực kỳ
+鸡|jī|gà
+痛|tòng|đau, nhức; Thỏa thích, hết mức
+统|tǒng|thống
+或|huò|hoặc
+扑|pū|bổ nhào, (mùi) phả vào
+具|jù|dụng cụ
+宽|kuān|rộng
+露|lù / lòu|lù: sương, để lộ; lòu: lộ ra
+暗|àn|tối, mờ
+类|lèi|loại
+刀|dāo|con dao
+秋|qiū|mùa thu
+乎|hū|(trợ từ văn ngôn)
+椅|yǐ|ghế
+斜|xié|nghiêng, xiên
+速|sù|tốc độ
+额|é|số, ngạch, mức
+幅|fú|bức (dùng cho tranh, ảnh, vải vóc)
+舱|cāng|khoang, buồng
+狂|kuáng|điên cuồng, dữ dội
+佳|jiā|tốt, đẹp, hay
+富|fù|giàu
+库|kù|kho
+逃|táo|chạy trốn
+欣|xīn|vui
+赏|shǎng|thưởng thức
+厂|chǎng|nhà máy, xưởng
+坑|kēng|hố, vũng
+义|yì|nghĩa
+增|zēng|tăng
+废|fèi|bỏ đi, phế, vô dụng
+县|xiàn|huyện
+叮|dīng|đốt, chích
+守|shǒu|phòng thủ, trấn giữ
+枪|qiāng|súng
+棍|gùn|gậy
+砸|zá|đè nát, đè bẹp, đập
+击|jī|đánh, đập
+摇|yáo|lắc, vẫy
+醉|zuì|say
+桃|táo|quả đào
+垮|kuǎ|sập, sụp đổ
+挥|huī|vẫy, vung
+官|guān|quan chức
+周末愉快|zhōu mò yú kuài|chúc cuối tuần vui vẻ
+曲|qǔ / qū|qǔ: bài hát, khúc nhạc; qū: cong
+似|sì / shì|sì: giống; shì: (似的) như
+撒|sā / sǎ|sā: buông, nói (dối); sǎ: rắc, vãi
+冠|guàn|quán quân; đứng đầu
+的话|de huà|nếu… (đặt cuối vế điều kiện)
+工|gōng|công việc (打工: làm thuê)
+阿玲|ā líng|A Linh (tên người)
+大伟|dà wěi|Đại Vĩ (tên người)
+小刘|xiǎo liú|Tiểu Lưu (tên người, họ Lưu)
+小鹿|xiǎo lù|Tiểu Lộc (tên người); hươu con
+小周|xiǎo zhōu|Tiểu Chu (tên người, họ Chu)
+老周|lǎo zhōu|anh Chu, ông Chu (tên người)
+小玲|xiǎo líng|Tiểu Linh (tên người)
+小阮|xiǎo ruǎn|Tiểu Nguyễn (tên người, họ Nguyễn)
+小青|xiǎo qīng|Tiểu Thanh (tên người)
+小柳|xiǎo liǔ|Tiểu Liễu (tên người)
+小敏|xiǎo mǐn|Tiểu Mẫn (tên người)
+小楠|xiǎo nán|Tiểu Nam (tên người)
+小北|xiǎo běi|Tiểu Bắc (tên người)
+小孙|xiǎo sūn|Tiểu Tôn (tên người, họ Tôn)
+小唐|xiǎo táng|Tiểu Đường (tên người, họ Đường)
+陈浩|chén hào|Trần Hạo (tên người)
+周敏|zhōu mǐn|Chu Mẫn (tên người)
+李总|lǐ zǒng|giám đốc Lý (tên người, họ Lý)
+周总|zhōu zǒng|giám đốc Chu (tên người, họ Chu)
+刘总|liú zǒng|giám đốc Lưu (tên người, họ Lưu)
+赵总|zhào zǒng|giám đốc Triệu (tên người, họ Triệu)
+刘哥|liú gē|anh Lưu (tên người, họ Lưu)
+周哥|zhōu gē|anh Chu (tên người, họ Chu)
+林姐|lín jiě|chị Lâm (tên người, họ Lâm)
+白导|bái dǎo|hướng dẫn viên Bạch (tên người, họ Bạch)
+词汇|cí huì|từ vựng
+句型|jù xíng|mẫu câu
+口语|kǒu yǔ|khẩu ngữ, tiếng nói hằng ngày
+语法|yǔ fǎ|ngữ pháp
+每日|měi rì|mỗi ngày, hằng ngày

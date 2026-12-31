@@ -1,5 +1,6 @@
 import chiMuc from "@/data/chi-muc.json";
 import { baoLoi } from "./bao-loi";
+import type { BangTu } from "./tach-tu";
 import type { Cap, ChuDe, ChuDeGon, MauCau, NguPhap, TuVung, BaiTap } from "./kieu";
 
 export const CAP = chiMuc.cap as Cap[];
@@ -29,6 +30,8 @@ export const taiTuVung = () => tai<TuCoBai[]>(() => import("@/data/tu-vung.json"
 export const taiMauCau = () => tai<MauCoBai[]>(() => import("@/data/mau-cau.json"));
 export const taiNguPhap = () => tai<NguPhapCoBai[]>(() => import("@/data/ngu-phap.json"));
 export const taiPhanXa = () => tai<PhanXa[]>(() => import("@/data/phan-xa.json"));
+
+export const taiTuDien = () => tai<BangTu>(() => import("@/data/tu-dien.json"));
 
 /** Mã chủ đề nằm trong mã từ / mẫu câu / bài tập: v01-03 → 01. */
 export const maTuId = (id: string) => id.slice(1, 3);

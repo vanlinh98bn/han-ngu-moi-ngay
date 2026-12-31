@@ -36,7 +36,15 @@ npm run pinyin -- 得 还    # xem app đang đọc các chữ này thế nào
 `LỖI` là chưa ghi gì, phải sửa. `TRÙNG` là bị lặp với bài khác. `nhắc` chỉ để tham khảo.
 Không sửa tay trong `src/data`, vì lần đóng gói sau sẽ ghi đè. Sau đó build lại.
 
+## Chạm để tra từ
+
+Chạm vào bất kỳ chữ Hán nào (giữ lâu nếu chữ nằm trên nút đáp án) để xem pinyin và nghĩa. Khung hiện ở `src/components/TraTu.tsx`, cách tách từ ở `src/lib/tach-tu.ts`.
+
+Từ và cụm của bài lấy thẳng từ `content/chu-de`. Các từ còn lại nằm trong `content/tu-dien.txt` (chữ|pinyin|nghĩa). Thêm câu mới có từ lạ thì `npm run noi-dung` báo `CHƯA CÓ NGHĨA`; thêm dòng vào tệp đó rồi chạy lại.
+
 ## Giọng đọc
+
+Tốc độ phát chỉnh ở hàm `tocDoc` trong `src/lib/ma-am.ts` (câu 1,3 lần, từ lẻ 1,1 lần, đọc chậm 0,85 lần), không cần tạo lại file.
 
 File tiếng nằm trong `public/am`, tên suy ra từ chính câu chữ. `scripts/giong/doc-theo.json` ghi mỗi file được đọc theo pinyin nào, và `npm test` báo lỗi nếu có câu thiếu tiếng hoặc tiếng đọc theo pinyin cũ.
 

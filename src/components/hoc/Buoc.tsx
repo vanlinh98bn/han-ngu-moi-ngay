@@ -23,31 +23,24 @@ const LoiNhac = ({ children }: { children: React.ReactNode }) => (
 const Moi = ({ children }: { children: string }) => <p className="mb-5"><span className="inline-block rounded-full bg-nang px-5 py-1.5 font-bold">{children}</span></p>;
 const Py = ({ children }: { children: string }) => <p className="text-[1.05rem] text-[#1d5a86]">{children}</p>;
 
-/** Câu tiếng Trung trong truyện: chạm vào từ của bài để nghe và xem nghĩa. */
+const NhacCham = () => <p className="mb-4 text-[0.9rem] text-nhat">👆 Chạm vào chữ Hán bất kỳ để xem pinyin và nghĩa.</p>;
+
+/** Câu tiếng Trung trong truyện: từ của bài được gạch chân. Chạm vào chữ nào cũng tra được nhờ TraTu. */
 function ChuCham({ zh, tuDien }: { zh: string; tuDien: TuVung[] }) {
-  const [mo, setMo] = useState<TuVung | null>(null);
   const manh = useMemo(() => {
-    const kq: (string | TuVung)[] = [];
+    const kq: { chu: string; moi: boolean }[] = [];
     const ds = [...tuDien].sort((a, b) => b.zh.length - a.zh.length);
     for (let i = 0; i < zh.length; ) {
       const t = ds.find((x) => zh.startsWith(x.zh, i));
-      if (t) kq.push(t);
-      else if (typeof kq.at(-1) === "string") kq[kq.length - 1] += zh[i];
-      else kq.push(zh[i]);
+      const cuoi = kq.at(-1);
+      if (t) kq.push({ chu: t.zh, moi: true });
+      else if (cuoi && !cuoi.moi) cuoi.chu += zh[i];
+      else kq.push({ chu: zh[i], moi: false });
       i += t ? t.zh.length : 1;
     }
     return kq;
   }, [zh, tuDien]);
-  return (
-    <>
-      <p lang="zh-Hans" className="text-lg leading-relaxed">
-        {manh.map((x, i) => typeof x === "string" ? <span key={i}>{x}</span> : (
-          <button key={i} type="button" onClick={() => { setMo(mo === x ? null : x); void doc(x.zh); }} className="border-b-2 border-dotted border-lam font-semibold text-lam-dam">{x.zh}</button>
-        ))}
-      </p>
-      {mo && <p className="hien-len mt-1 rounded-lg bg-muc px-3 py-1.5 text-[0.9rem] text-white">{mo.py}: {mo.vi}</p>}
-    </>
-  );
+  return <p lang="zh-Hans" className="text-lg leading-relaxed">{manh.map((x, i) => <span key={i} className={x.moi ? "border-b-2 border-dotted border-lam font-semibold text-lam-dam" : undefined}>{x.chu}</span>)}</p>;
 }
 
 export function GioiThieu({ b }: { b: Extract<Buoc, { k: "tu" | "mau" | "np" | "kn" }> }) {
@@ -83,13 +76,15 @@ export function GioiThieu({ b }: { b: Extract<Buoc, { k: "tu" | "mau" | "np" | "
       <>
         <LoiNhac>Cấu trúc: <span lang="zh-Hans">{b.g.cauTruc}</span></LoiNhac>
         <p className="text-xl font-semibold">{b.g.yNghia}</p>
-        <p className="mt-2 text-nhat">{b.g.cachDung}</p>
-        <ul className="mt-5 flex flex-col gap-3">{b.g.viDu.map((v) => <li key={v.zh} className="the flex items-start gap-3 p-4"><Loa zh={v.zh} /><div><p lang="zh-Hans" className="text-xl">{v.zh}</p>{hoSo.pinyin && <Py>{v.py}</Py>}<p className="text-nhat">{v.vi}</p></div></li>)}</ul>
+        <p className="mt-2 mb-5 text-nhat">{b.g.cachDung}</p>
+        <NhacCham />
+        <ul className="flex flex-col gap-3">{b.g.viDu.map((v) => <li key={v.zh} className="the flex items-start gap-3 p-4"><Loa zh={v.zh} /><div><p lang="zh-Hans" className="text-xl">{v.zh}</p>{hoSo.pinyin && <Py>{v.py}</Py>}<p className="text-nhat">{v.vi}</p></div></li>)}</ul>
       </>
     );
   return (
     <>
       <LoiNhac>{b.n.y}: nói sao cho hợp?</LoiNhac>
+      <NhacCham />
       <ul className="flex flex-col gap-3">
         {b.n.cach.map((c) => <li key={c.zh} className="the flex items-start gap-3 p-4"><Loa zh={c.zh} /><div><Nhan mau="lam">{TEN_NHAN[c.nhan]}</Nhan><p lang="zh-Hans" className="mt-1 text-xl">{c.zh}</p>{hoSo.pinyin && <Py>{c.py}</Py>}<p>{c.vi}</p><p className="text-[0.95rem] text-nhat">{c.khi}</p></div></li>)}
       </ul>
@@ -221,6 +216,7 @@ export function Truyen({ b, tuDien, xong }: { b: BuocThoai; tuDien: TuVung[]; xo
   return (
     <>
       {b.tu === 0 ? <div className="mb-5 rounded-2xl bg-[#7742dd] p-4 text-white"><p lang="zh-Hans" className="text-xl font-bold">🎧 {b.h.tenTrung}</p><p>{b.h.boiCanh}</p></div> : <p className="mb-4 text-nhat">Câu chuyện tiếp tục…</p>}
+      <p className="mb-4 text-[0.9rem] text-nhat">👆 Chạm vào chữ Hán bất kỳ để xem pinyin và nghĩa. Ở nút đáp án thì giữ lâu.</p>
       <ol className="flex flex-col gap-5">
         {luot.slice(0, hien).map((l, i) => (
           <li key={i} ref={i === hien - 1 ? cuoi : undefined} className={`hien-len flex items-end gap-2.5 ${l.vai === "B" ? "flex-row-reverse" : ""}`}>

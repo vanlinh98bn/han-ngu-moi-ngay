@@ -44,6 +44,7 @@ export function CongTacHien() {
       <CongTac bat={hoSo.pinyin} dat={(pinyin) => suaHoSo({ pinyin })}>Pinyin</CongTac>
       <CongTac bat={hoSo.dich} dat={(dich) => suaHoSo({ dich })}>Bản dịch</CongTac>
       <NutCham />
+      <p className="w-full text-[0.875rem] text-nhat">👆 Chạm vào chữ Hán bất kỳ để xem pinyin và nghĩa.</p>
     </div>
   );
 }

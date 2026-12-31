@@ -12,6 +12,7 @@ import { denHan, tongXp } from "@/lib/tien-do";
 import { dungDoc } from "@/lib/am";
 import { TEN_SU_KIEN, type LoiApp } from "@/lib/bao-loi";
 import { BaoLoiAm } from "../Loa";
+import { TraTu } from "../TraTu";
 import { Nut } from "../ui";
 
 const MUC: { href: string; ten: string; Icon: typeof Home; mau: Mau }[] = [
@@ -119,6 +120,7 @@ export function Khung({ children }: { children: ReactNode }) {
         <nav id="menu" aria-label="Menu" className="fixed inset-x-0 top-[3.8rem] bottom-0 z-20 flex flex-col gap-1 overflow-y-auto bg-giay p-4 lg:hidden">{MUC.map(link)}</nav>
       )}
       <main id="noi-dung" className="mx-auto w-full max-w-6xl min-w-0 px-4 pt-6 pb-28 sm:px-6 lg:px-10 lg:pt-9 lg:pb-16">{children}</main>
+      <TraTu />
       <BaoLoiAm />
       <BaoLoiApp />
       {bao && <p role="status" className="fixed inset-x-4 bottom-24 z-50 mx-auto max-w-md rounded-2xl bg-muc px-5 py-3.5 text-center font-medium text-white shadow-lg lg:bottom-6">{bao}</p>}

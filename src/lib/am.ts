@@ -3,7 +3,7 @@
 import { useSyncExternalStore } from "react";
 import { GOC } from "./goc";
 import { layTienDo } from "./kho";
-import { duongAm } from "./ma-am";
+import { duongAm, tocDoc } from "./ma-am";
 
 const fileAm = (zh: string) => GOC + duongAm(zh);
 
@@ -29,7 +29,7 @@ export function dungDoc() {
   if (tt.khoa) dat(IM);
 }
 /** Phát một file; trả về false nếu bị ngắt giữa chừng. */
-function phat(src: string, p: number) {
+function phat(zh: string, p: number) {
   return new Promise<boolean>((xong) => {
     const a = layThe();
     const het = (ok: boolean) => {
@@ -44,9 +44,9 @@ function phat(src: string, p: number) {
       }
       het(false);
     };
-    a.src = src;
-    const cham = layTienDo().hoSo.docCham;
-    a.defaultPlaybackRate = a.playbackRate = cham ? 0.75 : 1;
+    a.src = fileAm(zh);
+    a.preservesPitch = true;
+    a.defaultPlaybackRate = a.playbackRate = tocDoc(zh, layTienDo().hoSo.docCham);
     a.play().catch((e: Error) => {
       // Trình duyệt chặn tự phát trước lần chạm đầu tiên: im lặng, người học bấm loa là nghe.
       if (p === phien && e.name === "NotAllowedError") dat(IM);
@@ -58,14 +58,14 @@ function phat(src: string, p: number) {
 export const taiTruoc = (zh: string) => void fetch(fileAm(zh)).catch(() => {});
 export type LuotDoc = { zh: string; khoa: string };
 /** Đọc lần lượt từng câu; `khoa` cho giao diện biết câu nào đang được đọc. */
-export async function docDay(ds: LuotDoc[], nghi = 350) {
+export async function docDay(ds: LuotDoc[], nghi = 250) {
   const p = ++phien;
   the?.pause();
   for (const [i, x] of ds.entries()) {
     if (p !== phien) return false;
     dat({ khoa: x.khoa, loi: false });
     if (ds[i + 1]) taiTruoc(ds[i + 1].zh);
-    if (!(await phat(fileAm(x.zh), p))) {
+    if (!(await phat(x.zh, p))) {
       if (p === phien && tt.khoa === x.khoa) dat(IM);
       return false;
     }

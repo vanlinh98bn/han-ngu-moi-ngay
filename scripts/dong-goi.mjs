@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { docChuDe, docDanhMuc } from "./doc-noi-dung.mjs";
 import { napPinyin } from "./phien-am.mjs";
+import { lamTuDien } from "./tu-dien.mjs";
 
 const goc = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const doc = (p) => readFileSync(path.join(goc, p), "utf8");
@@ -61,4 +62,7 @@ ghi("tu-vung.json", kq.flatMap((c) => c.tuVung.map((t) => ({ ...t, cd: c.ma })))
 ghi("mau-cau.json", kq.flatMap((c) => c.mauCau.map(({ id, zh, py, vi, hoanCanh }) => ({ id, zh, py, vi, hoanCanh, cd: c.ma }))));
 ghi("ngu-phap.json", kq.flatMap((c) => c.nguPhap.map((g) => ({ ...g, cd: c.ma }))));
 ghi("phan-xa.json", kq.flatMap((c) => c.baiTap.filter((b) => b.loai === "tl" || b.loai === "viet").map((b) => ({ ...b, cd: c.ma }))));
+const { bang, thieu: chuaCoNghia } = lamTuDien(kq, doc("content/tu-dien.txt"), goc);
+ghi("tu-dien.json", bang);
+for (const [t, d] of chuaCoNghia) console.log(`CHƯA CÓ NGHĨA: "${t}" trong "${d}", thêm vào content/tu-dien.txt`);
 console.log(`Đã ghi ${kq.length}/80 chủ đề, ${kq.reduce((s, c) => s + c.tuVung.length, 0)} từ.${thieu.length ? ` Chưa có: ${thieu.join(" ")}` : ""}`);
